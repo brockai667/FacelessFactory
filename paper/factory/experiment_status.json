@@ -1,25 +1,25 @@
 {
  "factory": "MindBlownDaily",
- "updated": "2026-11-29",
- "name": "copy-927-groq-salad-lunch-swap",
- "started": "2026-11-16",
- "hypothesis": "The concise, curiosity‑driven hook plus structured countdown keeps viewers engaged and prompts interaction.",
- "instruction": "Start with a provocative question, then deliver three escalating facts in a countdown format, ending with a binary call-to-action.",
+ "updated": "2026-11-30",
+ "name": "title_short",
+ "started": "2026-11-30",
+ "hypothesis": "Short titles (<=6 words) got ~1.25x views on 9/9 of our channels; numbers and $ hurt.",
+ "instruction": "Title: max 4 words, a punchy noun phrase; no digits, no $ sign, no question.",
  "metric": "median views at ~48 h per platform",
  "metric_before": {
-  "youtube": 277,
-  "tiktok": 796.5,
-  "instagram": 683.0
+  "youtube": 564,
+  "tiktok": 312,
+  "instagram": 1943
  },
  "metric_now": {},
  "ratio_now": null,
  "n_tagged": 0,
- "status": "waiting",
+ "status": "running",
  "rules": 0,
  "last": {
-  "name": "copy-029-through-thin-ice",
+  "name": "copy-927-groq-salad-lunch-swap",
   "status": "reverted",
-  "ratio": 0.299,
-  "ended": "2026-11-16"
+  "ratio": null,
+  "ended": "2026-11-30"
  }
 }

@@ -1,20 +1,5 @@
 [
  {
-  "format": "timeline",
-  "chrome": "bubble",
-  "trans": "circle",
-  "pres": "card",
-  "cam": "calm",
-  "hair": "short",
-  "skin": "dark",
-  "palette": "p1",
-  "cta": "FOLLOW FOR MORE",
-  "species": "cat",
-  "slug": "night-on-everest",
-  "topic": "What happens if you sleep on top of Everest?",
-  "env": "field"
- },
- {
   "format": "countdown",
   "chrome": "tape",
   "trans": "zoom",
@@ -460,6 +445,22 @@
   "v": 2,
   "slug": "earthquake-at-home",
   "topic": "Earthquake at home: run to the doorway or get under the table?",
+  "env": "room"
+ },
+ {
+  "format": "timeline",
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic",
+  "hair": "curly",
+  "skin": "light",
+  "palette": "p3",
+  "cta": "SHARE WITH A FRIEND",
+  "species": "human",
+  "v": 2,
+  "slug": "your-blind-spot",
+  "topic": "There is a hole in your vision right now. Find it with one eye closed.",
   "env": "room"
  }
 ]
