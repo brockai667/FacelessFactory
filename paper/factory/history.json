@@ -1,20 +1,5 @@
 [
  {
-  "format": "countdown",
-  "chrome": "tape",
-  "trans": "zoom",
-  "pres": "full",
-  "cam": "dynamic",
-  "hair": "long",
-  "skin": "brown",
-  "palette": "p4",
-  "cta": "COMMENT BELOW",
-  "species": "dog",
-  "slug": "struck-by-lightning",
-  "topic": "What happens if lightning strikes you?",
-  "env": "field"
- },
- {
   "format": "timeline",
   "chrome": "stamp",
   "trans": "page",
@@ -462,5 +447,21 @@
   "slug": "your-blind-spot",
   "topic": "There is a hole in your vision right now. Find it with one eye closed.",
   "env": "room"
+ },
+ {
+  "format": "countdown",
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic",
+  "hair": "cap",
+  "skin": "tan",
+  "palette": "p4",
+  "cta": "FOLLOW FOR MORE",
+  "species": "human",
+  "v": 2,
+  "slug": "alone-in-a-life-raft",
+  "topic": "Your boat sinks and you are alone in a life raft. How long can a person last?",
+  "env": "field"
  }
 ]
