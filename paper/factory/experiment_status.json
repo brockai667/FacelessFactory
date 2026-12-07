@@ -1,6 +1,6 @@
 {
  "factory": "MindBlownDaily",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "name": "title_short",
  "started": "2026-11-30",
  "hypothesis": "Short titles (<=6 words) got ~1.25x views on 9/9 of our channels; numbers and $ hurt.",
@@ -14,7 +14,7 @@
  "metric_now": {},
  "ratio_now": null,
  "n_tagged": 0,
- "status": "running",
+ "status": "waiting",
  "rules": 0,
  "last": {
   "name": "copy-927-groq-salad-lunch-swap",
