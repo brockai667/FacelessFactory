@@ -1,18 +1,22 @@
 {
  "current": {
-  "name": "title_short",
-  "slot": "title",
-  "instruction": "Title: max 4 words, a punchy noun phrase; no digits, no $ sign, no question.",
-  "hypothesis": "Short titles (<=6 words) got ~1.25x views on 9/9 of our channels; numbers and $ hurt.",
+  "name": "hook_bold_claim",
+  "slot": "hook",
+  "instruction": "Override the hook style: the hook is ONE bold, surprising, TRUE statement (max 9 words), not a question.",
+  "hypothesis": "A confident claim stops the scroll better than a question.",
   "keywords": [],
   "source": "lever",
-  "started": "2026-11-30",
+  "started": "2026-12-14",
   "baseline_median": {
-   "youtube": 564,
-   "tiktok": 312,
-   "instagram": 1943
+   "youtube": 613.5,
+   "tiktok": 713,
+   "instagram": 241.5
   },
-  "baseline_approx": [],
+  "baseline_approx": [
+   "youtube",
+   "tiktok",
+   "instagram"
+  ],
   "tagged": []
  },
  "rules": [],
@@ -67,6 +71,17 @@
    "instruction": "Start with a provocative question, then deliver three escalating facts in a countdown format, ending with a binary call-to-action.",
    "started": "2026-11-16",
    "ended": "2026-11-30",
+   "ratio": null,
+   "per_platform": {},
+   "n_tagged": 0,
+   "status": "reverted"
+  },
+  {
+   "name": "title_short",
+   "slot": "title",
+   "instruction": "Title: max 4 words, a punchy noun phrase; no digits, no $ sign, no question.",
+   "started": "2026-11-30",
+   "ended": "2026-12-14",
    "ratio": null,
    "per_platform": {},
    "n_tagged": 0,
