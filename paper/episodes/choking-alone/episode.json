@@ -1,0 +1,260 @@
+{
+ "title": "Choking With Nobody Around",
+ "hook": [
+  "CHOKING",
+  "HOME ALONE"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "gap": 0.14,
+ "tail": 0.85,
+ "bg": "#dfe6ee",
+ "accent": "#2a74b3",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "libs": [
+  "core.js",
+  "fx.js",
+  "env_field.js",
+  "char_biped.js",
+  "recipes.js",
+  "moments.js",
+  "pack_choke.js"
+ ],
+ "description": "Choking on Christmas dinner with nobody home? Call 911 if you can, then fist just above your belly button, bend over a chair and thrust inward and upward until it comes out. See a doctor afterwards. Find the spot now, don't push.\n#choking #firstaid #christmas #heimlich #mindblown\nNot medical advice.",
+ "music": {
+  "file": "C:\\Users\\damia\\FacelessFactory-paper-v2\\paper\\assets\\music\\Echoes of Time.mp3",
+  "at": 4.0,
+  "vol": 0.99,
+  "credit": "Music: \"Echoes of Time\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ "lines": {
+  "hook": "You're choking on Christmas dinner, and you're home alone.",
+  "b1": "First, call nine one one right away, if you can.",
+  "b2": "Now find the spot with me: make a fist.",
+  "b3": "Rest it just above your belly button, below your ribs.",
+  "b4": "Only find it for now, don't push.",
+  "b5": "Grab that fist with your other hand.",
+  "b6": "Then bend over the back of a chair, or the counter.",
+  "b7": "Thrust your upper belly into the edge, inward and upward, fast.",
+  "b8": "Repeat until it comes out.",
+  "b9": "Once it's out, still get checked by a doctor.",
+  "end": "So if you choke alone this Christmas, you already know the exact spot."
+ },
+ "sfx": [
+  [
+   "sub_hit.wav",
+   "hook",
+   -0.1,
+   0.5
+  ],
+  [
+   "sub_hit.wav",
+   "hook:choking",
+   0.0,
+   0.7
+  ],
+  [
+   "wobble.wav",
+   "hook:choking",
+   0.05,
+   0.6
+  ],
+  [
+   "heartbeat.wav",
+   "hook:choking",
+   0.4,
+   0.5
+  ],
+  [
+   "pop.wav",
+   "b1:call",
+   0.0,
+   0.6
+  ],
+  [
+   "beep.wav",
+   "b1:call",
+   0.15,
+   0.35
+  ],
+  [
+   "beep.wav",
+   "b1:call",
+   0.32,
+   0.35
+  ],
+  [
+   "beep.wav",
+   "b1:call",
+   0.49,
+   0.35
+  ],
+  [
+   "whoosh.wav",
+   "b2:now",
+   0.0,
+   0.6
+  ],
+  [
+   "paper.wav",
+   "b2:now",
+   0.3,
+   0.4
+  ],
+  [
+   "pop.wav",
+   "b2:spot",
+   0.0,
+   0.6
+  ],
+  [
+   "thud.wav",
+   "b2:fist",
+   0.0,
+   0.6
+  ],
+  [
+   "whoosh.wav",
+   "b3:rest",
+   0.0,
+   0.4
+  ],
+  [
+   "pop.wav",
+   "b3:rest",
+   0.35,
+   0.6
+  ],
+  [
+   "tick.wav",
+   "b3:ribs",
+   0.0,
+   0.5
+  ],
+  [
+   "tick.wav",
+   "b3:ribs",
+   0.2,
+   0.5
+  ],
+  [
+   "thud.wav",
+   "b4:push",
+   0.12,
+   0.8
+  ],
+  [
+   "sub_hit.wav",
+   "b4:push",
+   0.12,
+   0.5
+  ],
+  [
+   "whoosh.wav",
+   "b5:grab",
+   0.0,
+   0.4
+  ],
+  [
+   "sparkle.wav",
+   "b5:grab",
+   0.3,
+   0.5
+  ],
+  [
+   "whoosh.wav",
+   "b6:then",
+   0.0,
+   0.6
+  ],
+  [
+   "paper.wav",
+   "b6:then",
+   0.3,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b6:bend",
+   0.0,
+   0.5
+  ],
+  [
+   "thud.wav",
+   "b6:bend",
+   0.35,
+   0.6
+  ],
+  [
+   "swell.wav",
+   "b7:thrust",
+   0.0,
+   0.4
+  ],
+  [
+   "thud.wav",
+   "b7:thrust",
+   0.3,
+   0.7
+  ],
+  [
+   "thud.wav",
+   "b8:repeat",
+   0.15,
+   0.7
+  ],
+  [
+   "thud.wav",
+   "b8:repeat",
+   0.6,
+   0.7
+  ],
+  [
+   "pop.wav",
+   "b8:comes",
+   0.12,
+   0.9
+  ],
+  [
+   "sparkle.wav",
+   "b8:comes",
+   0.25,
+   0.6
+  ],
+  [
+   "whoosh.wav",
+   "b8:comes",
+   0.35,
+   0.4
+  ],
+  [
+   "pop.wav",
+   "b9:checked",
+   0.0,
+   0.6
+  ],
+  [
+   "sparkle.wav",
+   "b9:checked",
+   0.1,
+   0.5
+  ],
+  [
+   "pop.wav",
+   "end:know",
+   0.0,
+   0.5
+  ],
+  [
+   "sparkle.wav",
+   "end:know",
+   0.05,
+   0.5
+  ]
+ ]
+}

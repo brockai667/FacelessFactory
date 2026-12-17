@@ -1,0 +1,267 @@
+{
+ "v": 2,
+ "topic": "You're choking on Christmas dinner and nobody is home. Can you save yourself?",
+ "slug": "choking-alone",
+ "title": "Choking With Nobody Around",
+ "idea": "You can give yourself abdominal thrusts over a chair, and you can find the exact spot on your own body right now.",
+ "test": {
+  "hook": "B",
+  "engage": "do_with_me"
+ },
+ "hook": "You're choking on Christmas dinner, and you're home alone.",
+ "hook_mode": "B",
+ "banner": [
+  "CHOKING",
+  "HOME ALONE"
+ ],
+ "env": "field",
+ "scene": "road",
+ "mood_music": "tense",
+ "face0": "worried",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "light",
+  "outfit": "hoodie",
+  "hairStyle": "curly",
+  "hair": "#b5532a",
+  "suit": "#c8323a",
+  "suitDark": "#9e2229"
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "chkroom",
+   "at": "@0.0"
+  },
+  {
+   "r": "chkroom",
+   "arg": "gag",
+   "at": "choking"
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "First, call nine one one right away, if you can.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "chkroom",
+       "arg": "phone",
+       "at": "call"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Now find the spot with me: make a fist.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "chkspot",
+       "at": "Now"
+      },
+      {
+       "r": "chkspot",
+       "arg": "hand",
+       "at": "spot"
+      },
+      {
+       "r": "chkspot",
+       "arg": "fist",
+       "at": "fist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Rest it just above your belly button, below your ribs.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "chkspot",
+       "arg": "rest",
+       "at": "Rest"
+      },
+      {
+       "r": "chkspot",
+       "arg": "ribs",
+       "at": "ribs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Only find it for now, don't push.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "chkspot",
+       "arg": "nopush",
+       "at": "push"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Grab that fist with your other hand.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "chkspot",
+       "arg": "wrap",
+       "at": "Grab"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Then bend over the back of a chair, or the counter.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "chkcut",
+       "at": "Then"
+      },
+      {
+       "r": "chkcut",
+       "arg": "bend",
+       "at": "bend"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Thrust your upper belly into the edge, inward and upward, fast.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "chkcut",
+       "arg": "thrust",
+       "at": "Thrust"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Repeat until it comes out.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "chkcut",
+       "arg": "repeat",
+       "at": "Repeat"
+      },
+      {
+       "r": "chkcut",
+       "arg": "out",
+       "at": "comes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Once it's out, still get checked by a doctor.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "chkcut",
+       "at": "Once"
+      },
+      {
+       "r": "chkroom",
+       "arg": "doc",
+       "at": "checked"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "So if you choke alone this Christmas, you already know the exact spot.",
+  "do": [
+   {
+    "r": "clear",
+    "arg": "chkdoc,chkcut,chkspot,chkph,chkgag,face",
+    "at": "So"
+   },
+   {
+    "r": "chkroom",
+    "arg": "edot",
+    "at": "know"
+   }
+  ]
+ },
+ "description": "Choking on Christmas dinner with nobody home? Call 911 if you can, then fist just above your belly button, bend over a chair and thrust inward and upward until it comes out. See a doctor afterwards. Find the spot now, don't push.",
+ "tags": [
+  "#choking",
+  "#firstaid",
+  "#christmas",
+  "#heimlich",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "If you're alone and choking, call 911 or your local emergency number right away, then give yourself abdominal thrusts: fist slightly above your navel, grasp it with the other hand, bend over a hard surface (a countertop or chair will do), shove your fist inward and upward.",
+   "source": "Mayo Clinic https://www.mayoclinic.org/first-aid/first-aid-choking/basics/art-20056637"
+  },
+  {
+   "claim": "Place the thumb of your fist below your rib cage and above your navel, grasp it with the other hand, press forcibly with a quick upward movement; you can also lean over a table edge, chair or railing and quickly thrust your upper belly against the edge; repeat until the object comes out.",
+   "source": "MedlinePlus (NIH) https://medlineplus.gov/ency/article/001983.htm"
+  },
+  {
+   "claim": "After the object is successfully dislodged, the person should see a health care provider because complications can arise.",
+   "source": "MedlinePlus (NIH) https://medlineplus.gov/ency/article/000049.htm"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 2,
+ "factcheck": {
+  "date": "2026-12-17",
+  "ok": true,
+  "by": "claude",
+  "note": "Re-checked 2026-12-17: MedlinePlus 001983 and 000049 fetched (fist below rib cage and above navel, quick upward press, lean over table edge/chair/railing, repeat until it comes out; see a health care provider after dislodging). Mayo blocks fetches (403); wording confirmed via search snippet and the full-page read in FACTS-batch-051-054.md (alone: call 911 right away, then abdominal thrusts; countertop or chair; inward and upward). NHS choking URLs returned 404 and Red Cross 403, not used. On-screen text: 911, FIND IT WITH ME, RIBS, BELLY BUTTON, NO PUSH, BEND OVER A CHAIR, IN + UP, FAST, REPEAT, SEE A DOCTOR AFTER. No back blows, no cough CPR, no finger sweeps, no thrust count. Do-with-me = only find the spot, NO PUSH on screen."
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "moments": {
+  "chkroom": {"dur": 1.2, "noblink": true, "sfx": {
+   "": [],
+   "gag": [["sub_hit.wav", 0.0, 0.7], ["wobble.wav", 0.05, 0.6], ["heartbeat.wav", 0.4, 0.5]],
+   "phone": [["pop.wav", 0.0, 0.6], ["beep.wav", 0.15, 0.35], ["beep.wav", 0.32, 0.35], ["beep.wav", 0.49, 0.35]],
+   "doc": [["pop.wav", 0.0, 0.6], ["sparkle.wav", 0.1, 0.5]],
+   "edot": [["pop.wav", 0.0, 0.5], ["sparkle.wav", 0.05, 0.5]]
+  }},
+  "chkspot": {"dur": 1.0, "noblink": true, "sfx": {
+   "": [["whoosh.wav", 0.0, 0.6], ["paper.wav", 0.3, 0.4]],
+   "hand": [["pop.wav", 0.0, 0.6]],
+   "fist": [["thud.wav", 0.0, 0.6]],
+   "rest": [["whoosh.wav", 0.0, 0.4], ["pop.wav", 0.35, 0.6]],
+   "ribs": [["tick.wav", 0.0, 0.5], ["tick.wav", 0.2, 0.5]],
+   "nopush": [["thud.wav", 0.12, 0.8], ["sub_hit.wav", 0.12, 0.5]],
+   "wrap": [["whoosh.wav", 0.0, 0.4], ["sparkle.wav", 0.3, 0.5]]
+  }},
+  "chkcut": {"dur": 1.0, "noblink": true, "sfx": {
+   "": [["whoosh.wav", 0.0, 0.6], ["paper.wav", 0.3, 0.4]],
+   "bend": [["whoosh.wav", 0.0, 0.5], ["thud.wav", 0.35, 0.6]],
+   "thrust": [["swell.wav", 0.0, 0.4], ["thud.wav", 0.3, 0.7]],
+   "repeat": [["thud.wav", 0.15, 0.7], ["thud.wav", 0.6, 0.7]],
+   "out": [["pop.wav", 0.12, 0.9], ["sparkle.wav", 0.25, 0.6], ["whoosh.wav", 0.35, 0.4]]
+  }}
+ }
+}
