@@ -1,21 +1,6 @@
 [
  {
   "format": "timeline",
-  "chrome": "stamp",
-  "trans": "page",
-  "pres": "card",
-  "cam": "calm",
-  "hair": "bun",
-  "skin": "light",
-  "palette": "p2",
-  "cta": "SHARE WITH A FRIEND",
-  "species": "human",
-  "slug": "space-without-a-suit",
-  "topic": "What happens if you go to space without a suit?",
-  "env": "space"
- },
- {
-  "format": "timeline",
   "chrome": "sticky",
   "trans": "tear",
   "pres": "full",
@@ -462,6 +447,22 @@
   "v": 2,
   "slug": "alone-in-a-life-raft",
   "topic": "Your boat sinks and you are alone in a life raft. How long can a person last?",
+  "env": "field"
+ },
+ {
+  "format": "timeline",
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic",
+  "hair": "spiky",
+  "skin": "dark",
+  "palette": "p1",
+  "cta": "COMMENT BELOW",
+  "species": "human",
+  "v": 2,
+  "slug": "stung-by-a-jellyfish",
+  "topic": "Stung by a jellyfish: pee on it or hot water?",
   "env": "field"
  }
 ]
