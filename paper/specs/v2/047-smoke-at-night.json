@@ -1,0 +1,175 @@
+{
+ "v": 2,
+ "topic": "You wake up at night and your house is filling with smoke. What do you do?",
+ "slug": "smoke-at-night",
+ "title": "Smoke In Your House",
+ "idea": "You may have less than two minutes, and the move that buys the most time is the one people skip: closing doors behind you.",
+ "test": {
+  "hook": "B",
+  "engage": "howto_card"
+ },
+ "hook": "Your smoke alarm is screaming, and the air smells burnt.",
+ "hook_mode": "B",
+ "banner": [
+  "SMOKE IN",
+  "YOUR HOUSE"
+ ],
+ "env": "room",
+ "scene": "bed",
+ "mood_music": "tense",
+ "face0": "sleepy",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "brown",
+  "outfit": "pajamas",
+  "hairStyle": "long",
+  "hair": "#2b1a12",
+  "suit": "#c0504d",
+  "suitDark": "#9a3b39",
+  "pants": "#c0504d",
+  "pantsDark": "#9a3b39"
+ },
+ "cta": false,
+ "hook_do": [
+  {"r": "smroom", "at": "@0.0"},
+  {"r": "smroom", "arg": "blare", "at": "@0.15"},
+  {"r": "smroom", "arg": "bolt", "at": "alarm"},
+  {"r": "smroom", "arg": "blare", "at": "screaming"},
+  {"r": "smroom", "arg": "smoke", "at": "air"},
+  {"r": "smroom", "arg": "sniff", "at": "burnt"}
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "You could have less than two minutes, so here are four moves.",
+   "shots": [{"type": "world", "do": [
+    {"r": "smface", "arg": "worried", "at": "You"},
+    {"r": "smtimer", "at": "less"},
+    {"r": "smhero", "arg": "lookup", "at": "minutes"},
+    {"r": "smslots", "at": "four"},
+    {"r": "smhero", "arg": "nod", "at": "moves"}
+   ]}]
+  },
+  {
+   "label": "",
+   "line": "First, roll out of bed and crawl low, under the smoke.",
+   "shots": [{"type": "world", "do": [
+    {"r": "clear", "arg": "smslots,look", "at": "First"},
+    {"r": "step", "arg": 1, "at": "First", "o": {"text": "GET LOW"}},
+    {"r": "smtimer", "arg": "mini", "at": "First"},
+    {"r": "smroom", "arg": "roll", "at": "roll"},
+    {"r": "smcrawl", "at": "crawl"},
+    {"r": "smcrawl", "arg": "sink", "at": "smoke"}
+   ]}]
+  },
+  {
+   "label": "",
+   "line": "Second, touch the door with the back of your hand.",
+   "shots": [{"type": "world", "do": [
+    {"r": "step", "arg": 2, "at": "Second", "o": {"text": "BACK OF HAND"}},
+    {"r": "smdoor", "at": "Second"},
+    {"r": "smdoor", "arg": "palm", "at": "touch"},
+    {"r": "smdoor", "arg": "back", "at": "back"},
+    {"r": "smdoor", "arg": "touch", "at": "hand"}
+   ]}]
+  },
+  {
+   "label": "",
+   "line": "If it's hot, fire is behind it, so use your other way out.",
+   "shots": [{"type": "world", "do": [
+    {"r": "smdoor", "arg": "hot", "at": "hot"},
+    {"r": "smdoor", "arg": "fire", "at": "fire"},
+    {"r": "smdoor", "arg": "x", "at": "so"},
+    {"r": "smroom", "arg": "window", "at": "other"}
+   ]}]
+  },
+  {
+   "label": "",
+   "line": "Third, the move most people skip: close doors behind you.",
+   "shots": [{"type": "world", "do": [
+    {"r": "clear", "arg": "smtimer", "at": "Third"},
+    {"r": "step", "arg": 3, "at": "Third", "o": {"text": "CLOSE DOORS"}},
+    {"r": "smplan", "at": "Third"},
+    {"r": "stamp", "arg": "MOST SKIP THIS", "at": "skip", "o": {"y": 830, "size": 80, "hold": 0.8}},
+    {"r": "smplan", "arg": "run", "at": "close"}
+   ]}]
+  },
+  {
+   "label": "",
+   "line": "In fire tests, a room behind a closed door stayed under one hundred degrees Fahrenheit, while open rooms passed one thousand.",
+   "shots": [{"type": "world", "do": [
+    {"r": "clear", "arg": "step", "at": "In"},
+    {"r": "smtest", "at": "In"},
+    {"r": "smtest", "arg": "close", "at": "closed"},
+    {"r": "smtest", "arg": "cool", "at": "hundred"},
+    {"r": "smtest", "arg": "open", "at": "while"},
+    {"r": "smtest", "arg": "hot", "at": "passed", "o": {"d": 0.3}}
+   ]}]
+  },
+  {
+   "label": "",
+   "line": "Fourth, once you're out, stay out.",
+   "shots": [{"type": "world", "do": [
+    {"r": "step", "arg": 4, "at": "Fourth", "o": {"text": "STAY OUT"}},
+    {"r": "smtest", "arg": "four", "at": "Fourth"},
+    {"r": "smlawn", "at": "once"},
+    {"r": "smlawn", "arg": "stop", "at": "stay"}
+   ]}]
+  }
+ ],
+ "end": {
+  "line": "Now let that alarm scream, because you know the four moves.",
+  "do": [
+   {"r": "clear", "arg": "smlawn,step,smsmoke,smtest,smdoor,smwin,look", "at": "Now"},
+   {"r": "smroom", "arg": "back", "at": "Now"},
+   {"r": "smroom", "arg": "blare", "at": "scream"},
+   {"r": "smhero", "arg": "nod", "at": "know"},
+   {"r": "smdeck", "at": "four"},
+   {"r": "smroom", "arg": "outro", "at": "moves"}
+  ]
+ },
+ "description": "Your smoke alarm wakes you at night. You may have less than two minutes. Four moves, and the third one most people skip.",
+ "tags": [
+  "#firesafety",
+  "#survival",
+  "#smokealarm",
+  "#lifehacks",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Residents could have less than two minutes to escape a home fire once the smoke alarm sounds.",
+   "source": "USFA (FEMA) https://usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans (OK-number)"
+  },
+  {
+   "claim": "Smoke and toxic gases collect first along the ceiling; drop to the floor and crawl low under the smoke to your exit.",
+   "source": "Ready.gov (FEMA) https://www.ready.gov/home-fires"
+  },
+  {
+   "claim": "Touch closed doors with the back of your hand to check if they are hot before opening; if hot, leave it closed and use your second way out.",
+   "source": "Portland Fire & Rescue https://www.portland.gov/fire/your-safety/home-fire-checklist ; Ready.gov https://www.ready.gov/home-fires"
+  },
+  {
+   "claim": "In UL FSRI tests, closed-door rooms averaged under 100 °F versus 1000+ °F in open-door rooms; people escaping should close as many doors as possible.",
+   "source": "UL FSRI Close Before You Doze https://fsri.org/programs/close-you-doze (OK-number)"
+  },
+  {
+   "claim": "Once out, go to the outside meeting place and stay there; do not go back inside.",
+   "source": "USFA https://usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans ; Portland Fire & Rescue https://www.portland.gov/fire/your-safety/home-fire-checklist"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 0,
+ "factcheck": {
+  "date": "2026-11-28",
+  "ok": true,
+  "by": "claude",
+  "note": "All claims from FACTS-batch-047-050.md (047, OK list): less than two minutes (USFA, countdown card reads LESS THAN and starts at 2:00, no exact deadline); crawl low under the smoke (Ready.gov); back of the hand on the door, if hot use the second way out (Portland Fire & Rescue, Ready.gov); FSRI program-page pair only: under 100°F behind a closed door vs 1000°F+ in open rooms, °F always visible, no 500°F peak table; get out and stay out (USFA, Portland). No claim that a closed door saves you. On-screen numbers: countdown, 100°F, 1000°F+, step numbers 1-4 only."
+ }
+}

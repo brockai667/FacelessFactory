@@ -1,0 +1,428 @@
+{
+ "v": 2,
+ "topic": "Lost in the woods: keep walking or stay put?",
+ "slug": "lost-in-the-woods",
+ "title": "Lost In The Woods",
+ "idea": "Without the sun people walk in circles without noticing, so staying put and being easy to find beats walking out.",
+ "test": {
+  "hook": "A",
+  "engage": "choice_ab"
+ },
+ "hook": "You're lost in the woods: stay put, or keep walking?",
+ "banner": [
+  "LOST IN",
+  "THE WOODS"
+ ],
+ "hook_hide": "stay",
+ "env": "field",
+ "scene": "meadow",
+ "mood_music": "tense",
+ "face0": "worried",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "tan",
+  "outfit": "hoodie",
+  "hairStyle": "long",
+  "suit": "#c9652b",
+  "suitDark": "#9c4b1e"
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "woods",
+   "at": "@0.0"
+  },
+  {
+   "r": "wlost",
+   "at": "@0.3"
+  },
+  {
+   "r": "choice",
+   "arg": "A",
+   "at": "stay",
+   "o": {
+    "text": "STAY"
+   }
+  },
+  {
+   "r": "choice",
+   "arg": "B",
+   "at": "walking",
+   "o": {
+    "text": "WALK"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Walking feels like the smart move, so lock in your pick.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "pick",
+       "arg": "B",
+       "at": "Walking"
+      },
+      {
+       "r": "wwalk",
+       "arg": 1.85,
+       "at": "Walking"
+      },
+      {
+       "r": "wlock",
+       "at": "lock"
+      },
+      {
+       "r": "look",
+       "arg": "cam",
+       "at": "pick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "In a forest study, people walked in circles once clouds hid the sun.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "choice",
+       "arg": "small",
+       "at": "@0.0"
+      },
+      {
+       "r": "clear",
+       "arg": "wlock,look",
+       "at": "@0.0"
+      },
+      {
+       "r": "wmap",
+       "at": "forest"
+      },
+      {
+       "r": "wmap",
+       "arg": "cloud",
+       "at": "walked"
+      },
+      {
+       "r": "wmap",
+       "arg": "loop",
+       "at": "circles"
+      },
+      {
+       "r": "wmap",
+       "arg": "hide",
+       "at": "sun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Blindfolded, some walked loops less than twenty meters wide.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "wmap",
+       "at": "Blindfolded"
+      },
+      {
+       "r": "wblind",
+       "at": "Blindfolded"
+      },
+      {
+       "r": "wblind",
+       "arg": "loop",
+       "at": "walked"
+      },
+      {
+       "r": "wblind",
+       "arg": "ruler",
+       "at": "twenty"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "It's A, stay put.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "wblind",
+       "at": "It's"
+      },
+      {
+       "r": "choice",
+       "arg": "big",
+       "at": "It's"
+      },
+      {
+       "r": "pick",
+       "arg": "A",
+       "at": "A",
+       "o": {
+        "mark": "ok"
+       }
+      },
+      {
+       "r": "pick",
+       "arg": "B",
+       "at": "stay",
+       "o": {
+        "mark": "x"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Park rangers say moving makes it harder for searchers to find you.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "choice",
+       "arg": "small",
+       "at": "@0.0"
+      },
+      {
+       "r": "wmap",
+       "arg": "last",
+       "at": "Park"
+      },
+      {
+       "r": "wmap",
+       "arg": "wander",
+       "at": "moving"
+      },
+      {
+       "r": "wmap",
+       "arg": "beams",
+       "at": "searchers"
+      },
+      {
+       "r": "wmap",
+       "arg": "snap",
+       "at": "find"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "First, find a tree, hug it, and stay there.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "choice",
+       "arg": "off",
+       "at": "@0.0"
+      },
+      {
+       "r": "clear",
+       "arg": "wmap",
+       "at": "First"
+      },
+      {
+       "r": "step",
+       "arg": 1,
+       "at": "First",
+       "o": {
+        "text": "HUG A TREE",
+        "y": 112
+       }
+      },
+      {
+       "r": "wtree",
+       "at": "tree"
+      },
+      {
+       "r": "wtree",
+       "arg": "hug",
+       "at": "hug"
+      },
+      {
+       "r": "wtree",
+       "arg": "pin",
+       "at": "stay"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Then blow a whistle instead of yelling, to save your energy.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "whug,wpin",
+       "at": "Then"
+      },
+      {
+       "r": "step",
+       "arg": 2,
+       "at": "Then",
+       "o": {
+        "text": "WHISTLE",
+        "y": 112
+       }
+      },
+      {
+       "r": "wgear",
+       "arg": "whistle",
+       "at": "whistle"
+      },
+      {
+       "r": "wgear",
+       "arg": "yell",
+       "at": "yelling"
+      },
+      {
+       "r": "wgear",
+       "arg": "energy",
+       "at": "energy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "At night, flash a light three fast, three slow, three fast.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "wyell,wwhis",
+       "at": "At"
+      },
+      {
+       "r": "step",
+       "arg": 3,
+       "at": "At",
+       "o": {
+        "text": "SOS",
+        "y": 112
+       }
+      },
+      {
+       "r": "woods",
+       "arg": "dark",
+       "at": "night"
+      },
+      {
+       "r": "wgear",
+       "arg": "light",
+       "at": "flash"
+      },
+      {
+       "r": "wgear",
+       "arg": "sos",
+       "at": "three"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "So if you're ever lost in the woods, pick A and let them find you.",
+  "do": [
+   {
+    "r": "clear",
+    "arg": "step,wtree,whug,wpin,wlight,wsos,wwhis,wyell,look,face",
+    "at": "So"
+   },
+   {
+    "r": "choice",
+    "arg": "big",
+    "at": "So"
+   },
+   {
+    "r": "pick",
+    "arg": "A",
+    "at": "pick"
+   },
+   {
+    "r": "wend",
+    "arg": "heli",
+    "at": "woods",
+    "o": {
+     "find": "find"
+    }
+   },
+   {
+    "r": "clear",
+    "arg": "wdark",
+    "at": "find"
+   }
+  ]
+ },
+ "description": "Lost in the woods: stay put or keep walking? Without the sun, people walk in circles and don't even notice.",
+ "tags": [
+  "#hiking",
+  "#survival",
+  "#lost",
+  "#outdoors",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Walkers tracked by GPS in the Bienwald forest went straight only when the sun or moon was visible; when the sun went behind clouds they walked in circles without noticing.",
+   "source": "Souman et al., Current Biology 2009, Max Planck press release https://www.mpg.de/596269/pressrelease200908171"
+  },
+  {
+   "claim": "Blindfolded walkers made circles sometimes less than 20 metres in diameter.",
+   "source": "Max Planck press release https://www.mpg.de/596269/pressrelease200908171 (OK-number)"
+  },
+  {
+   "claim": "Find a tree, hug it, and stay put; changing location will make it difficult for authorities to find you; move only if your life is in immediate danger.",
+   "source": "National Park Service https://home.nps.gov/articles/gtgemergencyplan.htm"
+  },
+  {
+   "claim": "A whistle helps people find you and saves your energy from yelling; flash the SOS pattern three times quickly, three times slowly, three times quickly.",
+   "source": "National Park Service https://home.nps.gov/articles/gtgemergencyplan.htm"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 2,
+ "factcheck": {
+  "date": "2026-11-28",
+  "ok": true,
+  "by": "claude",
+  "note": "All claims from FACTS-batch-047-050.md (050, OK list): circling once the sun is hidden (Souman et al. 2009, MPG release), shown as one GPS track only, no 'most people'; '< 20 m' shown only in the blindfolded inset; NPS: find a tree, hug it, stay put, moving makes it harder to be found; whistle instead of yelling saves energy; SOS flashed exactly 3 short, 3 long, 3 short. No SAR statistics, no 'always stay put'. Correct card A STAY."
+ }
+}

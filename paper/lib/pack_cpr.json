@@ -1,0 +1,49 @@
+{
+ "moments": {
+  "cprst": {"dur": 1.2, "noblink": true, "sfx": {
+   "": [["whoosh.wav", 0.0, 0.7], ["rumble.wav", 0.05, 0.6]],
+   "sway": [["wobble.wav", 0.0, 0.5]],
+   "fall": [["whoosh.wav", 0.05, 0.4], ["thud.wav", 0.38, 0.9], ["sub_hit.wav", 0.38, 0.7]],
+   "move": [["whoosh.wav", 0.0, 0.35]],
+   "phone": [["pop.wav", 0.0, 0.6], ["beep.wav", 0.12, 0.35], ["beep.wav", 0.27, 0.35], ["beep.wav", 0.42, 0.35]],
+   "point": [["whoosh.wav", 0.0, 0.4], ["pop.wav", 0.85, 0.6]],
+   "ephone": [["pop.wav", 0.0, 0.6]],
+   "emetro": [["pop.wav", 0.0, 0.6], ["tick.wav", 0.65, 0.5]],
+   "ering": [["heartbeat.wav", 0.0, 0.6]]
+  }},
+  "cprtab": {"dur": 1.0, "noblink": true, "sfx": {
+   "": [["whoosh.wav", 0.0, 0.6], ["paper.wav", 0.4, 0.5]],
+   "hands": [["thud.wav", 0.28, 0.8]],
+   "tap": [["thud.wav", 0.06, 0.7]],
+   "metro": [["pop.wav", 0.0, 0.5], ["tick.wav", 0.3, 0.35], ["tick.wav", 0.845, 0.35], ["tick.wav", 1.39, 0.35]],
+   "count": [],
+   "tempo": [["tick.wav", 0.4, 0.25], ["tick.wav", 0.945, 0.25], ["tick.wav", 1.49, 0.25], ["tick.wav", 2.035, 0.25], ["tick.wav", 2.58, 0.25], ["tick.wav", 3.125, 0.25], ["tick.wav", 3.67, 0.25]],
+   "dial": [["pop.wav", 0.0, 0.6], ["paper.wav", 0.05, 0.4]],
+   "lo": [["tick.wav", 0.0, 0.5]],
+   "hi": [["swell.wav", 0.0, 0.5], ["pop.wav", 0.1, 0.7]],
+   "min": [["thud.wav", 0.0, 0.5], ["sparkle.wav", 0.0, 0.5]]
+  }},
+  "cprch": {"dur": 1.0, "noblink": true, "sfx": {
+   "": [["whoosh.wav", 0.0, 0.6], ["paper.wav", 0.3, 0.4]],
+   "tag": [["thud.wav", 0.12, 0.8], ["sub_hit.wav", 0.12, 0.5]],
+   "press": [["thud.wav", 0.1, 0.6]],
+   "push": [],
+   "chip": [["pop.wav", 0.0, 0.6]],
+   "target": [["pop.wav", 0.0, 0.6], ["tick.wav", 0.1, 0.4]],
+   "inset": [["pop.wav", 0.0, 0.6], ["whoosh.wav", 0.0, 0.3]],
+   "deep": [["thud.wav", 0.12, 0.8]],
+   "back": [["sparkle.wav", 0.0, 0.5], ["swell.wav", 0.0, 0.4]],
+   "lips": [["pop.wav", 0.0, 0.6]],
+   "x": [["thud.wav", 0.12, 0.8], ["sub_hit.wav", 0.12, 0.5]],
+   "lipsoff": [["whoosh.wav", 0.0, 0.5]],
+   "glow": [["sparkle.wav", 0.0, 0.6], ["swell.wav", 0.0, 0.4]]
+  }},
+  "cprsv": {"dur": 1.0, "noblink": true, "sfx": {
+   "": [["whoosh.wav", 0.0, 0.6], ["pop.wav", 0.35, 0.5], ["heartbeat.wav", 0.4, 0.5]],
+   "now": [["thud.wav", 0.12, 0.8]],
+   "x2": [["fill.wav", 0.0, 0.5], ["pop.wav", 0.25, 0.7]],
+   "x3": [["fill.wav", 0.0, 0.5], ["pop.wav", 0.25, 0.7], ["sparkle.wav", 0.4, 0.6]],
+   "glow": [["heartbeat.wav", 0.0, 0.6], ["heartbeat.wav", 0.6, 0.5]]
+  }}
+ }
+}

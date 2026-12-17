@@ -1,0 +1,74 @@
+{
+ "v": 2,
+ "draft": true,
+ "topic": "You're choking and nobody is there. Can you save yourself?",
+ "slug": "choking-alone",
+ "title": "Choking With Nobody Around",
+ "idea": "You can give yourself abdominal thrusts, and you can find the exact spot on your own body right now in five seconds.",
+ "test": {
+  "hook": "A",
+  "engage": "do_with_me"
+ },
+ "hook": "You're choking and nobody's around: can you save yourself?",
+ "beats": [
+  {
+   "line": "Yes, and let's find the spot together right now.",
+   "see": "Kitchen at night, hero alone at the counter, a big YES pops over him; a dotted target circle appears on his belly. YES on 'Yes', target on 'spot'."
+  },
+  {
+   "line": "Make a fist and rest it just above your belly button, below your ribs.",
+   "see": "Front body outline: a hand curls into a fist on 'fist', moves to a glowing dot between a belly-button mark and the rib-cage line. Fist on 'fist', lands on 'just above your belly button', rib line flashes on 'ribs'."
+  },
+  {
+   "line": "Only find it, don't push.",
+   "see": "The fist rests on the dot, a soft hand-stop icon and a 'NO PUSH' tag appear beside it. Tag on 'don't push'."
+  },
+  {
+   "line": "Wrap your other hand around that fist.",
+   "see": "Second hand slides in and closes over the fist, a lock-ring outline glows around both hands. Hand closes on 'Wrap', glow on 'fist'."
+  },
+  {
+   "line": "If you're ever alone and choking, call nine one one first if you can.",
+   "see": "Back in the kitchen, hero grabs the phone from the counter, 911 lights up on the screen. Phone on 'call', 911 on 'nine one one'."
+  },
+  {
+   "line": "Then shove that fist inward and upward, fast.",
+   "see": "Side cut-away of the torso: an arrow from the fist curves in and up under the ribs, a small food piece in the throat jolts upward. Arrow on 'inward and upward', jolt on 'fast'."
+  },
+  {
+   "line": "Or bend over a chair or counter edge and thrust your upper belly against it.",
+   "see": "Hero leans over the back of a kitchen chair, then the counter edge lights up as option two; motion lines show the upper belly pushing against the edge. Chair on 'chair', counter glows on 'counter edge', motion on 'thrust'."
+  },
+  {
+   "line": "Repeat until it comes out.",
+   "see": "Repeat arrows circle the hero, the food piece pops out of his mouth and he takes a big breath. Arrows on 'Repeat', pop on 'comes out'."
+  }
+ ],
+ "end": {
+  "line": "So if you're choking with nobody around, you already know the spot.",
+  "see": "Back to the hook frame, hero alone at the counter; the glowing target dot appears on his belly and his fist settles onto it. Hook frame on 'nobody around', dot on 'the spot', last frame = hook frame."
+ },
+ "description": "Choking with nobody around? You can help yourself. Find the spot right now: fist just above your belly button, don't push. Then see a doctor afterwards.",
+ "tags": [
+  "#choking",
+  "#firstaid",
+  "#heimlich",
+  "#lifehacks",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "If you're alone and choking, call 911 or your local emergency number right away, then give yourself abdominal thrusts: fist slightly above your navel, grasp it with the other hand, bend over a hard surface (a countertop or chair will do), shove your fist inward and upward.",
+   "source": "Mayo Clinic https://www.mayoclinic.org/first-aid/first-aid-choking/basics/art-20056637"
+  },
+  {
+   "claim": "Place the thumb of your fist below your rib cage and above your navel, grasp it with the other hand, press forcibly with a quick upward movement; you can also lean over a table edge, chair or railing and thrust your upper belly against the edge; repeat until the object comes out.",
+   "source": "MedlinePlus (NIH) https://medlineplus.gov/ency/article/001983.htm"
+  },
+  {
+   "claim": "After the object is dislodged, the person should see a health care provider because complications can arise.",
+   "source": "MedlinePlus (NIH) https://medlineplus.gov/ency/article/000049.htm"
+  }
+ ],
+ "notes": "Do-with-me = only finding the spot: viewer makes a fist and rests it above the belly button, no pressing; 'NO PUSH' tag must be on screen while the fist is on the body. Sources agree on fist placement and the edge option; Mayo says call 911 first when alone, MedlinePlus does not mention calling, so the draft follows Mayo ('call first if you can'). 'See a doctor afterwards' (MedlinePlus) is in the description only, for word budget; add as a small on-screen footnote on the last beat if room. Left out: back blows on yourself (no source), cough CPR (myth), finger sweeps, any number of thrusts. Animation: the thrust in beat 6 is shown in side cut-away with an arrow, the hero alone, never the viewer pressing. The object should be a food piece (Mayo: in adults food is usually to blame). Planned on-screen numbers: only 911. Big idea instead of a number: the spot."
+}

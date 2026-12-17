@@ -1,0 +1,47 @@
+# Verified facts for batch 051–054 (fact-check 2026-11-28)
+
+Rule: a script may only state what is listed under OK. Things under AVOID were checked and are myths, disputed or unsourced.
+"[snippet]" = seen only as a search snippet, not the full page: usable for wording, but do not put the exact number on screen unless marked OK-number.
+Note: cpr.heart.org, mayoclinic.org and aidainternational.org refuse plain fetches (403); their pages were read in a normal browser tab (full page text), so they count as seen.
+
+## 051 Someone Just Collapsed (hands-only CPR)
+OK
+- "Immediate CPR can double or triple chances of survival after cardiac arrest." AHA, What is CPR https://cpr.heart.org/en/resources/what-is-cpr (OK-number: "double or triple"; say "chance of survival", never "will save")
+- Hands-Only CPR "is recommended for use by people who see a teen or adult suddenly collapse in an out-of-hospital setting (such as at home, at work, or in a park)." It is "CPR without mouth-to-mouth breaths." Two steps: "Call 9-1-1 (or send someone to do that)" and "Push hard and fast in the center of the chest". AHA, same page.
+- Adults: "chest compressions at a rate of 100 to 120/min and to a depth of at least 2 inches (5 cm) for an average adult, while avoiding excessive chest compression depths (greater than 2.4 inches [6 cm])." AHA, same page (OK-number: "a hundred to a hundred twenty a minute", "at least two inches"). The sentence sits in the paragraph for trained rescuers but describes adult compressions in general; the hands-only steps say only "hard and fast".
+- High-quality CPR components include "Avoid leaning on the victim between compressions" and "Minimize interruptions in chest compressions". AHA, same page. (Spoken as "let the chest come back up".)
+- Cardiac arrest occurs when the heart "malfunctions and stops beating unexpectedly"; CPR is "performed when the heart stops beating". AHA, same page.
+- "Every year, 350,000 people die from cardiac arrest in the United States." AHA, same page (OK-number, not used in the draft).
+- Safe viewer moment: tapping the rhythm on a table or own thigh only. Never practise compressions on a real person.
+AVOID: "Stayin' Alive" tempo tip (not checked this session); any survival percentage; "you can't hurt them" / "broken ribs are normal" (not read on a primary page); "check breathing first" as a step (not on the page read; AHA hands-only = two steps); "CPR saves lives" as a certainty; children and infants (hands-only recommendation is for teens and adults); AED steps (not covered, word budget). Red Cross hands-only page (redcross.org) returned 403 and was not read.
+
+## 052 One Breath Down (freediving depth)
+OK
+- AIDA official world record history, No Limit (NLT), men: Herbert Nitsch (AT), 214 m, 2007-06-09; it is the top (current) entry of the AIDA No Limit list. https://www.aidainternational.org/WorldRecords/History/NoLimit (OK-number: "two hundred fourteen meters", "two thousand seven")
+- Same figure in peer-reviewed text: "Herbert Nitsch reaching a staggering 214 m in 2007", a dive "up to 214 m on a single breath". Patrician et al., "Breath-Hold Diving – The Physiology of Diving Deep and Returning", Frontiers in Physiology 2021 https://www.frontiersin.org/articles/10.3389/fphys.2021.639377/full
+- Guinness World Records, "Deepest no-limit freedive (male)": 253 m (830 ft), Herbert Nitsch (Austria), Santorini, Greece, 6 June 2012; after the dive he "experienced severe decompression sickness". https://www.guinnessworldrecords.com/world-records/673884-deepest-no-limit-freedive-male (OK-number: "two hundred fifty three meters", only as the Guinness figure). Wikipedia/other accounts: narcosis on ascent, missed decompression stop, strokes, later recovery [snippet: do not state].
+- Current AIDA Constant Weight (fins, no sled) men: Alexey Molchanov (RU) 137 m, 2026-10-08, World Apnea 2026 Depth Championships, Limassol. https://www.aidainternational.org/WorldRecords/History/ConstantWeight (OK-number, not used in the draft)
+- "For every 33 feet (10.06 meters) you go down, the pressure increases by one atmosphere." NOAA National Ocean Service https://oceanservice.noaa.gov/facts/pressure.html (OK-number: "every ten meters, one atmosphere")
+- "In accordance with Boyle's Law ... lung volume decreases with increasing depth." Lung volume would reach about residual volume "by 40–50 m" after a full breath at the surface. "the active centralization of blood into the thorax – referred to as the 'blood shift'"; "sympathetically mediated vasoconstriction of peripheral vascular beds"; diving bradycardia: "heart rates have been reported to decrease to as low as 20–30 beats per minute". Frontiers in Physiology 2021 (above). (OK-number: "twenty to thirty beats a minute", as "in some divers / as low as")
+- Derived (own calculation from NOAA): at 214 m the pressure is about 1 + 214/10.06 ≈ 22 atmospheres, so by Boyle's law the air in the lungs is squeezed to roughly one twenty-second of its surface volume (ideal-gas simplification; real lungs also take in blood shift). On screen only as "about 22× the pressure", not spoken.
+- "Never dive alone, and never hyperventilate prior to your dive." Divers Alert Network (DAN), Freediving Risk Assessments https://dan.org/?p=45203
+- The authors "more strongly recommend against extreme diving" and note "recreational incidents are unfortunately on the rise". Frontiers 2021.
+AVOID: calling 253 m "the world record" without saying Guinness (AIDA record stays 214 m); calling 214 m "the deepest ever" (Guinness lists 253 m); "lungs shrink to the size of a fist/orange" (not on a page read); heart-rate numbers below 20 or tied to Nitsch (the 20–30 figure is general, not his); "the dive reflex protects your organs" (purpose not stated on the page read); details of his coma or strokes (snippets only); any encouragement to try breath-holding in water (040 already warns about blackouts).
+
+## 053 Flood On The Road
+OK
+- "A mere 6 inches of fast-moving flood water can knock over an adult." "It takes just 12 inches of rushing water to carry away most cars" and "just 2 feet of rushing water can carry away SUVs and trucks." NWS Turn Around Don't Drown https://www.weather.gov/safety/flood-turn-around-dont-drown (OK-number: six inches, twelve inches, two feet)
+- "The Centers for Disease Control and Prevention report that over half of all flood-related drownings occur when a vehicle is driven into hazardous flood water." NWS, same page (OK-number: "over half")
+- "The next highest percentage of flood-related deaths is due to walking into or near flood waters." NWS, same page.
+- "Never drive around the barriers blocking a flooded road. The road may have collapsed under that water." "It is NEVER safe to drive or walk into flood waters." NWS, same page.
+- Derived: twelve inches = one foot = the length of a standard school ruler (unit fact, no source needed).
+AVOID: "cars float in six inches" (NWS: six inches = adult knocked over; twelve = most cars carried away); any national annual death count (not on the page read); "you can judge depth by looking" or any depth-reading trick; escaping a sinking car (043 covered it); "most flood deaths are in cars" without "over half of drownings" wording; any line saying a heavier car is safe (NWS: two feet carries away SUVs and trucks).
+
+## 054 Choking Alone
+OK
+- Mayo Clinic, Choking: First aid (Aug. 25, 2025) https://www.mayoclinic.org/first-aid/first-aid-choking/basics/art-20056637 : "If you're alone and choking, call 911 or your local emergency number right away. Then, give yourself abdominal thrusts". Steps: "Place a fist slightly above your navel." "Grasp your fist with the other hand." "Bend over a hard surface. A countertop or chair will do." "Shove your fist inward and upward." Also: "In adults, a piece of food is usually to blame."; for someone else, "If a choking person can cough forcefully, let the person keep coughing."
+- MedlinePlus (NIH), Heimlich maneuver on self https://medlineplus.gov/ency/article/001983.htm : "Make a fist with one hand." "Place the thumb of that hand below your rib cage and above your navel." "Grasp your fist with your other hand." "Press your fist forcibly into the upper abdominal area with a quick upward movement." "You can also lean over a table edge, chair, or railing." "Quickly thrust your upper belly area (upper abdomen) against the edge". "If you need to, repeat this motion until the object blocking your airway comes out."
+- MedlinePlus, Choking – adult https://medlineplus.gov/ency/article/000049.htm : "After the object is successfully dislodged, the person should see a health care provider because complications can arise."
+- Sources agree on fist placement and the edge option. They differ only in emphasis on calling: Mayo says call 911 first when alone; MedlinePlus does not mention calling. Draft follows the more cautious Mayo order (call first, if you can).
+- Safe viewer moment: make a fist and rest it on the spot only, no pressing. Say "don't push".
+AVOID: back blows on yourself (no source describes self back blows); "cough CPR" (myth, not in any source read); blind finger sweeps (Mayo: "Never finger sweep if you can't see the object"); claims that self-thrusts "always work"; giving a number of thrusts for self (sources say repeat until it comes out); NHS choking page (404 at the URL tried, not read); Red Cross self-thrust wording (the Red Cross page read has no self-rescue section).

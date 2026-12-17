@@ -1,0 +1,427 @@
+{
+ "v": 2,
+ "topic": "Stung by a jellyfish: pee on it or hot water?",
+ "slug": "stung-by-a-jellyfish",
+ "title": "Stung By A Jellyfish",
+ "idea": "The famous pee trick makes stinging cells fire; sea water, careful removal and hot water are what help.",
+ "test": {
+  "hook": "A",
+  "engage": "choice_ab"
+ },
+ "hook": "A jellyfish just stung you. Pee on it, or hot water?",
+ "banner": [
+  "STUNG BY A",
+  "JELLYFISH"
+ ],
+ "hook_hide": "Pee",
+ "env": "field",
+ "scene": "meadow",
+ "mood_music": "tense",
+ "face0": "worried",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "dark",
+  "outfit": "tshirt",
+  "hairStyle": "spiky",
+  "hair": "#1f1611",
+  "suit": "#19a3a3",
+  "suitDark": "#127a7a"
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "jsea",
+   "at": "@0.0"
+  },
+  {
+   "r": "jsea",
+   "arg": "pulse",
+   "at": "jellyfish"
+  },
+  {
+   "r": "jsea",
+   "arg": "sting",
+   "at": "stung"
+  },
+  {
+   "r": "choice",
+   "arg": "A",
+   "at": "Pee",
+   "o": {
+    "text": "PEE"
+   }
+  },
+  {
+   "r": "choice",
+   "arg": "B",
+   "at": "hot",
+   "o": {
+    "text": "<span style=\"font-size:62px\">HOT WATER</span>"
+   }
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Tentacle bits stick to your skin, with stingers still loaded.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "choice",
+       "arg": "small",
+       "at": "@0.0"
+      },
+      {
+       "r": "jlab",
+       "at": "Tentacle"
+      },
+      {
+       "r": "jlab",
+       "arg": "cells",
+       "at": "stingers"
+      },
+      {
+       "r": "jlab",
+       "arg": "loaded",
+       "at": "loaded"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "In lab tests, pee made those cells fire.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "jlab",
+       "arg": "lab",
+       "at": "lab"
+      },
+      {
+       "r": "jlab",
+       "arg": "pee",
+       "at": "pee"
+      },
+      {
+       "r": "jlab",
+       "arg": "fire",
+       "at": "fire"
+      },
+      {
+       "r": "pick",
+       "arg": "A",
+       "at": "fire",
+       "o": {
+        "mark": "x"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Fresh water did the same.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "jlab",
+       "arg": "fresh",
+       "at": "Fresh"
+      },
+      {
+       "r": "jlab",
+       "arg": "same",
+       "at": "same"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Hot water is the answer. It eases the pain better than ice.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "jlab",
+       "arg": "off",
+       "at": "Hot"
+      },
+      {
+       "r": "pick",
+       "arg": "B",
+       "at": "Hot",
+       "o": {
+        "mark": "ok"
+       }
+      },
+      {
+       "r": "jcare",
+       "arg": "burst",
+       "at": "Hot"
+      },
+      {
+       "r": "jsea",
+       "arg": "away",
+       "at": "answer"
+      },
+      {
+       "r": "jpain",
+       "at": "pain"
+      },
+      {
+       "r": "jpain",
+       "arg": "drop",
+       "at": "better"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "One. Rinse with sea water, not fresh.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "choice",
+       "arg": "off",
+       "at": "@0.0"
+      },
+      {
+       "r": "step",
+       "arg": 1,
+       "at": "One",
+       "o": {
+        "text": "SEA WATER",
+        "y": 112
+       }
+      },
+      {
+       "r": "jshin",
+       "at": "One"
+      },
+      {
+       "r": "jcare",
+       "arg": "pour",
+       "at": "Rinse"
+      },
+      {
+       "r": "jshin",
+       "arg": "wash",
+       "at": "Rinse"
+      },
+      {
+       "r": "jcard",
+       "arg": "tap",
+       "at": "fresh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Two. Lift the tentacles off, but never with bare fingers.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "jc_tap",
+       "at": "Two"
+      },
+      {
+       "r": "step",
+       "arg": 2,
+       "at": "Two",
+       "o": {
+        "text": "LIFT OFF",
+        "y": 112
+       }
+      },
+      {
+       "r": "jshin",
+       "arg": "peel",
+       "at": "Lift"
+      },
+      {
+       "r": "jcard",
+       "arg": "hand",
+       "at": "bare"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Three. Hot water, about one hundred thirteen degrees, for about twenty minutes.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "jc_hand,jshin",
+       "at": "Three"
+      },
+      {
+       "r": "step",
+       "arg": 3,
+       "at": "Three",
+       "o": {
+        "text": "HOT WATER",
+        "y": 112
+       }
+      },
+      {
+       "r": "jcare",
+       "arg": "tub",
+       "at": "Hot"
+      },
+      {
+       "r": "jcare",
+       "arg": "therm",
+       "at": "thirteen"
+      },
+      {
+       "r": "jcard",
+       "arg": "clock",
+       "at": "twenty",
+       "o": {
+        "side": "left",
+        "y": 980
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "In the tropics, call for help. A box jellyfish can kill in minutes.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "step,jtub,jc_clock,face",
+       "at": "In"
+      },
+      {
+       "r": "jsea",
+       "arg": "tropic",
+       "at": "tropics"
+      },
+      {
+       "r": "jcard",
+       "arg": "phone",
+       "at": "call"
+      },
+      {
+       "r": "jsea",
+       "arg": "box",
+       "at": "box"
+      },
+      {
+       "r": "jsea",
+       "arg": "warn",
+       "at": "kill"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Pee stays in the toilet. Hot water goes on the sting.",
+  "do": [
+   {
+    "r": "clear",
+    "arg": "jaway,jtrop,jbox,jwarn,jc_phone,face",
+    "at": "Pee"
+   },
+   {
+    "r": "choice",
+    "arg": "big",
+    "at": "Pee"
+   },
+   {
+    "r": "jcare",
+    "arg": "toilet",
+    "at": "toilet"
+   },
+   {
+    "r": "pick",
+    "arg": "A",
+    "at": "toilet"
+   },
+   {
+    "r": "pick",
+    "arg": "B",
+    "at": "Hot"
+   },
+   {
+    "r": "jsea",
+    "arg": "heal",
+    "at": "sting"
+   }
+  ]
+ },
+ "description": "Stung by a jellyfish: pee on it or hot water? The famous trick makes the stingers fire.",
+ "tags": [
+  "#jellyfish",
+  "#survival",
+  "#beach",
+  "#science",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Urine does not help; in lab tests on Portuguese man o' war it made stinging cells fire. Fresh water did too.",
+   "source": "Wilcox et al., Toxins 2017 https://pmc.ncbi.nlm.nih.gov/articles/PMC5450697"
+  },
+  {
+   "claim": "Hot water, about 45 C (113 F) for about 20 minutes, relieves pain better than ice.",
+   "source": "Wilcox & Yanagihara, Toxins 2016 https://pmc.ncbi.nlm.nih.gov/articles/PMC4848624 ; Cochrane review CD009688; Healthdirect https://www.healthdirect.gov.au/jellyfish-stings"
+  },
+  {
+   "claim": "Rinse with sea water, not fresh water; remove tentacles, not with bare fingers.",
+   "source": "Healthdirect (Australian government) https://www.healthdirect.gov.au/jellyfish-stings"
+  },
+  {
+   "claim": "A box jellyfish sting can kill within minutes; call emergency services for tropical stings.",
+   "source": "Healthdirect (Australian government) https://www.healthdirect.gov.au/jellyfish-stings"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 1,
+ "factcheck": {
+  "date": "2026-11-28",
+  "ok": true,
+  "by": "claude",
+  "note": "All claims from FACTS-batch-035-046.md (044): pee and fresh water made stinging cells fire in lab tests (Wilcox 2017, Portuguese man o' war, script says only 'in lab tests'); hot water about 45 C / 113 F for about 20 minutes beats ice for pain (Wilcox & Yanagihara 2016, Cochrane); rinse with sea water, remove tentacles not with bare fingers, box jellyfish can kill in minutes, call for help in the tropics (Healthdirect). On-screen numbers only 113°F (labelled ABOUT) and 20 MIN; thermometer has no scale numbers and nothing hotter. No vinegar."
+ }
+}

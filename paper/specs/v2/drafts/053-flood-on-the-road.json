@@ -1,0 +1,79 @@
+{
+ "v": 2,
+ "draft": true,
+ "topic": "You're driving and the road ahead is under moving water. How deep is too deep?",
+ "slug": "flood-on-the-road",
+ "title": "Flood On The Road",
+ "idea": "Just twelve inches of rushing water can carry away most cars, so a flooded road is never a road you drive through.",
+ "test": {
+  "hook": "B",
+  "engage": "guess_number"
+ },
+ "hook": "You're driving, and the road ahead disappears under rushing water.",
+ "hook_mode": "B",
+ "beats": [
+  {
+   "line": "It looks shallow, so guess how many inches of moving water can carry your car away.",
+   "see": "Driver's view through the windshield at dusk: brown water streams across the road, a lane line vanishes under it; a ruler with an empty slider and '? in' slides in at the side. Water ripples on 'shallow', ruler on 'guess'."
+  },
+  {
+   "line": "Six inches of fast water can knock an adult off their feet.",
+   "see": "Side view of the flooded road: water rises to a 6 IN mark on the ruler, just ankle high on a walking figure, and the current sweeps the figure's legs out. Mark on 'Six inches', figure falls on 'knock'."
+  },
+  {
+   "line": "Just twelve inches of rushing water can carry away most cars.",
+   "see": "The ruler slider jumps to 12 IN; a small sedan rolls in, water reaches the middle of its wheels and the car lifts and drifts sideways downstream. Slider on 'twelve inches', car floats on 'carry away'."
+  },
+  {
+   "line": "Twelve inches, about the length of a ruler.",
+   "see": "Big answer stamp 12 IN over the ruler, a school ruler flips up beside the drifting car at the same scale. Stamp on 'Twelve inches', ruler flip on 'ruler'."
+  },
+  {
+   "line": "Two feet can carry away SUVs and trucks.",
+   "see": "Water rises to a 2 FT mark; a tall SUV and a pickup tilt and get dragged off the road one after the other. Mark on 'Two feet', vehicles move on 'SUVs and trucks'."
+  },
+  {
+   "line": "And the road under that water may have already collapsed.",
+   "see": "Cut-away under the water surface: the asphalt ends in a broken edge and a dark hole where the road used to be. Cut-away on 'under', crack and drop on 'collapsed'."
+  },
+  {
+   "line": "Over half of flood drownings happen when someone drives into flood water.",
+   "see": "A bar splits in two, the larger half fills with a car icon and the label OVER HALF; a small wave icon covers the rest. Split on 'Over half', car fills on 'drives'."
+  },
+  {
+   "line": "So turn around, and never drive around the barriers.",
+   "see": "Top-down road: the hero's car does a U-turn away from the water, a striped barrier pops up in front of the flood and a dotted path around it gets a red X. U-turn on 'turn around', X on 'barriers'."
+  }
+ ],
+ "end": {
+  "line": "When the road ahead disappears under water, turn around, don't drown.",
+  "see": "Back to the windshield view from the hook, the water across the road; the car's view swings away as it turns and the road behind it is dry. Water on 'disappears', swing on 'turn around', last frame = hook frame."
+ },
+ "description": "The road ahead is under moving water. Guess how many inches it takes to carry your car away. Turn around, don't drown.",
+ "tags": [
+  "#flood",
+  "#driving",
+  "#weather",
+  "#safety",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "A mere 6 inches of fast-moving flood water can knock over an adult.",
+   "source": "US National Weather Service https://www.weather.gov/safety/flood-turn-around-dont-drown (OK-number)"
+  },
+  {
+   "claim": "It takes just 12 inches of rushing water to carry away most cars and just 2 feet of rushing water can carry away SUVs and trucks.",
+   "source": "US National Weather Service https://www.weather.gov/safety/flood-turn-around-dont-drown (OK-number)"
+  },
+  {
+   "claim": "The CDC reports that over half of all flood-related drownings occur when a vehicle is driven into hazardous flood water.",
+   "source": "US National Weather Service https://www.weather.gov/safety/flood-turn-around-dont-drown (OK-number)"
+  },
+  {
+   "claim": "Never drive around the barriers blocking a flooded road; the road may have collapsed under that water.",
+   "source": "US National Weather Service https://www.weather.gov/safety/flood-turn-around-dont-drown"
+  }
+ ],
+ "notes": "Answer for the guess: twelve inches (most cars). The six-inch fact is about a person on foot, so the animation must show a walking figure there, not a car. 'About the length of a ruler' = 12 in = 1 ft, unit fact. Keep units in inches/feet as NWS gives them; if a metric subtitle is added: 15 cm, 30 cm, 60 cm (rounded conversions, mark as approx.). 'Over half' is of flood-related drownings (CDC via NWS), not all flood deaths. No escape-from-a-sinking-car content (043 covers it). Left out: walking into flood water is the next biggest cause (OK, NWS, word budget). Planned on-screen numbers: '? in', 6 IN, 12 IN, 2 FT, OVER HALF. Big number: twelve inches."
+}

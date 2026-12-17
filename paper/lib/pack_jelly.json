@@ -1,0 +1,460 @@
+{
+ "moments": {
+  "jsea": {
+   "dur": 1.0,
+   "noblink": true,
+   "sfx": {
+    "": [],
+    "pulse": [
+     [
+      "swell.wav",
+      0,
+      0.4
+     ]
+    ],
+    "sting": [
+     [
+      "whoosh.wav",
+      -0.12,
+      0.5
+     ],
+     [
+      "sub_hit.wav",
+      0.05,
+      0.6
+     ],
+     [
+      "thud.wav",
+      0.05,
+      0.5
+     ]
+    ],
+    "away": [
+     [
+      "whoosh.wav",
+      0,
+      0.35
+     ]
+    ],
+    "tropic": [
+     [
+      "swell.wav",
+      0,
+      0.45
+     ],
+     [
+      "sparkle.wav",
+      0.2,
+      0.35
+     ]
+    ],
+    "box": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ],
+     [
+      "wobble.wav",
+      0.3,
+      0.35
+     ]
+    ],
+    "warn": [
+     [
+      "heartbeat.wav",
+      0,
+      0.6
+     ],
+     [
+      "heartbeat.wav",
+      0.45,
+      0.6
+     ],
+     [
+      "beep.wav",
+      0,
+      0.35
+     ]
+    ],
+    "heal": [
+     [
+      "sparkle.wav",
+      0,
+      0.5
+     ],
+     [
+      "air_low.wav",
+      0,
+      0.3
+     ]
+    ]
+   }
+  },
+  "jlab": {
+   "dur": 1.0,
+   "sfx": {
+    "": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ],
+     [
+      "pop.wav",
+      0.12,
+      0.4
+     ]
+    ],
+    "cells": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ],
+     [
+      "pop.wav",
+      0.2,
+      0.35
+     ],
+     [
+      "pop.wav",
+      0.4,
+      0.35
+     ]
+    ],
+    "loaded": [
+     [
+      "swell.wav",
+      0,
+      0.4
+     ],
+     [
+      "thud.wav",
+      0.25,
+      0.5
+     ]
+    ],
+    "lab": [
+     [
+      "paper.wav",
+      0,
+      0.4
+     ],
+     [
+      "pop.wav",
+      0.1,
+      0.35
+     ]
+    ],
+    "pee": [
+     [
+      "pour.wav",
+      0,
+      0.35
+     ],
+     [
+      "pop.wav",
+      0.32,
+      0.4
+     ]
+    ],
+    "fire": [
+     [
+      "whoosh.wav",
+      0,
+      0.45
+     ],
+     [
+      "sub_hit.wav",
+      0.05,
+      0.5
+     ],
+     [
+      "tick.wav",
+      0.12,
+      0.4
+     ]
+    ],
+    "fresh": [
+     [
+      "pour.wav",
+      0,
+      0.35
+     ],
+     [
+      "pop.wav",
+      0.32,
+      0.4
+     ]
+    ],
+    "same": [
+     [
+      "whoosh.wav",
+      0,
+      0.45
+     ],
+     [
+      "sub_hit.wav",
+      0.05,
+      0.5
+     ],
+     [
+      "tick.wav",
+      0.12,
+      0.4
+     ]
+    ],
+    "off": [
+     [
+      "whoosh.wav",
+      0,
+      0.35
+     ]
+    ]
+   }
+  },
+  "jpain": {
+   "dur": 1.0,
+   "sfx": {
+    "": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "paper.wav",
+      0,
+      0.35
+     ]
+    ],
+    "drop": [
+     [
+      "whoosh.wav",
+      0,
+      0.35
+     ],
+     [
+      "sparkle.wav",
+      0.7,
+      0.45
+     ]
+    ]
+   }
+  },
+  "jcare": {
+   "dur": 1.2,
+   "sfx": {
+    "pour": [
+     [
+      "pour.wav",
+      0.1,
+      0.5
+     ]
+    ],
+    "lift": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ],
+     [
+      "pop.wav",
+      0.45,
+      0.4
+     ],
+     [
+      "whoosh.wav",
+      0.65,
+      0.35
+     ]
+    ],
+    "tub": [
+     [
+      "pour.wav",
+      0,
+      0.45
+     ],
+     [
+      "swell.wav",
+      0.1,
+      0.35
+     ]
+    ],
+    "therm": [
+     [
+      "fill.wav",
+      0,
+      0.4
+     ],
+     [
+      "pop.wav",
+      0.55,
+      0.45
+     ]
+    ],
+    "toilet": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ],
+     [
+      "pour.wav",
+      0.45,
+      0.45
+     ],
+     [
+      "whoosh.wav",
+      0.7,
+      0.4
+     ]
+    ],
+    "burst": [
+     [
+      "whoosh.wav",
+      0,
+      0.45
+     ],
+     [
+      "air_low.wav",
+      0,
+      0.4
+     ],
+     [
+      "pop.wav",
+      0.1,
+      0.4
+     ]
+    ]
+   }
+  },
+  "jcard": {
+   "dur": 1.0,
+   "sfx": {
+    "tap": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "thud.wav",
+      0.32,
+      0.55
+     ]
+    ],
+    "hand": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "thud.wav",
+      0.32,
+      0.55
+     ]
+    ],
+    "clock": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "tick.wav",
+      0.3,
+      0.4
+     ],
+     [
+      "tick.wav",
+      0.6,
+      0.4
+     ],
+     [
+      "tick.wav",
+      0.9,
+      0.4
+     ]
+    ],
+    "phone": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "beep.wav",
+      0.3,
+      0.45
+     ],
+     [
+      "beep.wav",
+      0.75,
+      0.45
+     ]
+    ]
+   }
+  },
+  "jface": {
+   "dur": 0.6,
+   "noblink": true,
+   "sfx": []
+  },
+  "jshin": {
+   "dur": 1.0,
+   "sfx": {
+    "": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ],
+     [
+      "pop.wav",
+      0.12,
+      0.4
+     ]
+    ],
+    "wash": [
+     [
+      "pour.wav",
+      0,
+      0.5
+     ],
+     [
+      "swell.wav",
+      0.15,
+      0.3
+     ]
+    ],
+    "peel": [
+     [
+      "whoosh.wav",
+      0,
+      0.35
+     ],
+     [
+      "pop.wav",
+      0.28,
+      0.45
+     ],
+     [
+      "whoosh.wav",
+      0.5,
+      0.4
+     ]
+    ],
+    "off": [
+     [
+      "whoosh.wav",
+      0,
+      0.3
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,418 @@
+{
+ "v": 2,
+ "topic": "How deep has a human gone on one single breath?",
+ "slug": "one-breath-down",
+ "title": "One Breath Down",
+ "idea": "On one breath a man reached two hundred fourteen meters, while the pressure squeezed his lungs and his body slowed his heart and pulled blood into his chest.",
+ "test": {
+  "hook": "A",
+  "engage": "guess_number"
+ },
+ "hook": "How deep can a human go on one single breath?",
+ "banner": [
+  "ONE BREATH",
+  "DOWN"
+ ],
+ "env": "field",
+ "scene": "meadow",
+ "mood_music": "wonder",
+ "face0": "smile",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "brown",
+  "outfit": "suit",
+  "hairStyle": "bald",
+  "suit": "#2a2f3a",
+  "suitDark": "#1c2029",
+  "patch": "#2bc4d8"
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "fdsea",
+   "at": "@0.0"
+  },
+  {
+   "r": "fdsea",
+   "at": "@0.1",
+   "arg": "rock"
+  },
+  {
+   "r": "fdsea",
+   "at": "deep",
+   "arg": "arrow"
+  },
+  {
+   "r": "breath",
+   "at": "breath",
+   "arg": "hold",
+   "o": {
+    "ring": false
+   }
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Lock in your guess, in meters.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "fddive",
+       "at": "@0.0",
+       "arg": "in"
+      },
+      {
+       "r": "fdguess",
+       "at": "guess",
+       "arg": ""
+      },
+      {
+       "r": "fdguess",
+       "at": "meters",
+       "arg": "lock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Every ten meters down, the water adds another atmosphere of pressure.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "fddive",
+       "at": "Every",
+       "arg": "to",
+       "o": {
+        "d": 5,
+        "dur": 0.3
+       }
+      },
+      {
+       "r": "fdpress",
+       "at": "ten",
+       "arg": "1",
+       "o": {
+        "d": 10
+       }
+      },
+      {
+       "r": "fdguess",
+       "at": "water",
+       "arg": "small"
+      },
+      {
+       "r": "fdpress",
+       "at": "atmosphere",
+       "arg": "2",
+       "o": {
+        "d": 20
+       }
+      },
+      {
+       "r": "fdpress",
+       "at": "pressure",
+       "arg": "3",
+       "o": {
+        "d": 30
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "So your lungs shrink as the dive goes deeper.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "at": "So",
+       "arg": "fdpress"
+      },
+      {
+       "r": "fdbody",
+       "at": "lungs",
+       "arg": "lungs"
+      },
+      {
+       "r": "fdbody",
+       "at": "shrink",
+       "arg": "squeeze",
+       "o": {
+        "d": 40
+       }
+      },
+      {
+       "r": "fdbody",
+       "at": "deeper",
+       "arg": "squeeze2",
+       "o": {
+        "d": 50
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Your heart slows down, in some divers to just twenty or thirty beats a minute.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "fdbody",
+       "at": "heart",
+       "arg": "heart"
+      },
+      {
+       "r": "fdbody",
+       "at": "slows",
+       "arg": "slow",
+       "o": {
+        "d": 60
+       }
+      },
+      {
+       "r": "fdbody",
+       "at": "twenty",
+       "arg": "bpm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "And blood shifts from your arms and legs into your chest.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "fdbody",
+       "at": "blood",
+       "arg": "blood"
+      },
+      {
+       "r": "fdbody",
+       "at": "shifts",
+       "arg": "shift",
+       "o": {
+        "d": 70
+       }
+      },
+      {
+       "r": "fdbody",
+       "at": "chest",
+       "arg": "glow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "The answer: two hundred fourteen meters, Herbert Nitsch's AIDA world record from two thousand seven.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "at": "answer",
+       "arg": "fdbody"
+      },
+      {
+       "r": "fddive",
+       "at": "answer",
+       "arg": "plunge",
+       "o": {
+        "d": 214,
+        "dur": 1.21
+       }
+      },
+      {
+       "r": "fdguess",
+       "at": "fourteen",
+       "arg": "land"
+      },
+      {
+       "r": "fdtag",
+       "at": "Nitsch's",
+       "arg": "name"
+      },
+      {
+       "r": "fdtag",
+       "at": "record",
+       "arg": "medal"
+      },
+      {
+       "r": "fdtag",
+       "at": "seven",
+       "arg": "x22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Five years later he went deeper, and surfaced with severe decompression sickness.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "at": "Five",
+       "arg": "fd_name,fd_medal,fd_x22"
+      },
+      {
+       "r": "fdguess",
+       "at": "Five",
+       "arg": "small2"
+      },
+      {
+       "r": "fddive",
+       "at": "deeper",
+       "arg": "to",
+       "o": {
+        "d": 253,
+        "dur": 0.6,
+        "hideFlags": 1
+       }
+      },
+      {
+       "r": "fdtag",
+       "at": "deeper",
+       "arg": "guin"
+      },
+      {
+       "r": "fddive",
+       "at": "surfaced",
+       "arg": "surface"
+      },
+      {
+       "r": "fdtag",
+       "at": "decompression",
+       "arg": "warn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Trained freedivers never dive alone.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "at": "Trained",
+       "arg": "fd_guin,fd_warn"
+      },
+      {
+       "r": "fddive",
+       "at": "Trained",
+       "arg": "buddy"
+      },
+      {
+       "r": "fdtag",
+       "at": "alone",
+       "arg": "alone"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "So one single breath can take a human two hundred fourteen meters down.",
+  "do": [
+   {
+    "r": "clear",
+    "at": "So",
+    "arg": "fddive,fdguess,fd_alone,breath,face"
+   },
+   {
+    "r": "breath",
+    "at": "breath",
+    "arg": "hold",
+    "o": {
+     "ring": false
+    }
+   },
+   {
+    "r": "fdguess",
+    "at": "fourteen",
+    "arg": "show"
+   },
+   {
+    "r": "fdsea",
+    "at": "down",
+    "arg": "rock",
+    "o": {
+     "short": 1
+    }
+   }
+  ]
+ },
+ "description": "How deep can a human go on one breath? Guess first. The pressure squeezes your lungs, your heart slows, and blood moves into your chest. Trained freedivers never dive alone.",
+ "tags": [
+  "#freediving",
+  "#ocean",
+  "#humanbody",
+  "#records",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "AIDA No Limit world record (men): Herbert Nitsch, 214 m, 9 June 2007; still the top entry of the AIDA No Limit record list.",
+   "source": "AIDA International https://www.aidainternational.org/WorldRecords/History/NoLimit (OK-number); Frontiers in Physiology 2021 https://www.frontiersin.org/articles/10.3389/fphys.2021.639377/full"
+  },
+  {
+   "claim": "Guinness lists 253 m by Herbert Nitsch, Santorini, 6 June 2012, as the deepest no-limit freedive; afterwards he experienced severe decompression sickness.",
+   "source": "Guinness World Records https://www.guinnessworldrecords.com/world-records/673884-deepest-no-limit-freedive-male"
+  },
+  {
+   "claim": "For every 33 feet (10.06 meters) you go down, the pressure increases by one atmosphere.",
+   "source": "NOAA National Ocean Service https://oceanservice.noaa.gov/facts/pressure.html (OK-number)"
+  },
+  {
+   "claim": "By Boyle's law lung volume decreases with depth; blood shifts into the chest; peripheral vasoconstriction; heart rates reported as low as 20–30 beats per minute.",
+   "source": "Patrician et al., Frontiers in Physiology 2021 https://www.frontiersin.org/articles/10.3389/fphys.2021.639377/full (OK-number)"
+  },
+  {
+   "claim": "Never dive alone, and never hyperventilate prior to your dive.",
+   "source": "Divers Alert Network https://dan.org/?p=45203"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 0,
+ "factcheck": {
+  "date": "2026-11-28",
+  "ok": true,
+  "by": "claude",
+  "note": "From FACTS-batch-051-054.md (052): 214 m no-limits = AIDA world record, Herbert Nitsch 2007 (AIDA records list; Frontiers in Physiology 2021). 253 m shown only as a small '253 M (GUINNESS)' tag, never called a world record. +1 atm per 10 m of sea water (NOAA). Lung volume shrinks with depth, blood shift to the chest, heart rate 20-30 bpm in some divers (on screen 'IN SOME DIVERS') (Frontiers 2021). 137 M fins-only landmark from AIDA list. 'About 22x the pressure' derived (1 + 214/10 = 22.4 atm), on screen only. Decompression sickness risk and never dive alone (DAN). No lung-size comparisons."
+ }
+}
