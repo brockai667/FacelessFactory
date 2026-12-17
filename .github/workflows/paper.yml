@@ -12,6 +12,9 @@ on:
       publish:
         description: "Publikovať cez Buffer? (yes/no/check = len overiť token)"
         default: "no"
+      slot:
+        description: "Hodina zverejnenia (Bratislava), napr. 22 = dnes o 22:00"
+        default: "11"
   schedule:                          # 20:41 UTC večer vopred (cron mešká 4-6 h) -> video v TikTok appke do 10:00 SK; YT/IG ostáva slot 11:00 (BUFFER_SLOT_HOURS)
     - cron: "41 20 * * *"
 
@@ -107,7 +110,7 @@ jobs:
           CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
           CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BUFFER_SLOT_HOURS: "11"      # 1 video denne o 11:00 Bratislava (09:00 UTC = najlepšie okno siete 08-12 UTC)
+          BUFFER_SLOT_HOURS: ${{ github.event.inputs.slot || '11' }}      # 1 video denne o 11:00 Bratislava (09:00 UTC = najlepšie okno siete 08-12 UTC)
           BUFFER_SKIP: "tiktok"        # user 27.10.: TikTok nahráva z mobilu appkou TikTok Nahrávač (popis ide do release 'captions')
           PYTHONIOENCODING: utf-8
         run: |
