@@ -1,0 +1,159 @@
+{
+ "v": 2,
+ "topic": "Your Christmas tree just caught fire. How long until the whole room burns?",
+ "slug": "christmas-tree-fire",
+ "title": "Your Tree Is On Fire",
+ "idea": "A dry Christmas tree turns a room deadly in under a minute, so the only move is to get out, close the door and call from outside.",
+ "test": {
+  "hook": "A",
+  "engage": "choice_ab"
+ },
+ "hook": "Your tree catches fire. How long until the room burns?",
+ "banner": [
+  "TREE ON",
+  "FIRE"
+ ],
+ "env": "room",
+ "scene": "couch",
+ "mood_music": "tense",
+ "face0": "smile",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "light",
+  "outfit": "tshirt",
+  "hairStyle": "curly",
+  "hair": "#7a4a26",
+  "suit": "#b3262e",
+  "suitDark": "#8a1c23",
+  "pants": "#2f3b5a",
+  "pantsDark": "#222b44"
+ },
+ "cta": false,
+ "hook_do": [
+  {"r": "xfroom", "at": "@0.0"},
+  {"r": "xfroom", "arg": "spark", "at": "catches"},
+  {"r": "xfhero", "arg": "look", "at": "fire"},
+  {"r": "xfhero", "arg": "shock", "at": "burns"}
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Pick one. A, under one minute. B, about ten minutes.",
+   "shots": [{"type": "world", "do": [
+    {"r": "choice", "arg": "A", "at": "A", "o": {"text": "<span style=\"font-size:62px\">UNDER 1 MIN</span>"}},
+    {"r": "choice", "arg": "B", "at": "B", "o": {"text": "<span style=\"font-size:62px\">10 MINUTES</span>"}}
+   ]}]
+  },
+  {
+   "label": "",
+   "line": "It's A. A dry tree bursts into flames in under seven seconds.",
+   "shots": [{"type": "world", "do": [
+    {"r": "pick", "arg": "A", "at": "It's", "o": {"mark": "ok"}},
+    {"r": "choice", "arg": "small", "at": "dry"},
+    {"r": "xfroom", "arg": "burst", "at": "bursts"},
+    {"r": "stamp", "arg": "7 SECONDS", "at": "seven", "o": {"y": 1180, "size": 96, "hold": 0.9}}
+   ]}]
+  },
+  {
+   "label": "",
+   "line": "Flames hit the ceiling, and hot smoke rolls across the room.",
+   "shots": [{"type": "world", "do": [
+    {"r": "choice", "arg": "off", "at": "Flames"},
+    {"r": "xfhero", "arg": "look", "at": "ceiling", "o": {"face": "shocked"}},
+    {"r": "xfroom", "arg": "ceil", "at": "smoke"}
+   ]}]
+  },
+  {
+   "label": "",
+   "line": "In one test, the whole room was ablaze in under a minute.",
+   "shots": [{"type": "world", "do": [
+    {"r": "xfhero", "arg": "shock", "at": "whole"},
+    {"r": "xfroom", "arg": "blaze", "at": "ablaze"},
+    {"r": "stamp", "arg": "UNDER 1 MINUTE", "at": "under", "o": {"y": 1180, "size": 88, "hold": 1.0}}
+   ]}]
+  },
+  {
+   "label": "",
+   "line": "At eye level, the air can reach six hundred degrees.",
+   "shots": [{"type": "world", "do": [
+    {"r": "xfhero", "arg": "look", "at": "eye"},
+    {"r": "xfheat", "at": "eye"}
+   ]}]
+  },
+  {
+   "label": "",
+   "line": "So don't fight it. Get out, and close the door behind you.",
+   "shots": [{"type": "world", "do": [
+    {"r": "clear", "arg": "xfheat", "at": "So"},
+    {"r": "stamp", "arg": "DON'T FIGHT IT", "at": "fight", "o": {"y": 1180, "size": 88, "hold": 0.7}},
+    {"r": "xfhero", "arg": "run", "at": "Get"},
+    {"r": "xfdoor", "at": "close"}
+   ]}]
+  },
+  {
+   "label": "",
+   "line": "Then call nine one one from outside, and stay out.",
+   "shots": [{"type": "world", "do": [
+    {"r": "xfout", "at": "Then"},
+    {"r": "clear", "arg": "xfdoor,xfpose", "at": "Then"},
+    {"r": "xfout", "arg": "call", "at": "call"},
+    {"r": "stamp", "arg": "STAY OUT", "at": "stay", "o": {"y": 1180, "size": 96, "hold": 0.8}}
+   ]}]
+  }
+ ],
+ "end": {
+  "line": "Under a minute. So water your tree every day, before it catches.",
+  "do": [
+   {"r": "clear", "arg": "xfcall,xfout,xfface,xfdoor,xfpose,xfsmoke,xffire,xfheat", "at": "Under"},
+   {"r": "xfwater", "at": "water"}
+  ]
+ },
+ "description": "Your Christmas tree catches fire. How long until the whole room burns? Less than you think, and here is what to do.",
+ "tags": [
+  "#christmas",
+  "#firesafety",
+  "#christmastree",
+  "#survival",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Once ignited, a dry Fraser fir bursts into flames in less than 7 seconds; a dry tree can make the fire flash over and move through the house.",
+   "source": "NIST (2010) https://www.nist.gov/news-events/news/2010/12/fiery-video-shows-moisture-main-ingredient-safe-christmas-tree"
+  },
+  {
+   "claim": "In a NIST test with a dry Scotch pine in a furnished room, all is ablaze and the room is in total darkness within 46 seconds (under a minute).",
+   "source": "NIST (2010) https://www.nist.gov/news-events/news/2010/12/fiery-video-shows-moisture-main-ingredient-safe-christmas-tree"
+  },
+  {
+   "claim": "In an unwatered-tree test the smoke layer at the ceiling grows rapidly in a living-room-size space, leading to flashover.",
+   "source": "NIST Christmas tree fire research https://www.nist.gov/property-fieldsection/video-fire-safety-holidays ; NIST TN 2131 https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2131.pdf"
+  },
+  {
+   "claim": "Room temperatures in a fire can be 100 degrees at floor level and rise to 600 degrees at eye level; in less than 30 seconds a small flame can turn into a major fire.",
+   "source": "Ready.gov (FEMA) https://www.ready.gov/home-fires"
+  },
+  {
+   "claim": "If the smoke alarm sounds, get out and stay out, never go back inside; call the fire department from outside your home; close doors behind you as you leave.",
+   "source": "NFPA escape planning tips (as republished by Portage WI https://www.portagewi.gov/documents/548/Escape-Planning__1_.pdf and Vail Fire https://www.vail.gov/government/departments/fire/prevention-bureau/fire-escape-planning); USFA https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/ (close the door behind you, go outside and call the fire department)"
+  },
+  {
+   "claim": "A dry Christmas tree can burn very hot and very fast; water your Christmas tree every day.",
+   "source": "USFA (FEMA) https://usfa.fema.gov/prevention/home-fires/prevent-fires/holiday"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 1,
+ "factcheck": {
+  "date": "2026-12-17",
+  "ok": true,
+  "by": "claude",
+  "note": "Checked on the web 17.12.2026: under seven seconds (NIST Fraser fir), whole room ablaze in under a minute (NIST Scotch pine furnished room, 46 s; said as 'in one test'), smoke layer at ceiling -> flashover (NIST), 600 degrees at eye level (Ready.gov, US page so °F shown), get out / stay out / call from outside / close doors (NFPA tips via fire departments, USFA), water the tree every day (USFA). 'Don't fight it' paraphrases the get-out-and-stay-out rule. On-screen numbers: 7 SECONDS, UNDER 1 MIN(UTE), 10 MINUTES (wrong option), 600°F, 9-1-1."
+ }
+}

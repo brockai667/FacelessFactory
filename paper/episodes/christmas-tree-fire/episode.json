@@ -1,0 +1,330 @@
+{
+ "title": "Your Tree Is On Fire",
+ "hook": [
+  "TREE ON",
+  "FIRE"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "gap": 0.14,
+ "tail": 0.85,
+ "bg": "#e8a18c",
+ "accent": "#2a74b3",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "libs": [
+  "core.js",
+  "fx.js",
+  "env_room.js",
+  "char_biped.js",
+  "recipes.js",
+  "moments.js",
+  "pack_xmasfire.js"
+ ],
+ "description": "Your Christmas tree catches fire. How long until the whole room burns? Less than you think, and here is what to do.\n#christmas #firesafety #christmastree #survival #mindblown\nNot medical advice.",
+ "music": {
+  "file": "C:\\Users\\damia\\FacelessFactory-paper-v2\\paper\\assets\\music\\Lightless Dawn.mp3",
+  "at": 8.0,
+  "vol": 2.67,
+  "credit": "Music: \"Lightless Dawn\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ "lines": {
+  "hook": "Your tree catches fire. How long until the room burns?",
+  "b1": "Pick one. A, under one minute. B, about ten minutes.",
+  "b2": "It's A. A dry tree bursts into flames in under seven seconds.",
+  "b3": "Flames hit the ceiling, and hot smoke rolls across the room.",
+  "b4": "In one test, the whole room was ablaze in under a minute.",
+  "b5": "At eye level, the air can reach six hundred degrees.",
+  "b6": "So don't fight it. Get out, and close the door behind you.",
+  "b7": "Then call nine one one from outside, and stay out.",
+  "end": "Under a minute. So water your tree every day, before it catches."
+ },
+ "sfx": [
+  [
+   "pop.wav",
+   "hook:catches",
+   0.0,
+   0.5
+  ],
+  [
+   "sparkle.wav",
+   "hook:catches",
+   0.0,
+   0.4
+  ],
+  [
+   "swell.wav",
+   "hook:catches",
+   0.2,
+   0.3
+  ],
+  [
+   "wobble.wav",
+   "hook:fire",
+   0.0,
+   0.3
+  ],
+  [
+   "pop.wav",
+   "hook:burns",
+   0.0,
+   0.4
+  ],
+  [
+   "pop.wav",
+   "b1:a",
+   0,
+   0.7
+  ],
+  [
+   "paper.wav",
+   "b1:a",
+   0,
+   0.5
+  ],
+  [
+   "pop.wav",
+   "b1:b",
+   0,
+   0.7
+  ],
+  [
+   "paper.wav",
+   "b1:b",
+   0,
+   0.5
+  ],
+  [
+   "pop.wav",
+   "b2:its",
+   0,
+   0.6
+  ],
+  [
+   "thud.wav",
+   "b2:its",
+   0.24,
+   0.5
+  ],
+  [
+   "whoosh.wav",
+   "b2:dry",
+   0,
+   0.3
+  ],
+  [
+   "whoosh.wav",
+   "b2:bursts",
+   -0.05,
+   0.6
+  ],
+  [
+   "sub_hit.wav",
+   "b2:bursts",
+   0.0,
+   0.6
+  ],
+  [
+   "rumble.wav",
+   "b2:bursts",
+   0.1,
+   0.5
+  ],
+  [
+   "thud.wav",
+   "b2:seven",
+   0.1,
+   0.85
+  ],
+  [
+   "sub_hit.wav",
+   "b2:seven",
+   0.1,
+   0.4
+  ],
+  [
+   "wobble.wav",
+   "b3:ceiling",
+   0.0,
+   0.3
+  ],
+  [
+   "air_low.wav",
+   "b3:smoke",
+   0.0,
+   0.55
+  ],
+  [
+   "rumble.wav",
+   "b3:smoke",
+   0.3,
+   0.35
+  ],
+  [
+   "pop.wav",
+   "b4:whole",
+   0.0,
+   0.4
+  ],
+  [
+   "sub_hit.wav",
+   "b4:ablaze",
+   0.0,
+   0.7
+  ],
+  [
+   "whoosh.wav",
+   "b4:ablaze",
+   -0.05,
+   0.6
+  ],
+  [
+   "rumble.wav",
+   "b4:ablaze",
+   0.1,
+   0.6
+  ],
+  [
+   "thud.wav",
+   "b4:under",
+   0.1,
+   0.85
+  ],
+  [
+   "sub_hit.wav",
+   "b4:under",
+   0.1,
+   0.4
+  ],
+  [
+   "wobble.wav",
+   "b5:eye",
+   0.0,
+   0.3
+  ],
+  [
+   "pop.wav",
+   "b5:eye",
+   0.0,
+   0.45
+  ],
+  [
+   "swell.wav",
+   "b5:eye",
+   0.2,
+   0.35
+  ],
+  [
+   "thud.wav",
+   "b5:eye",
+   1.2,
+   0.5
+  ],
+  [
+   "thud.wav",
+   "b6:fight",
+   0.1,
+   0.85
+  ],
+  [
+   "sub_hit.wav",
+   "b6:fight",
+   0.1,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b6:get",
+   0.1,
+   0.5
+  ],
+  [
+   "whoosh.wav",
+   "b6:close",
+   0.0,
+   0.45
+  ],
+  [
+   "rumble.wav",
+   "b6:close",
+   0.1,
+   0.35
+  ],
+  [
+   "thud.wav",
+   "b6:close",
+   0.5,
+   0.7
+  ],
+  [
+   "sub_hit.wav",
+   "b6:close",
+   0.5,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b7:then",
+   -0.05,
+   0.4
+  ],
+  [
+   "pop.wav",
+   "b7:call",
+   0.0,
+   0.4
+  ],
+  [
+   "beep.wav",
+   "b7:call",
+   0.3,
+   0.4
+  ],
+  [
+   "beep.wav",
+   "b7:call",
+   0.6,
+   0.4
+  ],
+  [
+   "beep.wav",
+   "b7:call",
+   0.9,
+   0.4
+  ],
+  [
+   "thud.wav",
+   "b7:stay",
+   0.1,
+   0.85
+  ],
+  [
+   "sub_hit.wav",
+   "b7:stay",
+   0.1,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "end:water",
+   0.0,
+   0.35
+  ],
+  [
+   "pour.wav",
+   "end:water",
+   0.5,
+   0.5
+  ],
+  [
+   "sparkle.wav",
+   "end:water",
+   1.0,
+   0.4
+  ]
+ ]
+}

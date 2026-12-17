@@ -1,0 +1,10 @@
+{"moments": {
+ "xfroom": {"dur": 1.0, "noblink": true, "sfx": {"": [], "spark": [["pop.wav", 0, 0.5], ["sparkle.wav", 0, 0.4], ["swell.wav", 0.2, 0.3]],
+   "burst": [["whoosh.wav", -0.05, 0.6], ["sub_hit.wav", 0, 0.6], ["rumble.wav", 0.1, 0.5]], "ceil": [["air_low.wav", 0, 0.55], ["rumble.wav", 0.3, 0.35]],
+   "blaze": [["sub_hit.wav", 0, 0.7], ["whoosh.wav", -0.05, 0.6], ["rumble.wav", 0.1, 0.6]]}},
+ "xfhero": {"dur": 0.6, "noblink": true, "sfx": {"look": [["wobble.wav", 0, 0.3]], "shock": [["pop.wav", 0, 0.4]], "run": [["whoosh.wav", 0.1, 0.5]]}},
+ "xfheat": {"dur": 1.5, "noblink": true, "sfx": [["pop.wav", 0, 0.45], ["swell.wav", 0.2, 0.35], ["thud.wav", 1.2, 0.5]]},
+ "xfdoor": {"dur": 1.0, "noblink": true, "sfx": [["whoosh.wav", 0, 0.45], ["rumble.wav", 0.1, 0.35], ["thud.wav", 0.5, 0.7], ["sub_hit.wav", 0.5, 0.4]]},
+ "xfout": {"dur": 1.0, "noblink": true, "sfx": {"": [["whoosh.wav", -0.05, 0.4]], "call": [["pop.wav", 0, 0.4], ["beep.wav", 0.3, 0.4], ["beep.wav", 0.6, 0.4], ["beep.wav", 0.9, 0.4]]}},
+ "xfwater": {"dur": 1.3, "noblink": true, "sfx": [["whoosh.wav", 0, 0.35], ["pour.wav", 0.5, 0.5], ["sparkle.wav", 1.0, 0.4]]}
+}}
