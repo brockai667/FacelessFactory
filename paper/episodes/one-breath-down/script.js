@@ -24,8 +24,9 @@ R.camSet("wide", 0); PF.CAM(1.05, 560, 920, 0, T.b1 - 0.05, "sine.inOut"); R.cam
 R.setFace(0, "smile", 0); hero.look(0, 0, 0, 0);
 
 PF.M.fdsea((s0("hook") + 0.0), null, T.b1, {});
-PF.M.fdsea((s0("hook") + 0.1), "rock", T.b1, {});
-PF.M.fdsea(at("hook", "deep"), "arrow", T.b1, {});
+PF.M.fdsea((s0("hook") + 0.0), "arrow", T.b1, {"pre": 1, "big": 1.45});
+PF.M.fdsea(at("hook", "deep"), "rock", T.b1, {"zoom": 1.25, "hold": 0.95});
+PF.M.fdsea(at("hook", "one"), "rock", T.b1, {"short": 1});
 PF.M.breath(at("hook", "breath"), "hold", T.b1, {"ring": false});
 PF.O("#hook", 1, 0, T.b1 - 0.25, 0.22);
 
@@ -34,13 +35,15 @@ F("body", T.b1 + 0.1);
 F(PF.M.fddive((s0("b1") + 0.0), "in", s0("b2"), {}), (s0("b1") + 0.0));
 F(PF.M.fdguess(at("b1", "guess"), "", s0("b2"), {}), at("b1", "guess"));
 F(PF.M.fdguess(at("b1", "meters"), "lock", s0("b2"), {}), at("b1", "meters"));
+F(PF.M.fddive(at("b1", "meters"), "jolt", s0("b2"), {"s": 1.15}), at("b1", "meters"));
 
-// ===== : Every ten meters down, the water adds another atmosphere of pressure.
+// ===== : Every ten meters down, the water squeezes you with another atmosphere of pressure.
 F("body", T.b2 + 0.1);
-F(PF.M.fddive(at("b2", "every"), "to", s0("b3"), {"d": 5, "dur": 0.3}), at("b2", "every"));
-F(PF.M.fdpress(at("b2", "ten"), "1", s0("b3"), {"d": 10}), at("b2", "ten"));
+F(PF.M.fddive(at("b2", "every"), "to", s0("b3"), {"d": 5, "dur": 0.3, "jolt": 1.15}), at("b2", "every"));
+F(PF.M.fdpress(at("b2", "ten"), "1", s0("b3"), {"d": 10, "jolt": 1.12}), at("b2", "ten"));
 F(PF.M.fdguess(at("b2", "water"), "small", s0("b3"), {}), at("b2", "water"));
-F(PF.M.fdpress(at("b2", "atmosphere"), "2", s0("b3"), {"d": 20}), at("b2", "atmosphere"));
+F(PF.M.fddive(at("b2", "squeezes"), "jolt", s0("b3"), {"s": 1.15}), at("b2", "squeezes"));
+F(PF.M.fdpress(at("b2", "atmosphere"), "2", s0("b3"), {"d": 20, "jolt": 1.12}), at("b2", "atmosphere"));
 F(PF.M.fdpress(at("b2", "pressure"), "3", s0("b3"), {"d": 30}), at("b2", "pressure"));
 
 // ===== : So your lungs shrink as the dive goes deeper.
@@ -89,9 +92,10 @@ F(PF.M.clear(at("b8", "trained"), "fd_guin,fd_warn", s0("end"), {}), at("b8", "t
 F(PF.M.fddive(at("b8", "trained"), "buddy", s0("end"), {}), at("b8", "trained"));
 F(PF.M.fdtag(at("b8", "alone"), "alone", s0("end"), {}), at("b8", "alone"));
 
-// ===== KONIEC: So one single breath can take a human two hundred fourteen meters down.
+// ===== KONIEC: Was your guess close? Comment your number. One single breath can take a human two hundred fourteen meters down.
 F("body", T.end + 0.1);
-F(PF.M.clear(at("end", "so"), "fddive,fdguess,fd_alone,breath,face", T.tot, {}), at("end", "so"));
+F(PF.M.clear(at("end", "was"), "fddive,fdguess,fd_alone,breath,face", T.tot, {}), at("end", "was"));
+F(PF.M.stamp(at("end", "comment"), "COMMENT|YOUR NUMBER", T.tot, {"y": 1000, "hold": 1.3, "size": 80}), at("end", "comment"));
 F(PF.M.breath(at("end", "breath"), "hold", T.tot, {"ring": false}), at("end", "breath"));
 F(PF.M.fdguess(at("end", "fourteen"), "show", T.tot, {}), at("end", "fourteen"));
 F(PF.M.fdsea(at("end", "down"), "rock", T.tot, {"short": 1}), at("end", "down"));

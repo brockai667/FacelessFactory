@@ -1,9 +1,11 @@
 // pack_freedive.js - momenty pre video 052 One Breath Down (volny ponor na lane so sankami, hlbkomer, 214 m)
 // fdsea   "" = paluba lode na otvorenom mori od snimku 0 (obloha, more, boja s lanom, zabradlie, paluba); bez dirty
 //         "rock" = vlna rozhupe lod, sprej (bez dirty); "arrow" = velka sipka dole s visackou o.tag ("? M") (fdarrow)
+// fdsea "rock" o.zoom = najazd celeho sveta na o.hold s (otvorenie)
 // fddive  panel cez celu obrazovku: vodny stlpec, vodiaca lina, potapac hlavou dole na saniach, hlbkomer vpravo (fddive)
 //         "in" = panel vyjde zdola (ponor); "to" = klesnutie na o.d m za o.dur; "plunge" = rychly pad na o.d (aj karta tipu sa otvori)
 //         "surface" = vystrel hore na hladinu, potapac sa otoci; "buddy" = druhy potapac (istic) vedla
+//         o.pre pri "arrow" = sipka a visacka ? M stoja uz od t (snimka 0), o.big = velkost visacky; "jolt" (fddive) = naraz panelu
 // fdguess karta tipu: "" = ? M; "lock" = zamok; "small" = do rohu; "land" = 214 M buchne; "small2" = do rohu s 214; "show" = 214 M (koniec) (fdguess)
 // fdpress "1".."3" = blok +1 ATM spadne na kopu (o.d = klesnutie na hlbku) (fdpress)
 // fdbody  vlozka: "lungs", "squeeze", "squeeze2" (pluca), "heart", "slow", "bpm" (srdce), "blood", "shift", "glow" (krv) (fdbody)
@@ -99,7 +101,11 @@
       PF.S("#mo_fdSpl", { opacity: 1 }, t);
       for (i = 0; i < 14; i++) tl.fromTo("#mo_fdSp" + i, { y: 80, scale: 0.3, opacity: 1, svgOrigin: (i < 7 ? 150 : 930) + " 1300" },
         { y: -120 - (i % 4) * 40, scale: 1, opacity: 0, duration: 0.9, ease: "power2.out", immediateRender: false }, t + (i % 5) * 0.04);
-      PF.punch(t + 0.05, 1.04); shake(t + 0.05, 0.3, 8);
+      if (o.zoom) {                          // najazd celeho sveta (o.zoom), po o.hold s spat
+        tl.fromTo("#camRot", { scale: 1 }, { scale: +o.zoom, duration: 0.28, ease: "power3.out", immediateRender: false }, t);
+        tl.fromTo("#camRot", { scale: +o.zoom }, { scale: 1, duration: 0.3, ease: "power2.inOut", immediateRender: false }, t + (o.hold || 0.9));
+      } else PF.punch(t + 0.05, 1.04);
+      shake(t + 0.05, 0.3, 8);
       tl.fromTo("#mo_fdBack", { rotation: 0, svgOrigin: "540 1440" }, { rotation: 1.6, svgOrigin: "540 1440", duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: o.short ? 1 : 3, immediateRender: false }, t);
       Hh.arm("L", 58, t, 0.16); Hh.arm("R", -58, t, 0.16); Hh.arm("L", a0[0], t + 0.8, 0.3); Hh.arm("R", a0[1], t + 0.8, 0.3);
       return null;
@@ -107,6 +113,17 @@
     if (mode === "arrow") {
       arrowBuild(); var L = left(t, t1);
       tl.set("#mo_fdArT", { textContent: o.tag || "? M" }, t);
+      if (o.pre) {                           // snimka 0: sipka aj visacka ? M uz stoja (velke), nadpis buchne
+        var sc = +o.big || 1.4;
+        PF.S("#mo_fdAr", { opacity: 1 }, t); PF.S("#mo_fdArG", { opacity: 1 }, t);
+        tl.set("#mo_fdArGi", { scale: sc, rotation: -3, svgOrigin: "746 1270" }, t);
+        tl.fromTo("#mo_fdArGi", { scale: sc, rotation: -3, svgOrigin: "746 1270" }, { scale: sc * 1.12, rotation: 3, svgOrigin: "746 1270", duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 5, immediateRender: false }, t + 0.1);
+        tl.fromTo("#hookIn", { scale: 1.22 }, { scale: 1, duration: 0.32, ease: "back.out(2.4)", immediateRender: false }, t);
+        PF.punch(t + 0.05, 1.04);
+        tl.fromTo("#mo_fdArHb", { y: 0 }, { y: 24, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 7, immediateRender: false }, t + 0.1);
+        R.dirty("fdarrow", function (tt, d) { PF.O("#mo_fdAr", 1, 0, tt, d ? 0.15 : 0.01); PF.S("#mo_fdArG", { opacity: 0 }, tt + 0.17); });
+        return null;
+      }
       PF.S("#mo_fdAr", { opacity: 1 }, t);
       tl.fromTo("#mo_fdArS", { scaleY: 0, svgOrigin: "900 430" }, { scaleY: 1, svgOrigin: "900 430", duration: 0.45, ease: "power2.in", immediateRender: false }, t);
       tl.fromTo("#mo_fdArH", { y: -820 }, { y: 0, duration: 0.45, ease: "power2.in", immediateRender: false }, t);
@@ -229,6 +246,7 @@
     PF.S("#mo_fdBu", { opacity: 1 }, t);
     for (var i = 0; i < 16; i++) tl.fromTo("#mo_fdBu" + i, { y: 0, scale: 0.4, opacity: 1 }, { y: -900 - (i % 4) * 120, scale: 1.2, opacity: 0, duration: 0.9, ease: "power2.out", immediateRender: false }, t + (i % 6) * 0.04);
   }
+  function joltP(t, sc) { tl.fromTo("#mo_fdP", { scale: 1 }, { scale: +sc || 1.1, duration: 0.09, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, t); }
   M.fddive = function (t, mode, t1, o) {
     o = o || {}; var S = diveBuild(), L = left(t, t1);
     if (mode === "in") {
@@ -248,6 +266,7 @@
       return null;
     }
     if (mode === "to") {
+      if (o.jolt) joltP(t, o.jolt);
       if (o.hideFlags) { PF.O("#mo_fdFl", 1, 0, t, 0.2); PF.O("#mo_fdF214", 1, 0, t, 0.2); }
       goTo(t, +o.d || 10, Math.min(o.dur || 0.5, L - 0.05), o.e || "io");
       return null;
@@ -272,6 +291,7 @@
       PF.punch(t + du, 1.03);
       return null;
     }
+    if (mode === "jolt") { joltP(t, o.s); return null; }   // naraz celeho panelu (tlak, zamok)
     if (mode === "buddy") {
       PF.S("#mo_fdBd", { opacity: 1 }, t);
       tl.fromTo("#mo_fdBdI", { scale: 0.3, svgOrigin: "470 1120" }, { scale: 1, svgOrigin: "470 1120", duration: 0.36, ease: "back.out(1.8)", immediateRender: false }, t);
@@ -378,6 +398,7 @@
     tl.fromTo("#mo_fdPbi" + i, { y: -420, rotation: i % 2 ? 6 : -6 }, { y: 0, rotation: i % 2 ? 1.5 : -1.5, duration: 0.3, ease: "power3.in", immediateRender: false }, t - 0.12);
     tl.fromTo("#mo_fdPbi" + i, { scaleY: 0.8 }, { scaleY: 1, duration: 0.25, ease: "back.out(3)", immediateRender: false }, t + 0.18);
     PF.punch(t + 0.18, 1.035); shake(t + 0.18, 0.18, 7);
+    if (o.jolt) joltP(t + 0.18, o.jolt);
     tl.fromTo("#mo_fdDvB", { y: 0 }, { y: 22, duration: 0.1, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, t + 0.18);
     return null;
   };

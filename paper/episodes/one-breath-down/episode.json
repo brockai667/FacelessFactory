@@ -35,50 +35,68 @@
  "lines": {
   "hook": "How deep can a human go on one single breath?",
   "b1": "Lock in your guess, in meters.",
-  "b2": "Every ten meters down, the water adds another atmosphere of pressure.",
+  "b2": "Every ten meters down, the water squeezes you with another atmosphere of pressure.",
   "b3": "So your lungs shrink as the dive goes deeper.",
   "b4": "Your heart slows down, in some divers to just twenty or thirty beats a minute.",
   "b5": "And blood shifts from your arms and legs into your chest.",
   "b6": "The answer: two hundred fourteen meters, Herbert Nitsch's AIDA world record from two thousand seven.",
   "b7": "Five years later he went deeper, and surfaced with severe decompression sickness.",
   "b8": "Trained freedivers never dive alone.",
-  "end": "So one single breath can take a human two hundred fourteen meters down."
+  "end": "Was your guess close? Comment your number. One single breath can take a human two hundred fourteen meters down."
  },
  "sfx": [
   [
-   "pour.wav",
-   "hook",
-   0.1,
-   0.4
-  ],
-  [
    "whoosh.wav",
    "hook",
-   0.1,
-   0.4
-  ],
-  [
-   "thud.wav",
-   "hook",
-   0.15,
-   0.45
-  ],
-  [
-   "whoosh.wav",
-   "hook:deep",
    0.0,
    0.45
   ],
   [
    "air_low.wav",
-   "hook:deep",
+   "hook",
    0.1,
    0.3
   ],
   [
    "pop.wav",
-   "hook:deep",
+   "hook",
    0.45,
+   0.45
+  ],
+  [
+   "pour.wav",
+   "hook:deep",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "hook:deep",
+   0.0,
+   0.4
+  ],
+  [
+   "thud.wav",
+   "hook:deep",
+   0.05,
+   0.45
+  ],
+  [
+   "pour.wav",
+   "hook:one",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "hook:one",
+   0.0,
+   0.4
+  ],
+  [
+   "thud.wav",
+   "hook:one",
+   0.05,
    0.45
   ],
   [
@@ -130,6 +148,18 @@
    0.45
   ],
   [
+   "thud.wav",
+   "b1:meters",
+   0.0,
+   0.5
+  ],
+  [
+   "sub_hit.wav",
+   "b1:meters",
+   0.0,
+   0.35
+  ],
+  [
    "air_low.wav",
    "b2:every",
    0.0,
@@ -152,6 +182,18 @@
    "b2:water",
    0.0,
    0.3
+  ],
+  [
+   "thud.wav",
+   "b2:squeezes",
+   0.0,
+   0.5
+  ],
+  [
+   "sub_hit.wav",
+   "b2:squeezes",
+   0.0,
+   0.35
   ],
   [
    "whoosh.wav",
@@ -397,6 +439,18 @@
    "pop.wav",
    "b8:alone",
    0.0,
+   0.4
+  ],
+  [
+   "thud.wav",
+   "end:comment",
+   0.1,
+   0.85
+  ],
+  [
+   "sub_hit.wav",
+   "end:comment",
+   0.1,
    0.4
   ],
   [
