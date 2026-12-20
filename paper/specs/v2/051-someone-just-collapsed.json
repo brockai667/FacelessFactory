@@ -4,15 +4,26 @@
  "slug": "someone-just-collapsed",
  "title": "Someone Just Collapsed",
  "idea": "Hands-only CPR is just two steps, call and push hard and fast to a beat you can learn right now on a table.",
- "test": {"hook": "B", "engage": "do_with_me"},
+ "test": {
+  "hook": "B",
+  "engage": "do_with_me"
+ },
  "hook": "The stranger next to you just collapsed.",
  "hook_mode": "B",
- "banner": ["SOMEONE JUST", "COLLAPSED"],
+ "banner": [
+  "SOMEONE JUST",
+  "COLLAPSED"
+ ],
  "env": "field",
  "scene": "road",
  "mood_music": "tense",
  "face0": "worried",
- "kit": {"chrome": "stamp", "trans": "circle", "pres": "full", "cam": "dynamic"},
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
  "hero": {
   "skin": "light",
   "outfit": "hoodie",
@@ -24,74 +35,373 @@
  },
  "cta": false,
  "hook_do": [
-  {"r": "cprst", "at": "@0.0"},
-  {"r": "cprst", "arg": "sway", "at": "stranger"},
-  {"r": "cprst", "arg": "fall", "at": "you"}
+  {
+   "r": "cprst",
+   "at": "@0.0",
+   "o": {
+    "open": 1
+   }
+  },
+  {
+   "r": "cprst",
+   "arg": "sway",
+   "at": "stranger"
+  },
+  {
+   "r": "cprst",
+   "arg": "fall",
+   "at": "you"
+  }
  ],
  "beats": [
-  {"label": "", "line": "First, call nine one one, or make someone else call.", "shots": [{"type": "world", "do": [
-   {"r": "step", "arg": 1, "at": "First", "o": {"text": "CALL 911", "y": 112}},
-   {"r": "cprst", "arg": "move", "at": "First"},
-   {"r": "cprst", "arg": "phone", "at": "call"},
-   {"r": "cprst", "arg": "point", "at": "make"}
-  ]}]},
-  {"label": "", "line": "Then put your hands on a table and tap the beat with me.", "shots": [{"type": "world", "do": [
-   {"r": "clear", "arg": "step", "at": "Then"},
-   {"r": "cprtab", "at": "Then"},
-   {"r": "cprtab", "arg": "hands", "at": "hands"},
-   {"r": "cprtab", "arg": "tap", "at": "tap"},
-   {"r": "cprtab", "arg": "metro", "at": "beat"}
-  ]}]},
-  {"label": "", "line": "One, two, three, four, five, six, seven, eight.", "shots": [{"type": "world", "do": [
-   {"r": "cprtab", "arg": "count", "at": "One", "o": {"key": "b3"}}
-  ]}]},
-  {"label": "", "line": "That's the speed: a hundred to a hundred twenty pushes a minute.", "shots": [{"type": "world", "do": [
-   {"r": "cprtab", "arg": "tempo", "at": "@0.0"},
-   {"r": "cprtab", "arg": "dial", "at": "speed"},
-   {"r": "cprtab", "arg": "lo", "at": "hundred"},
-   {"r": "cprtab", "arg": "hi", "at": "twenty"},
-   {"r": "cprtab", "arg": "min", "at": "minute"}
-  ]}]},
-  {"label": "", "line": "On a real person, push hard and fast in the center of the chest.", "shots": [{"type": "world", "do": [
-   {"r": "cprch", "at": "On"},
-   {"r": "cprch", "arg": "tag", "at": "real"},
-   {"r": "cprch", "arg": "press", "at": "push"},
-   {"r": "cprch", "arg": "chip", "at": "fast"},
-   {"r": "cprch", "arg": "target", "at": "center"}
-  ]}]},
-  {"label": "", "line": "At least two inches deep, then let it come back up.", "shots": [{"type": "world", "do": [
-   {"r": "cprch", "arg": "push", "at": "@0.0", "o": {"clean": "cprtag,cprtgt"}},
-   {"r": "cprch", "arg": "inset", "at": "At"},
-   {"r": "cprch", "arg": "deep", "at": "two"},
-   {"r": "cprch", "arg": "back", "at": "back"}
-  ]}]},
-  {"label": "", "line": "No mouth to mouth needed, just your hands.", "shots": [{"type": "world", "do": [
-   {"r": "clear", "arg": "cprin", "at": "No"},
-   {"r": "cprch", "arg": "push", "at": "@0.0"},
-   {"r": "cprch", "arg": "lips", "at": "No"},
-   {"r": "cprch", "arg": "x", "at": "mouth"},
-   {"r": "cprch", "arg": "lipsoff", "at": "needed"},
-   {"r": "cprch", "arg": "glow", "at": "hands"}
-  ]}]},
-  {"label": "", "line": "Starting right away can double or triple the chance of survival.", "shots": [{"type": "world", "do": [
-   {"r": "cprsv", "at": "Starting"},
-   {"r": "cprsv", "arg": "now", "at": "right"},
-   {"r": "cprsv", "arg": "x2", "at": "double"},
-   {"r": "cprsv", "arg": "x3", "at": "triple"},
-   {"r": "cprsv", "arg": "glow", "at": "survival"}
-  ]}]}
+  {
+   "label": "",
+   "line": "First, call nine one one, or make someone else call.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "step",
+       "arg": 1,
+       "at": "First",
+       "o": {
+        "text": "CALL 911",
+        "y": 112
+       }
+      },
+      {
+       "r": "cprst",
+       "arg": "move",
+       "at": "First",
+       "o": {
+        "wide": 1
+       }
+      },
+      {
+       "r": "cprst",
+       "arg": "phone",
+       "at": "call"
+      },
+      {
+       "r": "cprst",
+       "arg": "cam",
+       "at": "nine",
+       "o": {
+        "s": 1.2,
+        "x": 560,
+        "y": 1100,
+        "dur": 0.25
+       }
+      },
+      {
+       "r": "cprst",
+       "arg": "back",
+       "at": "or"
+      },
+      {
+       "r": "cprst",
+       "arg": "point",
+       "at": "make"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Your hands can double their chance. Put them on a table and tap the beat with me.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "cprst",
+       "arg": "hands",
+       "at": "hands",
+       "o": {
+        "key": "b2",
+        "back": "chance"
+       }
+      },
+      {
+       "r": "stamp",
+       "arg": "x2 CHANCE",
+       "at": "double",
+       "o": {
+        "hold": 1.0
+       }
+      },
+      {
+       "r": "cprtab",
+       "at": "Put"
+      },
+      {
+       "r": "cprtab",
+       "arg": "hands",
+       "at": "table"
+      },
+      {
+       "r": "cprtab",
+       "arg": "tap",
+       "at": "tap",
+       "o": {
+        "jolt": 1
+       }
+      },
+      {
+       "r": "cprtab",
+       "arg": "metro",
+       "at": "beat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "One, two, three, four, five, six, seven, eight.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "cprtab",
+       "arg": "count",
+       "at": "One",
+       "o": {
+        "key": "b3"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "That's the speed: a hundred to a hundred twenty pushes a minute.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "cprtab",
+       "arg": "tempo",
+       "at": "@0.0"
+      },
+      {
+       "r": "cprtab",
+       "arg": "dial",
+       "at": "speed"
+      },
+      {
+       "r": "cprtab",
+       "arg": "lo",
+       "at": "hundred"
+      },
+      {
+       "r": "cprtab",
+       "arg": "hi",
+       "at": "twenty"
+      },
+      {
+       "r": "cprtab",
+       "arg": "min",
+       "at": "minute"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "On a real person, push hard and fast in the center of the chest.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "cprch",
+       "at": "On"
+      },
+      {
+       "r": "cprch",
+       "arg": "tag",
+       "at": "real"
+      },
+      {
+       "r": "cprch",
+       "arg": "press",
+       "at": "push"
+      },
+      {
+       "r": "cprch",
+       "arg": "chip",
+       "at": "fast"
+      },
+      {
+       "r": "cprch",
+       "arg": "target",
+       "at": "center"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "At least two inches deep, then let it come back up.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "cprch",
+       "arg": "push",
+       "at": "@0.0",
+       "o": {
+        "clean": "cprtag,cprtgt"
+       }
+      },
+      {
+       "r": "cprch",
+       "arg": "inset",
+       "at": "At"
+      },
+      {
+       "r": "cprch",
+       "arg": "deep",
+       "at": "two"
+      },
+      {
+       "r": "cprch",
+       "arg": "back",
+       "at": "back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "No mouth to mouth needed, just your hands.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "cprin",
+       "at": "No"
+      },
+      {
+       "r": "cprch",
+       "arg": "push",
+       "at": "@0.0"
+      },
+      {
+       "r": "cprch",
+       "arg": "lips",
+       "at": "No"
+      },
+      {
+       "r": "cprch",
+       "arg": "x",
+       "at": "mouth"
+      },
+      {
+       "r": "cprch",
+       "arg": "lipsoff",
+       "at": "needed"
+      },
+      {
+       "r": "cprch",
+       "arg": "glow",
+       "at": "hands"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Starting right away can double or triple the chance of survival.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "cprsv",
+       "at": "Starting"
+      },
+      {
+       "r": "cprsv",
+       "arg": "now",
+       "at": "right"
+      },
+      {
+       "r": "cprsv",
+       "arg": "x2",
+       "at": "double"
+      },
+      {
+       "r": "cprsv",
+       "arg": "x3",
+       "at": "triple"
+      },
+      {
+       "r": "cprsv",
+       "arg": "glow",
+       "at": "survival"
+      }
+     ]
+    }
+   ]
+  }
  ],
  "end": {
-  "line": "So if a stranger collapses next to you, call, then push to the beat.",
+  "line": "Tapped along? Comment DONE. And if a stranger collapses next to you, call, then push to the beat.",
   "do": [
-   {"r": "clear", "arg": "cprsv,cprglow,cprlip,cprin,cprch,cprtab,cprsign,face,look", "at": "So"},
-   {"r": "cprst", "arg": "ephone", "at": "call"},
-   {"r": "cprst", "arg": "ering", "at": "push"},
-   {"r": "cprst", "arg": "emetro", "at": "beat"}
+   {
+    "r": "clear",
+    "arg": "cprsv,cprglow,cprlip,cprin,cprch,cprtab,cprsign,face,look,cprhd",
+    "at": "Tapped"
+   },
+   {
+    "r": "stamp",
+    "arg": "COMMENT|DONE",
+    "at": "Comment",
+    "o": {
+     "y": 1000,
+     "hold": 1.3,
+     "size": 84
+    }
+   },
+   {
+    "r": "cprst",
+    "arg": "ephone",
+    "at": "call"
+   },
+   {
+    "r": "cprst",
+    "arg": "ering",
+    "at": "push"
+   },
+   {
+    "r": "cprst",
+    "arg": "emetro",
+    "at": "beat"
+   }
   ]
  },
  "description": "Someone collapses next to you. Hands-only CPR is two steps: call, then push hard and fast. Tap the beat on a table with me, never practise on a real person.",
- "tags": ["#cpr", "#firstaid", "#lifesaver", "#howto", "#mindblown"],
+ "tags": [
+  "#cpr",
+  "#firstaid",
+  "#lifesaver",
+  "#howto",
+  "#mindblown"
+ ],
  "facts": [
   {
    "claim": "Hands-Only CPR is recommended for people who see a teen or adult suddenly collapse outside a hospital; it is CPR without mouth-to-mouth breaths; two steps: call 9-1-1 (or send someone), push hard and fast in the center of the chest.",
@@ -113,6 +423,6 @@
   "date": "2026-11-28",
   "ok": true,
   "by": "claude",
-  "note": "All claims from FACTS-batch-051-054.md (051, OK list, AHA): hands-only CPR = call 911 (or have someone call) + push hard and fast in the center of the chest; 100-120 per minute; at least 2 inches; let the chest come back up (= avoid leaning); immediate CPR can double or triple survival. Victim drawn as an adult. On-screen numbers only 911, 100-120 / MIN, AT LEAST 2 IN, count 1-8, x2 / x3 (no percentages). No AED, no breath checks, no Stayin' Alive, no children. PRACTISE ON A TABLE, NEVER ON A PERSON strip during the table beats; REAL EMERGENCY ONLY tag on the chest scene."
+  "note": "All claims from FACTS-batch-051-054.md (051, OK list, AHA): hands-only CPR = call 911 (or have someone call) + push hard and fast in the center of the chest; 100-120 per minute; at least 2 inches; let the chest come back up (= avoid leaning); immediate CPR can double or triple survival. Victim drawn as an adult. On-screen numbers only 911, 100-120 / MIN, AT LEAST 2 IN, count 1-8, x2 / x3 (no percentages). No AED, no breath checks, no Stayin' Alive, no children. PRACTISE ON A TABLE, NEVER ON A PERSON strip during the table beats; REAL EMERGENCY ONLY tag on the chest scene. 20. 12.: second hook 'Your hands can double their chance' = AHA immediate CPR can double or triple survival (fact 3, on screen x2 CHANCE); end asks to comment DONE."
  }
 }

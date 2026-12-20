@@ -12,6 +12,10 @@
 //        do konca vety (o.clean = kluce na upratanie); "chip" = stitok 100–120 / MIN; "target" = terc + CENTER OF CHEST (cprtgt)
 //        "inset" = vyrez s pravitkom (cprin); "deep" = 2 IN; "back" = sipka hore BACK UP; "lips" / "x" / "lipsoff" = pery s krizikom (cprlip)
 //        "glow" = ruky ziaria + HANDS-ONLY CPR
+// cprst  o.open (pri "" na @0.0) = nadpis buchne, cudzinec drzi ruku na hrudi, cerveny kruh pulzuje (do 1,1 s), tabula CENTRAL zmizne (cprsign)
+//        "cam" = kamera na bod (o.s, o.x, o.y, o.dur); "hands" = hrdina zdvihne ruky + najazd (cprhd), o.back = slovo navratu kamery; "back" = kamera spat na celok
+//        "move" o.wide = kamera spat na celok
+// cprtab "jolt" = naraz celej plochy stola (zoom); "tap" o.jolt = aj naraz; "" nabieha so zoomom
 // cprsv  karta CHANCE OF SURVIVAL (cprsv): "" = karta + srdce + stlpec WAITING; "now" = START RIGHT AWAY; "x2"; "x3"; "glow"
 (function () {
   var M = PF.M, H = M._h, tl = PF.tl, R = PF.R, C = H.C, UI = H.UI, st = H.st, shake = H.shake, uid = H.uid;
@@ -142,6 +146,27 @@
     if (!mode) {
       tl.fromTo("#mo_cprTrI", { x: 900 }, { x: -4800, duration: 1.8, ease: "none", immediateRender: false }, t);
       shake(t + 0.15, 1.1, 4);
+      if (o.open) {                          // snimka 0: cudzincovi je zle (ruka na hrudi, pulzujuci kruh) + naraz nadpisu
+        tl.fromTo("#hookIn", { scale: 1.22 }, { scale: 1, duration: 0.32, ease: "back.out(2.4)", immediateRender: false }, t);
+        PF.punch(t + 0.05, 1.04);
+        PF.X("mo_cprsAR", { r: 34 }, t, 0);
+        PF.S("#mo_cprsR", { opacity: 1 }, t);
+        pulse("#mo_cprsRi", t, 2, BP, "880 1010", 1.25);
+        PF.O("#mo_cprsR", 1, 0, t + 1.05, 0.08);
+        R.camTo(t + 0.25, 1.18, 700, 1000, 0.6, "power2.out");      // pomaly najazd na cudzinca
+        PF.O("#mo_cprSign", 1, 0, t + 0.15, 0.15);                  // tabula CENTRAL by pri najazdoch lezala pod nadpisom a krokmi
+        R.dirty("cprsign", function (tt, d) { PF.O("#mo_cprSign", 0, 1, tt + (d ? 0.25 : 0), 0.01); });
+      }
+      return null;
+    }
+    if (mode === "cam") { R.camTo(t, +o.s || 1.2, o.x || 540, o.y || 960, o.dur || 0.3, o.e || "power3.out"); return null; }
+    if (mode === "back") { R.camTo(t, 1.0, 540, 960, o.dur || 0.3, "power2.inOut"); return null; }
+    if (mode === "hands") {
+      Hh.arm("L", 62, t, 0.18, "back.out(1.6)"); Hh.arm("R", -62, t, 0.18, "back.out(1.6)");
+      R.clean("step", t, 0.2);
+      R.camTo(t, +o.s || 1.35, o.x || 420, o.y || 900, 0.25, "power3.out");
+      if (o.back) R.camTo(PF.at(o.key || "b2", o.back, 0), 1.0, 540, 960, 0.3, "power2.inOut");
+      R.dirty("cprhd", function (tt, d) { Hh.arm("L", a0[0], tt, d ? 0.25 : 0); Hh.arm("R", a0[1], tt, d ? 0.25 : 0); });
       return null;
     }
     if (mode === "sway") {
@@ -178,6 +203,7 @@
     }
     if (mode === "move") {
       Hh.move(-130, 0, 0, t, 0.4, "power2.inOut");
+      if (o.wide) R.camTo(t, 1.0, 540, 960, 0.3, "power2.inOut");
       R.clean("face", t, 0.2);
       R.dirty("cprmv", function (tt, d) { Hh.move(0, 0, 0, tt, d ? 0.3 : 0); });
       return null;
@@ -317,6 +343,7 @@
       ["cprmv", "cprby", "cprph", "step", "look"].forEach(function (k) { R.clean(k, t + 0.36, 0); });
       PF.S("#mo_cprT", { opacity: 1 }, t);
       tl.fromTo("#mo_cprT", { x: 1080 }, { x: 0, duration: 0.36, ease: "power3.out", immediateRender: false }, t);
+      tl.fromTo("#mo_cprT", { scale: 1.25 }, { scale: 1, duration: 0.7, ease: "power2.out", immediateRender: false }, t);
       PF.O("#mo_cprSign", 1, 0, t + 0.37, 0.01);
       R.dirty("cprsign", function (tt, d) { PF.O("#mo_cprSign", 0, 1, tt + (d ? 0.25 : 0), 0.01); });
       PF.O("#mo_cprTs", 0, 1, t + 0.45, 0.1); popSvg("#mo_cprTs", t + 0.45, "540 1436", 0.5);
@@ -330,7 +357,8 @@
       S.rp = 0; press(S, t + 0.3, true); shake(t + 0.26, 0.2, 6);
       return null;
     }
-    if (mode === "tap") { press(S, t + 0.08, true); return null; }
+    if (mode === "tap") { press(S, t + 0.08, true); if (o.jolt) M.cprtab(t, "jolt", t1, {}); return null; }
+    if (mode === "jolt") { tl.fromTo("#mo_cprT", { scale: 1 }, { scale: +o.s || 1.08, duration: 0.08, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, t); return null; }
     if (mode === "metro") {
       PF.O("#mo_cprTm", 0, 1, t, 0.05); popSvg("#mo_cprTmi", t, "900 1280", 0.3);
       S.ma = 0; S.mt = t + 0.1;

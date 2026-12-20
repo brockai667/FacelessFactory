@@ -9,12 +9,16 @@
    "point": [["whoosh.wav", 0.0, 0.4], ["pop.wav", 0.85, 0.6]],
    "ephone": [["pop.wav", 0.0, 0.6]],
    "emetro": [["pop.wav", 0.0, 0.6], ["tick.wav", 0.65, 0.5]],
-   "ering": [["heartbeat.wav", 0.0, 0.6]]
+   "ering": [["heartbeat.wav", 0.0, 0.6]],
+   "cam": [["whoosh.wav", 0.0, 0.35]],
+   "back": [["whoosh.wav", 0.0, 0.3]],
+   "hands": [["whoosh.wav", 0.0, 0.45], ["swell.wav", 0.05, 0.4]]
   }},
   "cprtab": {"dur": 1.0, "noblink": true, "sfx": {
    "": [["whoosh.wav", 0.0, 0.6], ["paper.wav", 0.4, 0.5]],
    "hands": [["thud.wav", 0.28, 0.8]],
    "tap": [["thud.wav", 0.06, 0.7]],
+   "jolt": [["thud.wav", 0.0, 0.5]],
    "metro": [["pop.wav", 0.0, 0.5], ["tick.wav", 0.3, 0.35], ["tick.wav", 0.845, 0.35], ["tick.wav", 1.39, 0.35]],
    "count": [],
    "tempo": [["tick.wav", 0.4, 0.25], ["tick.wav", 0.945, 0.25], ["tick.wav", 1.49, 0.25], ["tick.wav", 2.035, 0.25], ["tick.wav", 2.58, 0.25], ["tick.wav", 3.125, 0.25], ["tick.wav", 3.67, 0.25]],

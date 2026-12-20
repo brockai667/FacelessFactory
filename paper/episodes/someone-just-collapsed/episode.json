@@ -35,14 +35,14 @@
  "lines": {
   "hook": "The stranger next to you just collapsed.",
   "b1": "First, call nine one one, or make someone else call.",
-  "b2": "Then put your hands on a table and tap the beat with me.",
+  "b2": "Your hands can double their chance. Put them on a table and tap the beat with me.",
   "b3": "One, two, three, four, five, six, seven, eight.",
   "b4": "That's the speed: a hundred to a hundred twenty pushes a minute.",
   "b5": "On a real person, push hard and fast in the center of the chest.",
   "b6": "At least two inches deep, then let it come back up.",
   "b7": "No mouth to mouth needed, just your hands.",
   "b8": "Starting right away can double or triple the chance of survival.",
-  "end": "So if a stranger collapses next to you, call, then push to the beat."
+  "end": "Tapped along? Comment DONE. And if a stranger collapses next to you, call, then push to the beat."
  },
  "sfx": [
   [
@@ -131,6 +131,18 @@
   ],
   [
    "whoosh.wav",
+   "b1:nine",
+   0.0,
+   0.35
+  ],
+  [
+   "whoosh.wav",
+   "b1:or",
+   0.0,
+   0.3
+  ],
+  [
+   "whoosh.wav",
    "b1:make",
    0.0,
    0.4
@@ -143,19 +155,43 @@
   ],
   [
    "whoosh.wav",
-   "b2:then",
+   "b2:hands",
+   0.0,
+   0.45
+  ],
+  [
+   "swell.wav",
+   "b2:hands",
+   0.05,
+   0.4
+  ],
+  [
+   "thud.wav",
+   "b2:double",
+   0.1,
+   0.85
+  ],
+  [
+   "sub_hit.wav",
+   "b2:double",
+   0.1,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b2:put",
    0.0,
    0.6
   ],
   [
    "paper.wav",
-   "b2:then",
+   "b2:put",
    0.4,
    0.5
   ],
   [
    "thud.wav",
-   "b2:hands",
+   "b2:table",
    0.28,
    0.8
   ],
@@ -452,6 +488,18 @@
    "b8:survival",
    0.6,
    0.5
+  ],
+  [
+   "thud.wav",
+   "end:comment",
+   0.1,
+   0.85
+  ],
+  [
+   "sub_hit.wav",
+   "end:comment",
+   0.1,
+   0.4
   ],
   [
    "pop.wav",
