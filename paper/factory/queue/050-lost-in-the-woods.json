@@ -13,7 +13,6 @@
   "LOST IN",
   "THE WOODS"
  ],
- "hook_hide": "stay",
  "env": "field",
  "scene": "meadow",
  "mood_music": "tense",
@@ -38,34 +37,73 @@
    "at": "@0.0"
   },
   {
+   "r": "wopen",
+   "at": "@0.0"
+  },
+  {
    "r": "wlost",
-   "at": "@0.3"
+   "at": "@0.0",
+   "o": {
+    "turns": 2,
+    "qpos": [
+     [
+      40,
+      400,
+      -14
+     ],
+     [
+      870,
+      430,
+      12
+     ],
+     [
+      50,
+      700,
+      -8
+     ],
+     [
+      860,
+      730,
+      10
+     ]
+    ]
+   }
   },
   {
-   "r": "choice",
+   "r": "wopen",
    "arg": "A",
-   "at": "stay",
-   "o": {
-    "text": "STAY"
-   }
+   "at": "stay"
   },
   {
-   "r": "choice",
+   "r": "wopen",
    "arg": "B",
-   "at": "walking",
-   "o": {
-    "text": "WALK"
-   }
+   "at": "keep"
   }
  ],
  "beats": [
   {
    "label": "",
-   "line": "Walking feels like the smart move, so lock in your pick.",
+   "line": "Walking feels smart, but one pick makes you way harder to find. Lock it in.",
    "shots": [
     {
      "type": "world",
      "do": [
+      {
+       "r": "choice",
+       "arg": "A",
+       "at": "@0.0",
+       "o": {
+        "text": "STAY"
+       }
+      },
+      {
+       "r": "choice",
+       "arg": "B",
+       "at": "@0.12",
+       "o": {
+        "text": "WALK"
+       }
+      },
       {
        "r": "pick",
        "arg": "B",
@@ -73,17 +111,21 @@
       },
       {
        "r": "wwalk",
-       "arg": 1.85,
+       "arg": 1.4,
        "at": "Walking"
       },
       {
-       "r": "wlock",
-       "at": "lock"
+       "r": "wtease",
+       "arg": 1.3,
+       "at": "but",
+       "o": {
+        "key": "b1",
+        "back": "Lock"
+       }
       },
       {
-       "r": "look",
-       "arg": "cam",
-       "at": "pick"
+       "r": "wlock",
+       "at": "Lock"
       }
      ]
     }
@@ -358,27 +400,37 @@
   }
  ],
  "end": {
-  "line": "So if you're ever lost in the woods, pick A and let them find you.",
+  "line": "Did you pick A? Comment A or B, and if you're ever lost, let them find you.",
   "do": [
    {
     "r": "clear",
     "arg": "step,wtree,whug,wpin,wlight,wsos,wwhis,wyell,look,face",
-    "at": "So"
+    "at": "Did"
    },
    {
     "r": "choice",
     "arg": "big",
-    "at": "So"
+    "at": "Did"
    },
    {
     "r": "pick",
     "arg": "A",
-    "at": "pick"
+    "at": "A"
+   },
+   {
+    "r": "stamp",
+    "arg": "COMMENT|A OR B",
+    "at": "Comment",
+    "o": {
+     "y": 1030,
+     "hold": 1.5,
+     "size": 84
+    }
    },
    {
     "r": "wend",
     "arg": "heli",
-    "at": "woods",
+    "at": "lost",
     "o": {
      "find": "find"
     }
@@ -423,6 +475,6 @@
   "date": "2026-11-28",
   "ok": true,
   "by": "claude",
-  "note": "All claims from FACTS-batch-047-050.md (050, OK list): circling once the sun is hidden (Souman et al. 2009, MPG release), shown as one GPS track only, no 'most people'; '< 20 m' shown only in the blindfolded inset; NPS: find a tree, hug it, stay put, moving makes it harder to be found; whistle instead of yelling saves energy; SOS flashed exactly 3 short, 3 long, 3 short. No SAR statistics, no 'always stay put'. Correct card A STAY."
+  "note": "All claims from FACTS-batch-047-050.md (050, OK list): circling once the sun is hidden (Souman et al. 2009, MPG release), shown as one GPS track only, no 'most people'; '< 20 m' shown only in the blindfolded inset; NPS: find a tree, hug it, stay put, moving makes it harder to be found; whistle instead of yelling saves energy; SOS flashed exactly 3 short, 3 long, 3 short. No SAR statistics, no 'always stay put'. Correct card A STAY. 20.12.: new opening line 'one pick makes you way harder to find' = NPS (changing location makes it difficult for authorities to find you); does not say which pick. End asks for a comment, no new claims."
  }
 }

@@ -24,17 +24,20 @@ R.camSet("wide", 0); PF.CAM(1.05, 560, 920, 0, T.b1 - 0.05, "sine.inOut"); R.cam
 R.setFace(0, "worried", 0); hero.look(0, 0, 0, 0);
 
 PF.M.woods((s0("hook") + 0.0), null, T.b1, {});
-PF.M.wlost((s0("hook") + 0.3), null, T.b1, {});
-PF.M.choice(at("hook", "stay"), "A", T.b1, {"text": "STAY"});
-PF.M.choice(at("hook", "walking"), "B", T.b1, {"text": "WALK"});
-PF.O("#hook", 1, 0, at("hook", "stay") - 0.22, 0.18);
+PF.M.wopen((s0("hook") + 0.0), null, T.b1, {});
+PF.M.wlost((s0("hook") + 0.0), null, T.b1, {"turns": 2, "qpos": [[40, 400, -14], [870, 430, 12], [50, 700, -8], [860, 730, 10]]});
+PF.M.wopen(at("hook", "stay"), "A", T.b1, {});
+PF.M.wopen(at("hook", "keep"), "B", T.b1, {});
+PF.O("#hook", 1, 0, T.b1 - 0.25, 0.22);
 
-// ===== : Walking feels like the smart move, so lock in your pick.
+// ===== : Walking feels smart, but one pick makes you way harder to find. Lock it in.
 F("body", T.b1 + 0.1);
+F(PF.M.choice((s0("b1") + 0.0), "A", s0("b2"), {"text": "STAY"}), (s0("b1") + 0.0));
+F(PF.M.choice((s0("b1") + 0.12), "B", s0("b2"), {"text": "WALK"}), (s0("b1") + 0.12));
 F(PF.M.pick(at("b1", "walking"), "B", s0("b2"), {}), at("b1", "walking"));
-F(PF.M.wwalk(at("b1", "walking"), 1.85, s0("b2"), {}), at("b1", "walking"));
+F(PF.M.wwalk(at("b1", "walking"), 1.4, s0("b2"), {}), at("b1", "walking"));
+F(PF.M.wtease(at("b1", "but"), 1.3, s0("b2"), {"key": "b1", "back": "Lock"}), at("b1", "but"));
 F(PF.M.wlock(at("b1", "lock"), null, s0("b2"), {}), at("b1", "lock"));
-F(R.look(at("b1", "pick"), "cam"), at("b1", "pick"));
 hero.blink(T.b1 + 1.2); if (s0("b2") - T.b1 > 3.2) hero.blink(T.b1 + 2.9);
 
 // ===== : In a forest study, people walked in circles once clouds hid the sun.
@@ -99,12 +102,13 @@ F(PF.M.woods(at("b8", "night"), "dark", s0("end"), {}), at("b8", "night"));
 F(PF.M.wgear(at("b8", "flash"), "light", s0("end"), {}), at("b8", "flash"));
 F(PF.M.wgear(at("b8", "three"), "sos", s0("end"), {}), at("b8", "three"));
 
-// ===== KONIEC: So if you're ever lost in the woods, pick A and let them find you.
+// ===== KONIEC: Did you pick A? Comment A or B, and if you're ever lost, let them find you.
 F("body", T.end + 0.1);
-F(PF.M.clear(at("end", "so"), "step,wtree,whug,wpin,wlight,wsos,wwhis,wyell,look,face", T.tot, {}), at("end", "so"));
-F(PF.M.choice(at("end", "so"), "big", T.tot, {}), at("end", "so"));
-F(PF.M.wend(at("end", "woods"), "heli", T.tot, {"find": "find"}), at("end", "woods"));
-F(PF.M.pick(at("end", "pick"), "A", T.tot, {}), at("end", "pick"));
+F(PF.M.clear(at("end", "did"), "step,wtree,whug,wpin,wlight,wsos,wwhis,wyell,look,face", T.tot, {}), at("end", "did"));
+F(PF.M.choice(at("end", "did"), "big", T.tot, {}), at("end", "did"));
+F(PF.M.pick(at("end", "a"), "A", T.tot, {}), at("end", "a"));
+F(PF.M.stamp(at("end", "comment"), "COMMENT|A OR B", T.tot, {"y": 1030, "hold": 1.5, "size": 84}), at("end", "comment"));
+F(PF.M.wend(at("end", "lost"), "heli", T.tot, {"find": "find"}), at("end", "lost"));
 F(PF.M.clear(at("end", "find"), "wdark", T.tot, {}), at("end", "find"));
 hero.blink(T.end + 1.2); if (T.tot - T.end > 3.2) hero.blink(T.end + 2.9);
 

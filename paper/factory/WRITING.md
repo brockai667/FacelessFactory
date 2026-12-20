@@ -33,6 +33,13 @@ v teste 26.9. písal kostrbato a s chybnými faktami („bone cells soften after
 - Koniec: otázka divákovi; vizuál napr. `recover` / `wave`. Slučku rieši automat: po dobehnutí pohybov sa všetko plynulo
   vráti do prvého snímku (žiadne zatmenie ani prázdna karta — user 26.9.: „každé má divný koniec“).
 
+## Otvorenie – prvých 8 s (platí pre všetky videá od 20. 12. 2026, podrobne V2.md §4b)
+- Snímka 0: situácia aj stávka/voľba sú na obraze, veľké a čitateľné; do 0,5 s sa niečo jasne pohne.
+- 0–8 s: niečo nové aspoň každých ~1,2 s (prvok, kamera, strih, veľká zmena); nič nestojí dlhšie.
+- 4.–8. s: druhý hák = nová vizuálna udalosť + nové napätie v texte (so zdrojom, bez prezradenia odpovede).
+- Koniec: konkrétna výzva na komentár („Comment A or B“ / „your number“) aj na obraze; slučka ostáva.
+- Kontrola: `python -X utf8 engine/opening.py out/<slug>.mp4 --spec <spec>` → `otvorenie: OK`.
+
 ## Prostredie a scény (user: „keď je to o nejakom prostredí, tak si v tom prostredí“)
 Prostredie a scénu vyber **podľa témy**, nie automaticky obývačku. Scéna sa môže **meniť s dejom**: beat dostane
 `"scene": "..."` a platí od neho ďalej (prechod a zvuk rieši automat, slučka sa vráti do úvodnej scény). Max 2–3 zmeny na video.

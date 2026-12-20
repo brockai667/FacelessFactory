@@ -12,6 +12,9 @@
 //        "light" = baterka v lavej ruke hore (wlight); "sos" = blikanie presne 3 kratke, 3 dlhe, 3 kratke + pas s bodkami a ciarkami (wsos)
 // wend   "heli" = vrtulnik prileti, reflektor najde hrdinu, potom odleti (wheli, face)
 // wface  vyraz tvare bez pohybu kamery (face)
+// wlost  o.turns = pocet otociek hlavy (inak 4), o.qpos = polohy otaznikov [[x, y, rot], ...]
+// wopen  "" = karty A/B pri hrdinovi od snimku 0 + naraz nadpisu (hook_do "@0.0"); "A"/"B" = karta pulzne, hrdina sa pozrie
+// wtease arg = s; druhy hak: cervene X skace medzi kartami A/B, hrdina sa zlakne
 (function () {
   var M = PF.M, H = M._h, tl = PF.tl, R = PF.R, C = H.C, UI = H.UI, st = H.st, shake = H.shake, uid = H.uid, headPt = H.headPt;
   var INK = "#2b2320", RED = "#d9483b", GREEN = "#3fa35b", PAPER = "#fbf5ea";
@@ -172,11 +175,12 @@
     tl.fromTo("#mo_woodsNrL", { attr: { transform: "translate(0 0)" } }, { attr: { transform: "translate(80 0)" }, duration: dC, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, t);
     tl.fromTo("#mo_woodsNrR", { attr: { transform: "translate(0 0)" } }, { attr: { transform: "translate(-80 0)" }, duration: dC, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, t);
     var seq = [[-1, 0], [1, 0.55], [-1, 1.1], [1, 1.65], [0, 2.25]];
+    if (o.turns) seq = seq.slice(0, o.turns).concat([[0, seq[o.turns][1]]]);   // otvorenie 20.12.: menej otociek, pohlady na karty riesi wopen
     seq.forEach(function (q) { var s = q[0], tt = t + q[1]; if (tt > T1 - 0.3) return;
       Hh.look(s * 16, -3, tt, 0.15); PF.X(p + "head", { r: s * 8 }, tt, 0.22, "power2.out"); Hh.move(s * -22, 0, s * -3, tt, 0.28, "power2.inOut"); });
     if (!st.wq) {
       var html = "";
-      [[70, 560, -14], [860, 640, 12], [130, 930, -8], [840, 1010, 10]].forEach(function (q, k) {
+      (o.qpos || [[70, 560, -14], [860, 640, 12], [130, 930, -8], [840, 1010, 10]]).forEach(function (q, k) {
         html += '<div id="mo_woodsQ' + k + '" style="position:absolute;left:' + q[0] + 'px;top:' + q[1] + 'px;width:170px;height:200px;opacity:0">' +
           '<svg viewBox="0 0 170 200" style="position:absolute;left:0;top:0;width:170px;height:200px;overflow:visible"><g id="mo_woodsQ' + k + 'In"><text x="85" y="170" style="font-family:Pop;font-weight:600;font-size:190px;text-anchor:middle;fill:' + RED + ';stroke:' + PAPER + ';stroke-width:16px;paint-order:stroke">?</text></g></svg></div>'; });
       u.insertAdjacentHTML("beforeend", html); st.wq = true;
@@ -703,6 +707,94 @@
     Hh.look(0, 0, te, 0.2);
     st.we.on = true;
     R.dirty("wheli", function (tt, d) { if (!st.we.on) return; tt = Math.max(tt, te + 0.48); PF.S("#mo_woodsHe", { opacity: 0 }, tt); st.we.on = false; });
+    return null;
+  };
+
+  // ================= OTVORENIE (20.12.): volba A/B je na obraze uz v snimku 0, nadpis buchne, karty pri hrdinovi
+  // wopen ""  = (len v hook_do "@0.0") karty A/B vlavo a vpravo pri hrdinovi od snimku 0 + naraz nadpisu; na konci haku
+  //             vyletia hore (tam vyskocia bezne karty `choice`), pred koncom videa sa vratia (slucka = snimok 0); bez dirty
+  // wopen "A" / "B" = karta pri slove pulzne a zasvieti, hrdina sa na nu pozrie
+  var OPN = { A: { x: 20, c: "#c96a12", to: [133, -790] }, B: { x: 760, c: "#3f7fbf", to: [-133, -790] } };
+  M.wopen = function (t, mode, t1, o) {
+    o = o || {}; var u = UI(), Hh = C().hero;
+    if (mode === "A" || mode === "B") {
+      if (!st.wo) return null;
+      tl.fromTo("#mo_woodsO" + mode + "In", { scale: 1 }, { scale: 1.22, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 3, immediateRender: false }, t);
+      tl.fromTo("#mo_woodsO" + mode + "G", { opacity: 0 }, { opacity: 0.9, duration: 0.12, ease: "none", yoyo: true, repeat: 3, immediateRender: false }, t);
+      Hh.look(mode === "A" ? 16 : -16, 4, t, 0.15);
+      PF.X(Hh.p + "head", { r: mode === "A" ? 7 : -7 }, t, 0.2, "power2.out");
+      PF.punch(t + 0.05, 1.025);
+      Hh.move(mode === "A" ? -26 : 26, 0, mode === "A" ? -3 : 3, t, 0.25, "power2.out");
+      if (mode === "B" || o.back) { Hh.move(0, 0, 0, Math.max(t + 0.35, (t1 || t + 1) - 0.25), 0.2, "power2.inOut"); var tb = Math.max(t + 0.35, (t1 || t + 1) - 0.25); Hh.look(0, 0, tb, 0.2); PF.X(Hh.p + "head", { r: 0 }, tb, 0.2, "power2.inOut"); }
+      return null;
+    }
+    if (st.wo) return null;
+    var html = "";
+    ["A", "B"].forEach(function (L) {
+      var q = OPN[L];
+      html += '<div id="mo_woodsO' + L + '" style="position:absolute;left:' + q.x + 'px;top:' + (o.y || 1010) + 'px;width:300px;opacity:0">' +
+        '<div id="mo_woodsO' + L + 'In" style="position:relative;transform-origin:50% 50%">' +
+        '<div id="mo_woodsO' + L + 'G" style="position:absolute;left:-14px;top:-14px;right:-14px;bottom:-14px;border-radius:26px;background:#fff3a0;opacity:0"></div>' +
+        '<div class="mo-ch" style="position:relative;width:300px;opacity:1;font-size:72px;padding:66px 6px 16px"><em style="background:' + q.c + '">' + L + '</em>' +
+        (L === "A" ? (o.a || "STAY") : (o.b || "WALK")) + '</div></div></div>';
+    });
+    u.insertAdjacentHTML("beforeend", html);
+    st.wo = true;
+    var T1 = t1 || 3, TT = TOT(), ty = o.y || 1010;
+    ["A", "B"].forEach(function (L, k) {
+      var s = "#mo_woodsO" + L, si = s + "In", q = OPN[L], r = L === "A" ? -4 : 4;
+      PF.S(s, { opacity: 1 }, 0);
+      tl.set(si, { rotation: r }, 0);
+      // kyvanie, kym je karta na obraze (hak)
+      var n = Math.max(1, Math.floor((T1 - 0.5) / 0.9));
+      tl.fromTo(si, { rotation: r }, { rotation: -r * 0.5, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: 2 * n - 1, immediateRender: false }, 0.05 + k * 0.2);
+      // koniec haku: vyletia hore k beznym kartam a zmiznu
+      tl.fromTo(s, { x: 0, y: 0, scale: 1 }, { x: q.to[0], y: q.to[1] + (1010 - ty), scale: 1.35, duration: 0.3, ease: "power2.in", immediateRender: false }, T1 - 0.34);
+      PF.O(s, 1, 0, T1 - 0.12, 0.1);
+      // slucka: pred koncom videa sa vratia na miesto snimku 0
+      if (TT > T1 + 2) {
+        tl.set(s, { x: 0, y: 0, scale: 1 }, TT - 0.5);
+        tl.set(si, { rotation: r }, TT - 0.5);
+        PF.O(s, 0, 1, TT - 0.4, 0.28);
+      }
+    });
+    // naraz od snimku 0: nadpis buchne, kamera trhne
+    tl.fromTo("#hookIn", { scale: 1.22 }, { scale: 1, duration: 0.32, ease: "back.out(2.4)", immediateRender: false }, 0);
+    PF.punch(0.05, 1.03);
+    return null;
+  };
+
+  // ================= DRUHY HAK (20.12.): "jedna z volieb je zla" - cervene X skace medzi kartami A a B, hrdina zastane a zlakne sa
+  // wtease arg = dlzka skakania v s (1.3); X ide A, B, A, B ... kazdych 0,3 s, na konci obe karty pulznu; bez dirty (samo zmizne)
+  M.wtease = function (t, arg, t1, o) {
+    o = o || {}; var u = UI(), Hh = C().hero, dur = Math.min(+arg || 1.3, (t1 || t + 3) - t - 0.3), i;
+    if (!st.wt) {
+      u.insertAdjacentHTML("beforeend", '<div id="mo_woodsTx" style="position:absolute;left:0;top:0;width:220px;height:220px;opacity:0">' +
+        '<svg viewBox="0 0 100 100" style="position:absolute;left:0;top:0;width:220px;height:220px;overflow:visible"><g id="mo_woodsTxIn">' +
+        '<path d="M16 16 L84 84 M84 16 L16 84" fill="none" stroke="' + PAPER + '" stroke-width="30" stroke-linecap="round"/>' +
+        '<path d="M16 16 L84 84 M84 16 L16 84" fill="none" stroke="' + RED + '" stroke-width="18" stroke-linecap="round"/></g></svg></div>');
+      st.wt = true;
+    }
+    var XA = [193, (o.y || 196) - 24], XB = [667, (o.y || 196) - 24];
+    shake(t, 0.25, 10);
+    R.camTo(t + 0.05, 1.3, 545, 850, 0.22, "power3.out");               // zastane: kamera skoci blizsie
+    R.setFace(t, "shocked"); Hh.look(0, -6, t, 0.12);
+    var n = Math.max(2, Math.floor(dur / 0.3));
+    for (i = 0; i < n; i++) {
+      var tt = t + 0.15 + i * 0.3, P = i % 2 ? XB : XA;
+      tl.set("#mo_woodsTx", { x: P[0], y: P[1] }, tt);
+      if (i === 0) PF.S("#mo_woodsTx", { opacity: 1 }, tt);
+      tl.fromTo("#mo_woodsTxIn", { scale: 1.8, rotation: -18, svgOrigin: "50 50" }, { scale: 1, rotation: i % 2 ? 6 : -6, svgOrigin: "50 50", duration: 0.13, ease: "power3.in", immediateRender: false }, tt);
+      tl.fromTo("#mo_ch" + (i % 2 ? "B" : "A"), { y: 0 }, { y: 10, duration: 0.07, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, tt + 0.13);
+      PF.punch(tt + 0.13, 1.035);
+    }
+    var te = t + 0.15 + n * 0.3;
+    PF.O("#mo_woodsTx", 1, 0, te - 0.1, 0.12);
+    tl.fromTo("#mo_chA,#mo_chB", { scale: 1 }, { scale: 1.12, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, te);
+    R.setFace(te + 0.2, C().face0); Hh.look(0, 0, te + 0.2, 0.2);
+    R.camTo(te + 0.1, 1.6, 548, 800, 0.25, "power3.out");               // "harder to find": este blizsie na tvar
+    var tb = o.back ? PF.at(o.key || "b1", o.back, 0) : te + 0.9;      // spat na celok (napr. na "Lock")
+    R.camTo(tb + 0.2, 1.0, 540, 960, 0.3, "power2.inOut");
     return null;
   };
 })();

@@ -34,7 +34,7 @@
  },
  "lines": {
   "hook": "You're lost in the woods: stay put, or keep walking?",
-  "b1": "Walking feels like the smart move, so lock in your pick.",
+  "b1": "Walking feels smart, but one pick makes you way harder to find. Lock it in.",
   "b2": "In a forest study, people walked in circles once clouds hid the sun.",
   "b3": "Blindfolded, some walked loops less than twenty meters wide.",
   "b4": "It's A, stay put.",
@@ -42,67 +42,91 @@
   "b6": "First, find a tree, hug it, and stay there.",
   "b7": "Then blow a whistle instead of yelling, to save your energy.",
   "b8": "At night, flash a light three fast, three slow, three fast.",
-  "end": "So if you're ever lost in the woods, pick A and let them find you."
+  "end": "Did you pick A? Comment A or B, and if you're ever lost, let them find you."
  },
  "sfx": [
   [
+   "sub_hit.wav",
+   "hook",
+   0.0,
+   0.55
+  ],
+  [
    "whoosh.wav",
    "hook",
-   0.3,
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "hook",
+   0.0,
    0.3
   ],
   [
    "pop.wav",
    "hook",
-   0.4,
+   0.1,
    0.4
   ],
   [
    "pop.wav",
    "hook",
-   0.85,
+   0.55,
    0.4
   ],
   [
    "pop.wav",
    "hook",
-   1.3,
+   1.0,
    0.4
   ],
   [
    "pop.wav",
    "hook",
-   1.75,
+   1.45,
    0.4
   ],
   [
    "wobble.wav",
    "hook",
-   0.9,
+   0.6,
    0.3
   ],
   [
    "pop.wav",
    "hook:stay",
-   0,
-   0.7
-  ],
-  [
-   "paper.wav",
-   "hook:stay",
-   0,
+   0.0,
    0.5
   ],
   [
    "pop.wav",
-   "hook:walking",
-   0,
+   "hook:keep",
+   0.0,
+   0.5
+  ],
+  [
+   "pop.wav",
+   "b1",
+   0.0,
    0.7
   ],
   [
    "paper.wav",
-   "hook:walking",
-   0,
+   "b1",
+   0.0,
+   0.5
+  ],
+  [
+   "pop.wav",
+   "b1",
+   0.12,
+   0.7
+  ],
+  [
+   "paper.wav",
+   "b1",
+   0.12,
    0.5
   ],
   [
@@ -170,6 +194,42 @@
    "b1:walking",
    0.95,
    0.25
+  ],
+  [
+   "sub_hit.wav",
+   "b1:but",
+   0.0,
+   0.5
+  ],
+  [
+   "thud.wav",
+   "b1:but",
+   0.15,
+   0.4
+  ],
+  [
+   "thud.wav",
+   "b1:but",
+   0.45,
+   0.4
+  ],
+  [
+   "thud.wav",
+   "b1:but",
+   0.75,
+   0.4
+  ],
+  [
+   "thud.wav",
+   "b1:but",
+   1.05,
+   0.4
+  ],
+  [
+   "pop.wav",
+   "b1:but",
+   1.35,
+   0.4
   ],
   [
    "whoosh.wav",
@@ -551,45 +611,57 @@
   ],
   [
    "paper.wav",
-   "end:so",
+   "end:did",
    0,
    0.7
   ],
   [
    "pop.wav",
-   "end:so",
+   "end:did",
    0.2,
    0.5
   ],
   [
-   "rumble.wav",
-   "end:woods",
-   -0.6,
-   0.45
-  ],
-  [
-   "swell.wav",
-   "end:woods",
-   0.0,
-   0.4
-  ],
-  [
-   "sparkle.wav",
-   "end:woods",
-   0.4,
-   0.4
-  ],
-  [
    "pop.wav",
-   "end:pick",
+   "end:a",
    0,
    0.6
   ],
   [
    "thud.wav",
-   "end:pick",
+   "end:a",
    0.24,
    0.5
+  ],
+  [
+   "thud.wav",
+   "end:comment",
+   0.1,
+   0.85
+  ],
+  [
+   "sub_hit.wav",
+   "end:comment",
+   0.1,
+   0.4
+  ],
+  [
+   "rumble.wav",
+   "end:lost",
+   -0.6,
+   0.45
+  ],
+  [
+   "swell.wav",
+   "end:lost",
+   0.0,
+   0.4
+  ],
+  [
+   "sparkle.wav",
+   "end:lost",
+   0.4,
+   0.4
   ]
  ]
 }
