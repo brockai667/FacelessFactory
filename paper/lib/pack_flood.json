@@ -1,0 +1,18 @@
+{"moments": {
+ "fdroad": {"dur": 1.0, "noblink": true, "sfx": {"": [], "surge": [["pour.wav", 0, 0.5], ["whoosh.wav", 0, 0.4], ["thud.wav", 0.55, 0.4]],
+   "flash": [["sub_hit.wav", 0, 0.5], ["rumble.wav", 0.05, 0.45], ["pour.wav", 0.05, 0.35]], "brake": [["thud.wav", 0, 0.55], ["wobble.wav", 0.05, 0.3]],
+   "shallow": [["pop.wav", 0, 0.4]], "slider": [["tick.wav", 0, 0.35], ["tick.wav", 0.55, 0.35], ["tick.wav", 1.1, 0.35]], "ticks": [["fill.wav", 0, 0.35]],
+   "rock": [["pour.wav", 0, 0.4], ["wobble.wav", 0, 0.35]], "splash": [["pour.wav", 0.05, 0.45], ["sub_hit.wav", 0, 0.35]],
+   "uturn": [["whoosh.wav", 0, 0.45], ["pop.wav", 0.05, 0.35]], "go": [["whoosh.wav", 0, 0.3]], "cam": []}},
+ "fdwade": {"dur": 1.0, "noblink": true, "sfx": {"": [["whoosh.wav", -0.05, 0.4], ["pour.wav", 0.1, 0.35]], "fast": [["pour.wav", 0, 0.45], ["air_low.wav", 0, 0.3]],
+   "knock": [["whoosh.wav", 0, 0.4], ["thud.wav", 0.5, 0.55], ["pour.wav", 0.45, 0.45]]}},
+ "fdnum": {"dur": 0.8, "noblink": true, "sfx": {"guess": [["pop.wav", 0, 0.5], ["tick.wav", 0.4, 0.35], ["tick.wav", 0.8, 0.35]], "6": [["pop.wav", 0, 0.5], ["thud.wav", 0.05, 0.35]],
+   "12": [["sub_hit.wav", 0, 0.6], ["thud.wav", 0, 0.5], ["sparkle.wav", 0.15, 0.35]], "pulse": [["pop.wav", 0, 0.45]], "2ft": [["pop.wav", 0, 0.5], ["thud.wav", 0.05, 0.4]]}},
+ "fddepth": {"dur": 1.0, "noblink": true, "sfx": {"": [["whoosh.wav", -0.15, 0.45]], "rise": [["fill.wav", 0, 0.45], ["pour.wav", 0, 0.3]], "lift": [["wobble.wav", 0.15, 0.4], ["air_low.wav", 0, 0.3]],
+   "drift": [["pour.wav", 0, 0.3]], "ruler": [["paper.wav", 0, 0.45], ["pop.wav", 0.1, 0.3]], "measure": [["tick.wav", 0, 0.3], ["tick.wav", 0.25, 0.3], ["tick.wav", 0.5, 0.3], ["pop.wav", 0.75, 0.4]],
+   "two": [["fill.wav", 0, 0.45], ["whoosh.wav", 0.3, 0.4]], "suv": [["pour.wav", 0, 0.35], ["wobble.wav", 0.4, 0.3]], "truck": [["pour.wav", 0, 0.35], ["wobble.wav", 0.4, 0.3]],
+   "pan": [["whoosh.wav", 0, 0.35]], "xray": [["swell.wav", 0, 0.3]], "crack": [["tick.wav", 0, 0.45], ["rumble.wav", 0, 0.35], ["pour.wav", 0.1, 0.35]], "collapse": [["rumble.wav", 0, 0.5], ["thud.wav", 0.42, 0.55], ["sub_hit.wav", 0.42, 0.4]]}},
+ "fdbar": {"dur": 1.0, "noblink": true, "sfx": {"": [["paper.wav", 0, 0.45]], "half": [["fill.wav", 0, 0.4], ["thud.wav", 0.6, 0.5]], "car": [["whoosh.wav", 0, 0.35], ["pop.wav", 0.5, 0.35]], "wave": [["pour.wav", 0, 0.3]]}},
+ "fdtop": {"dur": 1.0, "noblink": true, "sfx": {"": [["whoosh.wav", -0.15, 0.45]], "uturn": [["whoosh.wav", 0, 0.4], ["wobble.wav", 0.3, 0.3]], "barrier": [["thud.wav", 0.2, 0.5], ["pop.wav", 0, 0.3]],
+   "path": [["tick.wav", 0, 0.3], ["tick.wav", 0.2, 0.3], ["tick.wav", 0.4, 0.3]], "x": [["thud.wav", 0.2, 0.55], ["sub_hit.wav", 0.2, 0.3]]}}
+}}

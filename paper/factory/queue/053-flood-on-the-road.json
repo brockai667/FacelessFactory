@@ -1,0 +1,434 @@
+{
+ "v": 2,
+ "topic": "You're driving and the road ahead is under moving water. How deep is too deep?",
+ "slug": "flood-on-the-road",
+ "title": "Flood On The Road",
+ "idea": "Just twelve inches of rushing water can carry away most cars, so a flooded road is never a road you drive through.",
+ "test": {
+  "hook": "B",
+  "engage": "guess_number"
+ },
+ "hook": "You're driving, and the road ahead disappears under rushing water.",
+ "hook_mode": "B",
+ "banner": [
+  "FLOOD ON",
+  "THE ROAD"
+ ],
+ "env": "field",
+ "scene": "road",
+ "mood_music": "tense",
+ "face0": "worried",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "dark",
+  "outfit": "suit",
+  "hairStyle": "bun",
+  "hair": "#1b1210",
+  "suit": "#e8b82e",
+  "suitDark": "#c4961c",
+  "pants": "#3b4a5e",
+  "pantsDark": "#2b384a"
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "fdroad",
+   "at": "@0.0",
+   "o": {
+    "zoom": 1.2,
+    "zdel": 0.45,
+    "hold": 0.6
+   }
+  },
+  {
+   "r": "fdnum",
+   "arg": "guess",
+   "at": "@0.0",
+   "o": {
+    "hideHook": 1
+   }
+  },
+  {
+   "r": "fdroad",
+   "arg": "surge",
+   "at": "road"
+  },
+  {
+   "r": "fdroad",
+   "arg": "flash",
+   "at": "disappears"
+  },
+  {
+   "r": "fdroad",
+   "arg": "brake",
+   "at": "rushing",
+   "o": {
+    "zoom": 1.25,
+    "hold": 0.55
+   }
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "It looks shallow, so guess how many inches of moving water can carry your car away.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "fdroad",
+       "arg": "shallow",
+       "at": "shallow",
+       "o": {
+        "zoom": 1.18,
+        "hold": 1.05,
+        "zx": 1080,
+        "zy": 900
+       }
+      },
+      {
+       "r": "fdnum",
+       "arg": "guess",
+       "at": "guess"
+      },
+      {
+       "r": "fdroad",
+       "arg": "slider",
+       "at": "how"
+      },
+      {
+       "r": "fdroad",
+       "arg": "ticks",
+       "at": "inches",
+       "o": {
+        "zoom": 1.18,
+        "hold": 1.0,
+        "zx": 1080,
+        "zy": 900
+       }
+      },
+      {
+       "r": "fdroad",
+       "arg": "rock",
+       "at": "carry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Six inches of fast water can knock an adult off their feet.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "fdsh,fdgs,fdsurge",
+       "at": "Six"
+      },
+      {
+       "r": "fdwade",
+       "at": "Six"
+      },
+      {
+       "r": "fdnum",
+       "arg": 6,
+       "at": "Six"
+      },
+      {
+       "r": "fdwade",
+       "arg": "fast",
+       "at": "fast"
+      },
+      {
+       "r": "fdwade",
+       "arg": "knock",
+       "at": "knock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Just twelve inches of rushing water can carry away most cars.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "fddepth",
+       "at": "Just"
+      },
+      {
+       "r": "fddepth",
+       "arg": "rise",
+       "at": "twelve"
+      },
+      {
+       "r": "fdnum",
+       "arg": 12,
+       "at": "twelve"
+      },
+      {
+       "r": "fddepth",
+       "arg": "lift",
+       "at": "carry"
+      },
+      {
+       "r": "fddepth",
+       "arg": "drift",
+       "at": "most"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Twelve inches, about the length of a ruler.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "fdnum",
+       "arg": "pulse",
+       "at": "Twelve"
+      },
+      {
+       "r": "fddepth",
+       "arg": "ruler",
+       "at": "length"
+      },
+      {
+       "r": "fddepth",
+       "arg": "measure",
+       "at": "ruler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Two feet can carry away SUVs and trucks.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "fddepth",
+       "arg": "two",
+       "at": "Two"
+      },
+      {
+       "r": "fdnum",
+       "arg": "2ft",
+       "at": "Two"
+      },
+      {
+       "r": "fddepth",
+       "arg": "suv",
+       "at": "SUVs"
+      },
+      {
+       "r": "fddepth",
+       "arg": "truck",
+       "at": "trucks"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "And the road under that water may have already collapsed.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "fdnum,fdhook",
+       "at": "And"
+      },
+      {
+       "r": "fddepth",
+       "arg": "pan",
+       "at": "road"
+      },
+      {
+       "r": "fddepth",
+       "arg": "xray",
+       "at": "under"
+      },
+      {
+       "r": "fddepth",
+       "arg": "crack",
+       "at": "already"
+      },
+      {
+       "r": "fddepth",
+       "arg": "collapse",
+       "at": "collapsed"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Over half of flood drownings happen when someone drives into flood water.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "fdbar",
+       "at": "Over"
+      },
+      {
+       "r": "fdbar",
+       "arg": "half",
+       "at": "half"
+      },
+      {
+       "r": "fdbar",
+       "arg": "car",
+       "at": "drives"
+      },
+      {
+       "r": "fdbar",
+       "arg": "wave",
+       "at": "water"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "So turn around, and never drive around the barriers.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "fdtop",
+       "at": "So"
+      },
+      {
+       "r": "fdtop",
+       "arg": "uturn",
+       "at": "turn"
+      },
+      {
+       "r": "fdtop",
+       "arg": "barrier",
+       "at": "never"
+      },
+      {
+       "r": "fdtop",
+       "arg": "path",
+       "at": "drive"
+      },
+      {
+       "r": "fdtop",
+       "arg": "x",
+       "at": "barriers"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Guessed close? Comment your number. And when the road disappears under water, turn around, don't drown.",
+  "do": [
+   {
+    "r": "clear",
+    "arg": "fdnum,fdtop,fdbar,fddp,wade,fdsh,fdgs,look,face",
+    "at": "Guessed"
+   },
+   {
+    "r": "stamp",
+    "arg": "COMMENT|YOUR NUMBER",
+    "at": "Comment",
+    "o": {
+     "y": 1000,
+     "hold": 1.3,
+     "size": 80
+    }
+   },
+   {
+    "r": "fdroad",
+    "arg": "surge",
+    "at": "road"
+   },
+   {
+    "r": "fdroad",
+    "arg": "uturn",
+    "at": "turn"
+   },
+   {
+    "r": "stamp",
+    "arg": "TURN AROUND|DON'T DROWN",
+    "at": "around",
+    "o": {
+     "y": 250,
+     "size": 80,
+     "hold": 1.2
+    }
+   },
+   {
+    "r": "fdroad",
+    "arg": "go",
+    "at": "drown"
+   }
+  ]
+ },
+ "description": "The road ahead is under moving water. Guess how many inches it takes to carry your car away. Turn around, don't drown.",
+ "tags": [
+  "#flood",
+  "#driving",
+  "#weather",
+  "#safety",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "A mere 6 inches of fast-moving flood water can knock over an adult.",
+   "source": "US National Weather Service https://www.weather.gov/safety/flood-turn-around-dont-drown (OK-number)"
+  },
+  {
+   "claim": "It takes just 12 inches of rushing water to carry away most cars and just 2 feet of rushing water can carry away SUVs and trucks.",
+   "source": "US National Weather Service https://www.weather.gov/safety/flood-turn-around-dont-drown (OK-number)"
+  },
+  {
+   "claim": "The CDC reports that over half of all flood-related drownings occur when a vehicle is driven into hazardous flood water.",
+   "source": "US National Weather Service https://www.weather.gov/safety/flood-turn-around-dont-drown (OK-number)"
+  },
+  {
+   "claim": "Never drive around the barriers blocking a flooded road; the road may have collapsed under that water.",
+   "source": "US National Weather Service https://www.weather.gov/safety/flood-turn-around-dont-drown"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 2,
+ "factcheck": {
+  "date": "2026-11-28",
+  "ok": true,
+  "by": "claude",
+  "note": "All claims from FACTS-batch-051-054.md (053, OK list, NWS Turn Around Don't Drown): 6 in of fast water can knock over an adult (shown only on a walking person, never a car); 12 in of rushing water carries away most cars (the guess answer); 2 ft carries away SUVs and trucks; over half of flood-related drownings happen when a vehicle is driven into flood water (bar says FLOOD DROWNINGS, OVER HALF, no death counts); never drive around barriers, the road may have collapsed; 12 in = school ruler (unit fact). No sinking-car escape, no depth-judging trick. On-screen numbers: ? IN, 6 IN, 12 IN, 2 FT, OVER HALF, ruler ticks 1-12. Opening (V2 4b): ? IN guess card from frame 0 (no answer shown), car already driving; end asks Comment your number (no new fact)."
+ }
+}
