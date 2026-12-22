@@ -1,6 +1,6 @@
 {
  "factory": "MindBlownDaily",
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "name": "hook_bold_claim",
  "started": "2026-12-14",
  "hypothesis": "A confident claim stops the scroll better than a question.",
@@ -14,7 +14,7 @@
  "metric_now": {},
  "ratio_now": null,
  "n_tagged": 0,
- "status": "running",
+ "status": "waiting",
  "rules": 0,
  "last": {
   "name": "title_short",
