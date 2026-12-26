@@ -1,0 +1,333 @@
+{
+ "moments": {
+  "fikitchen": {
+   "dur": 0.4,
+   "noblink": true,
+   "sfx": {
+    "": [],
+    "snow": [
+     [
+      "air_low.wav",
+      0,
+      0.4
+     ]
+    ]
+   }
+  },
+  "fiopen": {
+   "dur": 1.0,
+   "sfx": {
+    "": [
+     [
+      "pop.wav",
+      0.05,
+      0.4
+     ],
+     [
+      "sparkle.wav",
+      0.1,
+      0.3
+     ]
+    ],
+    "frost": [
+     [
+      "sparkle.wav",
+      0,
+      0.4
+     ]
+    ],
+    "q": [
+     [
+      "wobble.wav",
+      0,
+      0.4
+     ]
+    ],
+    "back": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ]
+    ],
+    "shield": [
+     [
+      "sub_hit.wav",
+      0,
+      0.4
+     ]
+    ]
+   }
+  },
+  "finail": {
+   "dur": 1.0,
+   "noblink": true,
+   "sfx": {
+    "": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ]
+    ],
+    "press": [
+     [
+      "paper.wav",
+      0.2,
+      0.35
+     ]
+    ],
+    "thumb": [
+     [
+      "tick.wav",
+      0,
+      0.4
+     ]
+    ],
+    "push": [
+     [
+      "tick.wav",
+      0,
+      0.4
+     ]
+    ],
+    "white": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ]
+    ],
+    "lift": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ]
+    ],
+    "watch": [
+     [
+      "swell.wav",
+      0,
+      0.4
+     ]
+    ],
+    "doc": [
+     [
+      "paper.wav",
+      0,
+      0.4
+     ]
+    ],
+    "exact": [
+     [
+      "tick.wav",
+      0,
+      0.4
+     ]
+    ],
+    "test": [
+     [
+      "tick.wav",
+      0.2,
+      0.45
+     ],
+     [
+      "pop.wav",
+      0.22,
+      0.35
+     ]
+    ],
+    "pink": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ]
+    ],
+    "cut": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ]
+    ],
+    "flow": [
+     [
+      "pour.wav",
+      0,
+      0.4
+     ]
+    ],
+    "tip": [
+     [
+      "sparkle.wav",
+      0,
+      0.4
+     ]
+    ],
+    "off": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ]
+    ]
+   }
+  },
+  "fimap": {
+   "dur": 1.0,
+   "noblink": true,
+   "sfx": {
+    "": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ]
+    ],
+    "arrows": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ]
+    ],
+    "far": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ]
+    ],
+    "beat": [
+     [
+      "heartbeat.wav",
+      0,
+      0.4
+     ]
+    ],
+    "narrow": [
+     [
+      "sub_hit.wav",
+      0.1,
+      0.4
+     ],
+     [
+      "tick.wav",
+      0.12,
+      0.35
+     ]
+    ],
+    "purpose": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ]
+    ],
+    "stream": [
+     [
+      "pour.wav",
+      0,
+      0.4
+     ]
+    ],
+    "core": [
+     [
+      "swell.wav",
+      0,
+      0.4
+     ]
+    ],
+    "shield": [
+     [
+      "thud.wav",
+      0,
+      0.4
+     ]
+    ],
+    "warm": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ]
+    ],
+    "zoom": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ]
+    ],
+    "less": [
+     [
+      "tick.wav",
+      0,
+      0.4
+     ]
+    ],
+    "cool": [
+     [
+      "sparkle.wav",
+      0,
+      0.4
+     ]
+    ],
+    "shiver": [
+     [
+      "rumble.wav",
+      0,
+      0.35
+     ],
+     [
+      "wobble.wav",
+      0,
+      0.25
+     ]
+    ],
+    "heat": [
+     [
+      "sparkle.wav",
+      0,
+      0.4
+     ]
+    ],
+    "off": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ]
+    ]
+   }
+  },
+  "fitouch": {
+   "dur": 1.0,
+   "sfx": {
+    "": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ]
+    ],
+    "temp": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ]
+    ],
+    "q": [
+     [
+      "wobble.wav",
+      0,
+      0.4
+     ]
+    ]
+   }
+  }
+ }
+}

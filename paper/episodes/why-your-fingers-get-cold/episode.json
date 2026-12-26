@@ -1,0 +1,344 @@
+{
+ "title": "Why Your Fingers Freeze First",
+ "hook": [
+  "WHY FINGERS",
+  "FREEZE FIRST"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "gap": 0.14,
+ "tail": 0.85,
+ "bg": "#e8a18c",
+ "accent": "#2a74b3",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "libs": [
+  "core.js",
+  "fx.js",
+  "env_room.js",
+  "char_biped.js",
+  "recipes.js",
+  "moments.js",
+  "pack_fingers.js"
+ ],
+ "description": "Why do your fingers get cold first? Press your thumbnail with me, then see what your blood vessels do in the cold.\n#humanbody #winter #trythis #cold #mindblown\nNot medical advice.",
+ "music": {
+  "file": "C:\\Users\\damia\\FacelessFactory-paper-v2\\paper\\assets\\music\\Arcadia.mp3",
+  "at": 1.5,
+  "vol": 1.21,
+  "credit": "Music: \"Arcadia\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ "lines": {
+  "hook": "Why do your fingers get cold first?",
+  "b1": "Try this with me. Gently press your thumbnail until it turns white.",
+  "b2": "Now let go and watch. Doctors use this exact test.",
+  "b3": "Pink again? That's blood flowing back into your fingertip.",
+  "b4": "It checks blood flow to your hands and feet, farthest from your heart.",
+  "b5": "Now touch your fingertips to your cheek. Colder?",
+  "b6": "In the cold, blood vessels in your hands and feet narrow on purpose.",
+  "b7": "More blood stays around your core, to keep your heart and organs warm.",
+  "b8": "So your fingers get less warm blood, and cool first.",
+  "b9": "Shivering is another way your body makes heat.",
+  "end": "So why do fingers get cold first? To guard your core. Comment cold or warm hands."
+ },
+ "sfx": [
+  [
+   "pop.wav",
+   "hook",
+   0.05,
+   0.4
+  ],
+  [
+   "sparkle.wav",
+   "hook",
+   0.1,
+   0.3
+  ],
+  [
+   "sparkle.wav",
+   "hook:fingers",
+   0.0,
+   0.4
+  ],
+  [
+   "wobble.wav",
+   "hook:cold",
+   0,
+   0.4
+  ],
+  [
+   "wobble.wav",
+   "hook:first",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b1:try",
+   0.0,
+   0.4
+  ],
+  [
+   "thud.wav",
+   "b1:with",
+   0.1,
+   0.85
+  ],
+  [
+   "sub_hit.wav",
+   "b1:with",
+   0.1,
+   0.4
+  ],
+  [
+   "paper.wav",
+   "b1:gently",
+   0.2,
+   0.35
+  ],
+  [
+   "tick.wav",
+   "b1:thumbnail",
+   0.0,
+   0.4
+  ],
+  [
+   "pop.wav",
+   "b1:white",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b2:let",
+   0.0,
+   0.4
+  ],
+  [
+   "swell.wav",
+   "b2:watch",
+   0.0,
+   0.4
+  ],
+  [
+   "paper.wav",
+   "b2:doctors",
+   0.0,
+   0.4
+  ],
+  [
+   "tick.wav",
+   "b2:test",
+   0.2,
+   0.45
+  ],
+  [
+   "pop.wav",
+   "b2:test",
+   0.22,
+   0.35
+  ],
+  [
+   "pop.wav",
+   "b3:pink",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b3:thats",
+   0.0,
+   0.4
+  ],
+  [
+   "pour.wav",
+   "b3:blood",
+   0.0,
+   0.4
+  ],
+  [
+   "sparkle.wav",
+   "b3:fingertip",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b4:it",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b4:it",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b4:hands",
+   0.0,
+   0.4
+  ],
+  [
+   "pop.wav",
+   "b4:farthest",
+   0.0,
+   0.4
+  ],
+  [
+   "heartbeat.wav",
+   "b4:heart",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b5:now",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b5:touch",
+   0.0,
+   0.4
+  ],
+  [
+   "pop.wav",
+   "b5:cheek",
+   0.0,
+   0.4
+  ],
+  [
+   "wobble.wav",
+   "b5:colder",
+   0.0,
+   0.4
+  ],
+  [
+   "air_low.wav",
+   "b6:cold",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b6:vessels",
+   0.0,
+   0.4
+  ],
+  [
+   "sub_hit.wav",
+   "b6:narrow",
+   0.1,
+   0.4
+  ],
+  [
+   "tick.wav",
+   "b6:narrow",
+   0.12,
+   0.35
+  ],
+  [
+   "pop.wav",
+   "b6:purpose",
+   0.0,
+   0.4
+  ],
+  [
+   "pour.wav",
+   "b7:more",
+   0.0,
+   0.4
+  ],
+  [
+   "swell.wav",
+   "b7:core",
+   0.0,
+   0.4
+  ],
+  [
+   "thud.wav",
+   "b7:heart",
+   0.0,
+   0.4
+  ],
+  [
+   "pop.wav",
+   "b7:warm",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "b8:fingers",
+   0.0,
+   0.4
+  ],
+  [
+   "tick.wav",
+   "b8:less",
+   0.0,
+   0.4
+  ],
+  [
+   "sparkle.wav",
+   "b8:cool",
+   0.0,
+   0.4
+  ],
+  [
+   "rumble.wav",
+   "b9:shivering",
+   0.0,
+   0.35
+  ],
+  [
+   "wobble.wav",
+   "b9:shivering",
+   0.0,
+   0.25
+  ],
+  [
+   "sparkle.wav",
+   "b9:heat",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh.wav",
+   "end:so",
+   0.0,
+   0.4
+  ],
+  [
+   "pop.wav",
+   "end:fingers",
+   0.0,
+   0.4
+  ],
+  [
+   "sub_hit.wav",
+   "end:guard",
+   0.0,
+   0.4
+  ],
+  [
+   "thud.wav",
+   "end:comment",
+   0.1,
+   0.85
+  ],
+  [
+   "sub_hit.wav",
+   "end:comment",
+   0.1,
+   0.4
+  ]
+ ]
+}

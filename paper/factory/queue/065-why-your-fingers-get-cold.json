@@ -1,0 +1,415 @@
+{
+  "v": 2,
+  "topic": "Why do your fingers get cold before the rest of you? Press your nail and watch your blood come back.",
+  "slug": "why-your-fingers-get-cold",
+  "title": "Why Your Fingers Freeze First",
+  "idea": "In the cold, your body narrows the blood vessels in your hands and feet on purpose, so warm blood stays around your core and your heart.",
+  "test": {
+    "hook": "A",
+    "engage": "do_with_me"
+  },
+  "hook": "Why do your fingers get cold first?",
+  "banner": [
+    "WHY FINGERS",
+    "FREEZE FIRST"
+  ],
+  "env": "room",
+  "scene": "couch",
+  "mood_music": "wonder",
+  "face0": "smile",
+  "kit": {
+    "chrome": "stamp",
+    "trans": "circle",
+    "pres": "full",
+    "cam": "dynamic"
+  },
+  "hero": {
+    "skin": "dark",
+    "outfit": "hoodie",
+    "hairStyle": "long",
+    "hair": "#1a1210",
+    "lashes": true,
+    "suit": "#2a9d8f",
+    "suitDark": "#1d7469",
+    "pants": "#3a3f4a",
+    "pantsDark": "#2a2e36",
+    "patch": "#f6c343"
+  },
+  "cta": false,
+  "hook_do": [
+    {
+      "r": "fikitchen",
+      "at": "@0.0"
+    },
+    {
+      "r": "fiopen",
+      "at": "@0.0"
+    },
+    {
+      "r": "fiopen",
+      "arg": "frost",
+      "at": "fingers"
+    },
+    {
+      "r": "shiver",
+      "arg": 1.0,
+      "at": "cold"
+    },
+    {
+      "r": "fiopen",
+      "arg": "q",
+      "at": "first"
+    }
+  ],
+  "beats": [
+    {
+      "label": "",
+      "line": "Try this with me. Gently press your thumbnail until it turns white.",
+      "shots": [
+        {
+          "type": "world",
+          "do": [
+            {
+              "r": "finail",
+              "at": "Try"
+            },
+            {
+              "r": "stamp",
+              "arg": "DO THIS|WITH ME",
+              "at": "with",
+              "o": {
+                "y": 230,
+                "size": 84,
+                "hold": 1.3
+              }
+            },
+            {
+              "r": "finail",
+              "arg": "press",
+              "at": "Gently"
+            },
+            {
+              "r": "finail",
+              "arg": "thumb",
+              "at": "thumbnail"
+            },
+            {
+              "r": "finail",
+              "arg": "white",
+              "at": "white"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "",
+      "line": "Now let go and watch. Doctors use this exact test.",
+      "shots": [
+        {
+          "type": "world",
+          "do": [
+            {
+              "r": "finail",
+              "arg": "lift",
+              "at": "let"
+            },
+            {
+              "r": "finail",
+              "arg": "watch",
+              "at": "watch"
+            },
+            {
+              "r": "finail",
+              "arg": "doc",
+              "at": "Doctors"
+            },
+            {
+              "r": "finail",
+              "arg": "test",
+              "at": "test"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "",
+      "line": "Pink again? That's blood flowing back into your fingertip.",
+      "shots": [
+        {
+          "type": "world",
+          "do": [
+            {
+              "r": "finail",
+              "arg": "pink",
+              "at": "Pink"
+            },
+            {
+              "r": "finail",
+              "arg": "cut",
+              "at": "That's"
+            },
+            {
+              "r": "finail",
+              "arg": "flow",
+              "at": "blood"
+            },
+            {
+              "r": "finail",
+              "arg": "tip",
+              "at": "fingertip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "",
+      "line": "It checks blood flow to your hands and feet, farthest from your heart.",
+      "shots": [
+        {
+          "type": "world",
+          "do": [
+            {
+              "r": "finail",
+              "arg": "off",
+              "at": "It"
+            },
+            {
+              "r": "fimap",
+              "at": "It"
+            },
+            {
+              "r": "fimap",
+              "arg": "arrows",
+              "at": "hands"
+            },
+            {
+              "r": "fimap",
+              "arg": "far",
+              "at": "farthest"
+            },
+            {
+              "r": "fimap",
+              "arg": "beat",
+              "at": "heart"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "",
+      "line": "Now touch your fingertips to your cheek. Colder?",
+      "shots": [
+        {
+          "type": "world",
+          "do": [
+            {
+              "r": "fimap",
+              "arg": "off",
+              "at": "Now"
+            },
+            {
+              "r": "fitouch",
+              "at": "touch"
+            },
+            {
+              "r": "fitouch",
+              "arg": "temp",
+              "at": "cheek"
+            },
+            {
+              "r": "fitouch",
+              "arg": "q",
+              "at": "Colder"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "",
+      "line": "In the cold, blood vessels in your hands and feet narrow on purpose.",
+      "shots": [
+        {
+          "type": "world",
+          "do": [
+            {
+              "r": "clear",
+              "arg": "fitouch,fiface",
+              "at": "In"
+            },
+            {
+              "r": "fikitchen",
+              "arg": "snow",
+              "at": "cold"
+            },
+            {
+              "r": "fimap",
+              "at": "vessels",
+              "o": {
+                "snow": true
+              }
+            },
+            {
+              "r": "fimap",
+              "arg": "narrow",
+              "at": "narrow"
+            },
+            {
+              "r": "fimap",
+              "arg": "purpose",
+              "at": "purpose"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "",
+      "line": "More blood stays around your core, to keep your heart and organs warm.",
+      "shots": [
+        {
+          "type": "world",
+          "do": [
+            {
+              "r": "fimap",
+              "arg": "stream",
+              "at": "More"
+            },
+            {
+              "r": "fimap",
+              "arg": "core",
+              "at": "core"
+            },
+            {
+              "r": "fimap",
+              "arg": "shield",
+              "at": "heart"
+            },
+            {
+              "r": "fimap",
+              "arg": "warm",
+              "at": "warm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "",
+      "line": "So your fingers get less warm blood, and cool first.",
+      "shots": [
+        {
+          "type": "world",
+          "do": [
+            {
+              "r": "fimap",
+              "arg": "zoom",
+              "at": "fingers"
+            },
+            {
+              "r": "fimap",
+              "arg": "less",
+              "at": "less"
+            },
+            {
+              "r": "fimap",
+              "arg": "cool",
+              "at": "cool"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "",
+      "line": "Shivering is another way your body makes heat.",
+      "shots": [
+        {
+          "type": "world",
+          "do": [
+            {
+              "r": "fimap",
+              "arg": "shiver",
+              "at": "Shivering"
+            },
+            {
+              "r": "fimap",
+              "arg": "heat",
+              "at": "heat"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "end": {
+    "line": "So why do fingers get cold first? To guard your core. Comment cold or warm hands.",
+    "do": [
+      {
+        "r": "fimap",
+        "arg": "off",
+        "at": "So"
+      },
+      {
+        "r": "clear",
+        "arg": "fisnow,fitouch,fiface,face",
+        "at": "So"
+      },
+      {
+        "r": "fiopen",
+        "arg": "back",
+        "at": "fingers"
+      },
+      {
+        "r": "fiopen",
+        "arg": "shield",
+        "at": "guard"
+      },
+      {
+        "r": "stamp",
+        "arg": "COMMENT|COLD OR WARM HANDS",
+        "at": "Comment",
+        "o": {
+          "y": 230,
+          "size": 72,
+          "hold": 1.6
+        }
+      }
+    ]
+  },
+  "description": "Why do your fingers get cold first? Press your thumbnail with me, then see what your blood vessels do in the cold.",
+  "tags": [
+    "#humanbody",
+    "#winter",
+    "#trythis",
+    "#cold",
+    "#mindblown"
+  ],
+  "facts": [
+    {
+      "claim": "Capillary nail refill test: pressure is applied to the nail bed until it turns white; once pressure is removed, the time for the color to return is measured. It shows how well blood flows to the hands and feet, the parts of the body farthest from the heart.",
+      "source": "MedlinePlus (NIH), Capillary nail refill test https://medlineplus.gov/ency/article/003394.htm"
+    },
+    {
+      "claim": "\"Blood vessels in your hands and feet constrict as a normal, healthy response to cold.\" \"This process preserves your core temperature and protects vital organs, like your heart.\"",
+      "source": "Cleveland Clinic Health Essentials, Why are my hands and feet always cold https://health.clevelandclinic.org/why-are-my-hands-and-feet-always-cold-and-should-i-worry"
+    },
+    {
+      "claim": "\"When air temperatures drop, blood vessels constrict to prevent heat loss and to keep more blood around the body's core.\" \"Blood is moving away from the periphery to this area, which is why fingers and toes get cold.\" \"Shivering is another way to generate heat.\"",
+      "source": "American Heart Association News, What cold weather does to the body (3 Jan 2025) https://www.heart.org/en/news/2025/01/03/what-cold-weather-does-to-the-body-and-how-to-protect-yourself-this-winter"
+    }
+  ],
+  "source": "claude",
+  "tail": 0.85,
+  "music_i": 1,
+  "factcheck": {
+    "date": "2026-12-26",
+    "ok": true,
+    "by": "claude",
+    "note": "All lines from FACTS-batch-061-065.md (065, OK list): MedlinePlus capillary nail refill test https://medlineplus.gov/ency/article/003394.htm (press the nail bed until it turns white, let go, colour returns; checks blood flow to the hands and feet, farthest from the heart); Cleveland Clinic https://health.clevelandclinic.org/why-are-my-hands-and-feet-always-cold-and-should-i-worry (vessels in hands and feet constrict as a normal response to cold, preserves core temperature, protects organs like the heart); AHA News 3 Jan 2025 https://www.heart.org/en/news/2025/01/03/what-cold-weather-does-to-the-body-and-how-to-protect-yourself-this-winter (more blood kept around the core, why fingers and toes get cold, shivering another way to generate heat). Viewer step: gently press own thumbnail, let go, touch fingertips to cheek; 'Colder?' is a question. No numbers spoken or on screen, no refill time, no slow-refill causes, no Raynaud's, no doctor scare."
+  }
+}
