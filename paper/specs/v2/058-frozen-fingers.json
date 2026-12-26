@@ -1,0 +1,422 @@
+{
+ "v": 2,
+ "topic": "Frostbite on a ski day: warm water, or rub it with snow?",
+ "slug": "frozen-fingers",
+ "title": "Frozen Fingers On The Mountain",
+ "idea": "Rubbing frostbite with snow does more damage; warm, not hot, water is how you rewarm it.",
+ "test": {
+  "hook": "A",
+  "engage": "choice_ab"
+ },
+ "hook": "Frozen fingers: warm water, or rub them with snow?",
+ "banner": [
+  "FROZEN",
+  "FINGERS"
+ ],
+ "env": "field",
+ "scene": "mountain",
+ "mood_music": "tense",
+ "face0": "worried",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "brown",
+  "outfit": "hoodie",
+  "hairStyle": "bun",
+  "hair": "#2a1a14",
+  "suit": "#d6336c",
+  "suitDark": "#a61e4d",
+  "patch": "#f2c94c"
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "frslope",
+   "at": "@0.0"
+  },
+  {
+   "r": "fropen",
+   "at": "@0.0"
+  },
+  {
+   "r": "shiver",
+   "arg": 1.2,
+   "at": "@0.1"
+  },
+  {
+   "r": "puff",
+   "at": "@0.5"
+  },
+  {
+   "r": "fropen",
+   "arg": "A",
+   "at": "warm"
+  },
+  {
+   "r": "fropen",
+   "arg": "B",
+   "at": "rub"
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Two fingers went numb and pale on the slopes, and one pick makes the damage worse.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "choice",
+       "arg": "A",
+       "at": "@0.0",
+       "o": {
+        "text": "<span style=\"font-size:56px\">WARM WATER</span>"
+       }
+      },
+      {
+       "r": "choice",
+       "arg": "B",
+       "at": "@0.12",
+       "o": {
+        "text": "<span style=\"font-size:56px\">RUB SNOW</span>"
+       }
+      },
+      {
+       "r": "frhand",
+       "arg": "glove",
+       "at": "Two"
+      },
+      {
+       "r": "frhand",
+       "arg": "pale",
+       "at": "numb"
+      },
+      {
+       "r": "frhand",
+       "arg": "off",
+       "at": "on"
+      },
+      {
+       "r": "frtease",
+       "arg": 1.3,
+       "at": "one"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Rubbing with snow sounds old-school tough, but it leads to more tissue damage.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "choice",
+       "arg": "small",
+       "at": "@0.0"
+      },
+      {
+       "r": "frhand",
+       "arg": "rub",
+       "at": "Rubbing"
+      },
+      {
+       "r": "pick",
+       "arg": "B",
+       "at": "damage",
+       "o": {
+        "mark": "x"
+       }
+      },
+      {
+       "r": "frhand",
+       "arg": "crack",
+       "at": "damage"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "In fact, don't rub frostbite at all.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "frhand",
+       "arg": "two",
+       "at": "fact"
+      },
+      {
+       "r": "frhand",
+       "arg": "no",
+       "at": "rub"
+      },
+      {
+       "r": "stamp",
+       "arg": "DON'T RUB",
+       "at": "frostbite",
+       "o": {
+        "y": 1185,
+        "size": 84,
+        "hold": 1.2
+       }
+      },
+      {
+       "r": "frhand",
+       "arg": "off",
+       "at": "all"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "The answer is A: get indoors, then soak in warm, not hot, water.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "choice",
+       "arg": "big",
+       "at": "answer"
+      },
+      {
+       "r": "pick",
+       "arg": "A",
+       "at": "A",
+       "o": {
+        "mark": "ok"
+       }
+      },
+      {
+       "r": "frslope",
+       "arg": "lodge",
+       "at": "indoors"
+      },
+      {
+       "r": "frbowl",
+       "at": "soak"
+      },
+      {
+       "r": "frtherm",
+       "at": "warm"
+      },
+      {
+       "r": "frtherm",
+       "arg": "hot",
+       "at": "hot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Full rewarming takes about fifteen to thirty minutes.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "frtherm",
+       "at": "Full"
+      },
+      {
+       "r": "choice",
+       "arg": "small",
+       "at": "Full"
+      },
+      {
+       "r": "frtimer",
+       "at": "fifteen"
+      },
+      {
+       "r": "frtimer",
+       "arg": "full",
+       "at": "thirty"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Skip the fire, the radiator and the heating pad.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "frtimer",
+       "at": "Skip"
+      },
+      {
+       "r": "frheat",
+       "arg": "fire",
+       "at": "fire"
+      },
+      {
+       "r": "frheat",
+       "arg": "radiator",
+       "at": "radiator"
+      },
+      {
+       "r": "frheat",
+       "arg": "pad",
+       "at": "pad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "And if it could freeze again before you reach shelter, wait, because thawing and refreezing does more damage.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "frheat,frbowl,frlodge,face",
+       "at": "And"
+      },
+      {
+       "r": "frloop",
+       "at": "freeze"
+      },
+      {
+       "r": "frloop",
+       "arg": "wait",
+       "at": "wait"
+      },
+      {
+       "r": "frloop",
+       "arg": "red",
+       "at": "refreezing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Hard, white or blue skin needs medical help.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "frloop,face",
+       "at": "Hard"
+      },
+      {
+       "r": "frhand",
+       "arg": "hard",
+       "at": "Hard"
+      },
+      {
+       "r": "frhand",
+       "arg": "blue",
+       "at": "blue"
+      },
+      {
+       "r": "frhand",
+       "arg": "med",
+       "at": "medical"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Frozen fingers? Skip the snow, pick warm water. Comment A or B.",
+  "do": [
+   {
+    "r": "clear",
+    "arg": "frhand,face,look",
+    "at": "Frozen"
+   },
+   {
+    "r": "choice",
+    "arg": "big",
+    "at": "Frozen"
+   },
+   {
+    "r": "pick",
+    "arg": "B",
+    "at": "snow"
+   },
+   {
+    "r": "pick",
+    "arg": "A",
+    "at": "warm"
+   },
+   {
+    "r": "stamp",
+    "arg": "COMMENT|A OR B",
+    "at": "Comment",
+    "o": {
+     "y": 1030,
+     "hold": 1.5,
+     "size": 84
+    }
+   }
+  ]
+ },
+ "description": "Frozen fingers on the slope: warm water or rub them with snow? Pick A or B before the answer.",
+ "tags": [
+  "#frostbite",
+  "#winter",
+  "#skiing",
+  "#survival",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Rubbing the area (for example, with snow) should be avoided because it leads to further tissue damage.",
+   "source": "MSD Manual Consumer Version, Frostbite https://www.msdmanuals.com/home/injuries-and-poisoning/cold-injuries/frostbite"
+  },
+  {
+   "claim": "Do not rub or massage areas with frostbite. Do not use a heating pad or electric blanket for warming. Place areas affected by frostbite in warm-to-touch water.",
+   "source": "CDC, Winter weather prevention https://www.cdc.gov/winter-weather/prevention/index.html"
+  },
+  {
+   "claim": "Go indoors or somewhere sheltered; place the affected body part in warm (not hot) water; do not rub; do not use a fire, radiator, hot water bottle or heat lamp. Symptoms: numb, red or pale; later hard, frozen skin that can be white, blue or blotchy; call 999 or go to A&E if hard, frozen skin.",
+   "source": "NHS https://www.nhs.uk/conditions/frostbite/"
+  },
+  {
+   "claim": "Full rewarming takes about 15 to 30 minutes.",
+   "source": "MSD Manual https://www.msdmanuals.com/home/injuries-and-poisoning/cold-injuries/frostbite (OK-number); MedlinePlus https://medlineplus.gov/ency/article/000057.htm (soak 15 to 30 minutes)"
+  },
+  {
+   "claim": "It is more damaging to thaw and refreeze tissue than to allow it to remain frozen. Do not thaw a frostbitten area if it cannot be kept thawed.",
+   "source": "MSD Manual (above); MedlinePlus https://medlineplus.gov/ency/article/000057.htm"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 1,
+ "factcheck": {
+  "date": "2026-12-26",
+  "ok": true,
+  "by": "claude",
+  "note": "All claims from FACTS-batch-056-060.md (058, OK list). Rubbing (e.g. with snow) leads to further tissue damage (MSD), 'one pick makes the damage worse' = same MSD claim, does not say which pick; do not rub at all (CDC, NHS); go indoors, warm (not hot) water (NHS, CDC warm-to-touch); full rewarming about 15 to 30 minutes (MSD, MedlinePlus soak 15-30 min) shown as '15–30 MIN'; no fire, radiator (NHS), heating pad (CDC); thawing and refreezing is more damaging, wait if it could refreeze (MSD, MedlinePlus); hard, white or blue skin -> medical help (NHS A&E sign). No water temperature on screen (sources disagree), thermometer shows only HOT/WARM/COLD zones. No promise that warm water saves the fingers. Correct card A WARM WATER. End asks for a comment, no new claims."
+ }
+}

@@ -1,0 +1,458 @@
+{
+ "moments": {
+  "frslope": {
+   "dur": 0.8,
+   "noblink": true,
+   "sfx": {
+    "": [],
+    "lodge": [
+     [
+      "whoosh.wav",
+      0,
+      0.5
+     ],
+     [
+      "thud.wav",
+      0.3,
+      0.4
+     ]
+    ]
+   }
+  },
+  "fropen": {
+   "dur": 0.6,
+   "noblink": true,
+   "sfx": {
+    "": [
+     [
+      "sub_hit.wav",
+      0,
+      0.55
+     ],
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ],
+     [
+      "pop.wav",
+      0.7,
+      0.35
+     ],
+     [
+      "pop.wav",
+      1.05,
+      0.35
+     ],
+     [
+      "whoosh.wav",
+      0.7,
+      0.5
+     ]
+    ],
+    "A": [
+     [
+      "pop.wav",
+      0,
+      0.5
+     ]
+    ],
+    "B": [
+     [
+      "pop.wav",
+      0,
+      0.5
+     ]
+    ]
+   }
+  },
+  "frtease": {
+   "dur": 1.6,
+   "sfx": [
+    [
+     "sub_hit.wav",
+     0,
+     0.5
+    ],
+    [
+     "thud.wav",
+     0.15,
+     0.4
+    ],
+    [
+     "thud.wav",
+     0.45,
+     0.4
+    ],
+    [
+     "thud.wav",
+     0.75,
+     0.4
+    ],
+    [
+     "thud.wav",
+     1.05,
+     0.4
+    ],
+    [
+     "pop.wav",
+     1.35,
+     0.4
+    ]
+   ]
+  },
+  "frhand": {
+   "dur": 1.0,
+   "noblink": true,
+   "sfx": {
+    "glove": [
+     [
+      "paper.wav",
+      0,
+      0.45
+     ],
+     [
+      "pop.wav",
+      0.1,
+      0.35
+     ],
+     [
+      "whoosh.wav",
+      0.5,
+      0.45
+     ]
+    ],
+    "pale": [
+     [
+      "swell.wav",
+      0,
+      0.35
+     ],
+     [
+      "wobble.wav",
+      0.3,
+      0.35
+     ],
+     [
+      "pop.wav",
+      0.45,
+      0.4
+     ]
+    ],
+    "rub": [
+     [
+      "paper.wav",
+      0,
+      0.4
+     ],
+     [
+      "wobble.wav",
+      0.2,
+      0.3
+     ],
+     [
+      "whoosh.wav",
+      0.3,
+      0.25
+     ],
+     [
+      "whoosh.wav",
+      0.9,
+      0.25
+     ],
+     [
+      "whoosh.wav",
+      1.5,
+      0.25
+     ]
+    ],
+    "crack": [
+     [
+      "sub_hit.wav",
+      0,
+      0.5
+     ],
+     [
+      "thud.wav",
+      0.1,
+      0.45
+     ],
+     [
+      "pop.wav",
+      0.3,
+      0.4
+     ]
+    ],
+    "two": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ],
+     [
+      "wobble.wav",
+      0.25,
+      0.3
+     ]
+    ],
+    "no": [
+     [
+      "thud.wav",
+      0,
+      0.55
+     ],
+     [
+      "sub_hit.wav",
+      0.05,
+      0.45
+     ]
+    ],
+    "hard": [
+     [
+      "paper.wav",
+      0,
+      0.4
+     ],
+     [
+      "sparkle.wav",
+      0.25,
+      0.4
+     ]
+    ],
+    "blue": [
+     [
+      "swell.wav",
+      0,
+      0.35
+     ]
+    ],
+    "med": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "beep.wav",
+      0.2,
+      0.35
+     ],
+     [
+      "beep.wav",
+      0.7,
+      0.35
+     ]
+    ],
+    "off": [
+     [
+      "whoosh.wav",
+      0,
+      0.3
+     ]
+    ]
+   }
+  },
+  "frbowl": {
+   "dur": 1.0,
+   "noblink": true,
+   "sfx": [
+    [
+     "whoosh.wav",
+     0,
+     0.4
+    ],
+    [
+     "thud.wav",
+     0.32,
+     0.45
+    ],
+    [
+     "pour.wav",
+     0.4,
+     0.45
+    ],
+    [
+     "sparkle.wav",
+     0.6,
+     0.3
+    ]
+   ]
+  },
+  "frtherm": {
+   "dur": 1.0,
+   "sfx": {
+    "": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ],
+     [
+      "fill.wav",
+      0.2,
+      0.35
+     ]
+    ],
+    "hot": [
+     [
+      "swell.wav",
+      0,
+      0.35
+     ],
+     [
+      "thud.wav",
+      0.2,
+      0.5
+     ],
+     [
+      "whoosh.wav",
+      0.45,
+      0.3
+     ]
+    ]
+   }
+  },
+  "frtimer": {
+   "dur": 1.0,
+   "sfx": {
+    "": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ],
+     [
+      "tick.wav",
+      0.3,
+      0.4
+     ],
+     [
+      "tick.wav",
+      0.55,
+      0.4
+     ],
+     [
+      "tick.wav",
+      0.8,
+      0.4
+     ]
+    ],
+    "full": [
+     [
+      "tick.wav",
+      0,
+      0.4
+     ],
+     [
+      "tick.wav",
+      0.25,
+      0.4
+     ],
+     [
+      "tick.wav",
+      0.5,
+      0.4
+     ],
+     [
+      "sparkle.wav",
+      0.7,
+      0.45
+     ]
+    ]
+   }
+  },
+  "frheat": {
+   "dur": 0.8,
+   "sfx": {
+    "fire": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "thud.wav",
+      0.38,
+      0.5
+     ]
+    ],
+    "radiator": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "thud.wav",
+      0.38,
+      0.5
+     ]
+    ],
+    "pad": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "thud.wav",
+      0.38,
+      0.5
+     ]
+    ]
+   }
+  },
+  "frloop": {
+   "dur": 1.0,
+   "noblink": true,
+   "sfx": {
+    "": [
+     [
+      "paper.wav",
+      0,
+      0.4
+     ],
+     [
+      "whoosh.wav",
+      0.1,
+      0.35
+     ],
+     [
+      "tick.wav",
+      0.7,
+      0.3
+     ],
+     [
+      "tick.wav",
+      1.2,
+      0.3
+     ]
+    ],
+    "wait": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "thud.wav",
+      0.15,
+      0.35
+     ]
+    ],
+    "red": [
+     [
+      "sub_hit.wav",
+      0,
+      0.45
+     ],
+     [
+      "thud.wav",
+      0.15,
+      0.5
+     ]
+    ]
+   }
+  }
+ }
+}
