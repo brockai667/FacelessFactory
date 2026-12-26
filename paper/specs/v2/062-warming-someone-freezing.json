@@ -1,0 +1,531 @@
+{
+ "v": 2,
+ "topic": "Someone is shivering, fumbling and confused after hours in the cold. What do you warm first?",
+ "slug": "warming-someone-freezing",
+ "title": "Warming Someone Who's Freezing",
+ "idea": "With hypothermia you warm the center of the body first, chest, neck, head and groin, not with hot water or a heating pad.",
+ "test": {
+  "hook": "A",
+  "engage": "howto_card"
+ },
+ "hook": "Someone's freezing and confused. What do you warm first?",
+ "banner": [
+  "SOMEONE'S",
+  "FREEZING"
+ ],
+ "env": "field",
+ "scene": "road",
+ "mood_music": "tense",
+ "face0": "worried",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "tan",
+  "outfit": "hoodie",
+  "hairStyle": "short",
+  "hair": "#cfcac4",
+  "suit": "#8c3a4b",
+  "suitDark": "#6b2a38",
+  "glasses": true,
+  "patch": "#f6c343"
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "wmscene",
+   "at": "@0.0"
+  },
+  {
+   "r": "wmopen",
+   "arg": "",
+   "at": "@0.0"
+  },
+  {
+   "r": "shiver",
+   "arg": 1.0,
+   "at": "freezing"
+  },
+  {
+   "r": "wmscene",
+   "arg": "gust",
+   "at": "and"
+  },
+  {
+   "r": "wmopen",
+   "arg": "q",
+   "at": "confused"
+  },
+  {
+   "r": "wmscene",
+   "arg": "gust",
+   "at": "What"
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "A hot bath seems obvious, but it's on the don't list.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "wmbath",
+       "arg": "",
+       "at": "hot"
+      },
+      {
+       "r": "wmscene",
+       "arg": "cam",
+       "at": "obvious",
+       "o": {
+        "s": 1.4,
+        "x": 548,
+        "y": 860
+       }
+      },
+      {
+       "r": "wmbath",
+       "arg": "but",
+       "at": "but"
+      },
+      {
+       "r": "wmscene",
+       "arg": "cam",
+       "at": "but",
+       "o": {
+        "s": 1.06,
+        "x": 528,
+        "y": 980
+       }
+      },
+      {
+       "r": "wmbath",
+       "arg": "x",
+       "at": "don't"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Save these four steps.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "wmbath,face",
+       "at": "Save"
+      },
+      {
+       "r": "wmslots",
+       "arg": "",
+       "at": "Save"
+      },
+      {
+       "r": "wmscene",
+       "arg": "cam",
+       "at": "these",
+       "o": {
+        "s": 1.25,
+        "x": 540,
+        "y": 930
+       }
+      },
+      {
+       "r": "wmslots",
+       "arg": "all",
+       "at": "steps"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Shivering, fumbling hands, slurred words, sleepy. That can be hypothermia, an emergency.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "wmsigns",
+       "arg": "shiver",
+       "at": "Shivering"
+      },
+      {
+       "r": "wmsigns",
+       "arg": "hands",
+       "at": "fumbling"
+      },
+      {
+       "r": "wmsigns",
+       "arg": "words",
+       "at": "slurred"
+      },
+      {
+       "r": "wmsigns",
+       "arg": "sleepy",
+       "at": "sleepy"
+      },
+      {
+       "r": "wmsigns",
+       "arg": "hypo",
+       "at": "hypothermia"
+      },
+      {
+       "r": "wmsigns",
+       "arg": "emerg",
+       "at": "emergency"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "One, get them into a warm room, and call for help.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "wmsigns,face",
+       "at": "One"
+      },
+      {
+       "r": "step",
+       "arg": 1,
+       "at": "One",
+       "o": {
+        "text": "WARM ROOM + CALL",
+        "y": 112
+       }
+      },
+      {
+       "r": "wmslots",
+       "arg": "1",
+       "at": "One"
+      },
+      {
+       "r": "wmscene",
+       "arg": "room",
+       "at": "warm"
+      },
+      {
+       "r": "wmhelp",
+       "arg": "",
+       "at": "room"
+      },
+      {
+       "r": "wmhelp",
+       "arg": "call",
+       "at": "call"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Two, peel off anything wet.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "step",
+       "arg": 2,
+       "at": "Two",
+       "o": {
+        "text": "OFF WITH WET",
+        "y": 112
+       }
+      },
+      {
+       "r": "wmslots",
+       "arg": "2",
+       "at": "Two"
+      },
+      {
+       "r": "wmcoat",
+       "arg": "",
+       "at": "peel"
+      },
+      {
+       "r": "wmcoat",
+       "arg": "wet",
+       "at": "wet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Three, warm the center first: chest, neck, head and groin.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "step",
+       "arg": 3,
+       "at": "Three",
+       "o": {
+        "text": "CENTER FIRST",
+        "y": 112
+       }
+      },
+      {
+       "r": "wmslots",
+       "arg": "3",
+       "at": "Three"
+      },
+      {
+       "r": "wmcore",
+       "arg": "",
+       "at": "center"
+      },
+      {
+       "r": "wmcore",
+       "arg": "chest",
+       "at": "chest"
+      },
+      {
+       "r": "wmcore",
+       "arg": "neck",
+       "at": "neck"
+      },
+      {
+       "r": "wmcore",
+       "arg": "head",
+       "at": "head"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Use blankets, or skin to skin under dry layers.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "wmcore",
+       "at": "Use"
+      },
+      {
+       "r": "wmwrap",
+       "arg": "",
+       "at": "blankets"
+      },
+      {
+       "r": "wmwrap",
+       "arg": "skin",
+       "at": "skin"
+      },
+      {
+       "r": "wmwrap",
+       "arg": "dry",
+       "at": "dry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Four, if they're awake, a warm drink helps. No alcohol.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "wmchip",
+       "at": "Four"
+      },
+      {
+       "r": "step",
+       "arg": 4,
+       "at": "Four",
+       "o": {
+        "text": "WARM DRINK",
+        "y": 112
+       }
+      },
+      {
+       "r": "wmslots",
+       "arg": "4",
+       "at": "Four"
+      },
+      {
+       "r": "wmdrink",
+       "arg": "awake",
+       "at": "awake"
+      },
+      {
+       "r": "wmdrink",
+       "arg": "mug",
+       "at": "drink"
+      },
+      {
+       "r": "wmdrink",
+       "arg": "no",
+       "at": "No"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "And skip hot water, heating pads and heat lamps on their skin.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "step,wmdrink,face",
+       "at": "And"
+      },
+      {
+       "r": "wmheat",
+       "arg": "",
+       "at": "skip"
+      },
+      {
+       "r": "wmheat",
+       "arg": "x1",
+       "at": "water"
+      },
+      {
+       "r": "wmheat",
+       "arg": "x2",
+       "at": "pads"
+      },
+      {
+       "r": "wmheat",
+       "arg": "x3",
+       "at": "lamps"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "It can even happen above forty degrees, if someone gets wet.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "wmroom,wmwrap,wmheat,wmhelp,wmslots,wmcoat",
+       "at": "It"
+      },
+      {
+       "r": "wmscene",
+       "arg": "rain",
+       "at": "happen"
+      },
+      {
+       "r": "wmtherm",
+       "arg": "",
+       "at": "forty"
+      },
+      {
+       "r": "wmscene",
+       "arg": "wet",
+       "at": "wet"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Someone's freezing and confused? Warm the center first. Comment the step you'd have skipped.",
+  "do": [
+   {
+    "r": "clear",
+    "arg": "wmrain,wmwet,wmtherm,face,look",
+    "at": "Someone's"
+   },
+   {
+    "r": "wmopen",
+    "arg": "back",
+    "at": "Someone's"
+   },
+   {
+    "r": "wmopen",
+    "arg": "ans",
+    "at": "center"
+   },
+   {
+    "r": "stamp",
+    "arg": "COMMENT|1, 2, 3 OR 4",
+    "at": "Comment",
+    "o": {
+     "y": 1040,
+     "size": 84,
+     "hold": 1.0
+    }
+   },
+   {
+    "r": "clear",
+    "arg": "wmans",
+    "at": "skipped"
+   }
+  ]
+ },
+ "description": "Someone's freezing and confused. What do you warm first? Four steps from the CDC and MedlinePlus. Save this for winter.",
+ "tags": [
+  "#hypothermia",
+  "#winter",
+  "#firstaid",
+  "#survival",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Hypothermia warning signs in adults: shivering, exhaustion or feeling very tired, confusion, fumbling hands, memory loss, slurred speech, drowsiness. Hypothermia is a medical emergency.",
+   "source": "CDC, Preventing hypothermia and frostbite (Winter weather) https://www.cdc.gov/winter-weather/prevention/index.html"
+  },
+  {
+   "claim": "If you cannot get medical help right away: move the person to a warm room or shelter; remove any wet clothing; warm the center of the person's body (chest, neck, head and groin); skin-to-skin contact under loose, dry layers of blankets, clothing, towels or sheets; warm drinks can help increase body temperature, but do not give alcoholic drinks; do not try to give beverages to an unconscious person.",
+   "source": "CDC https://www.cdc.gov/winter-weather/prevention/index.html"
+  },
+  {
+   "claim": "Hypothermia can occur even at cool temperatures (above 40°F) if a person becomes chilled from rain, sweat, or submersion in cold water.",
+   "source": "CDC https://www.cdc.gov/winter-weather/prevention/index.html (OK-number: forty degrees F)"
+  },
+  {
+   "claim": "Do not use direct heat (such as hot water, a heating pad, or a heat lamp) to warm the person. Do not give the person alcohol. Take the person inside and cover with warm blankets; remove wet clothes; if necessary, use your own body heat to aid the warming; stay with the person until medical help arrives.",
+   "source": "MedlinePlus (NIH), Hypothermia https://medlineplus.gov/ency/article/000038.htm"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 2,
+ "factcheck": {
+  "date": "2026-12-26",
+  "ok": true,
+  "by": "claude",
+  "note": "Checked against FACTS-batch-061-065 (062, OK facts only), CDC winter-weather prevention + MedlinePlus hypothermia. Used: warning signs (shivering, fumbling hands, slurred speech, drowsiness) and 'medical emergency'; warm room/shelter + get medical help; remove wet clothing; warm the center first (chest, neck, head, groin); blankets or skin-to-skin under loose dry layers; warm drink only if awake (no drinks to unconscious), no alcohol; no direct heat (hot water, heating pad, heat lamp); can occur above 40°F if chilled by rain/sweat/water - the only on-screen number. Avoided: electric blanket, rubbing limbs, afterdrop/'arms first is deadly', rewarming times, any promise that the steps save the person."
+ }
+}
