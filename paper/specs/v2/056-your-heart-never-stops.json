@@ -1,0 +1,453 @@
+{
+ "v": 2,
+ "topic": "Find your own pulse and count it, then see how far your heart pushes blood every day.",
+ "slug": "your-heart-never-stops",
+ "title": "Your Heart Never Stops",
+ "idea": "Your heart beats about a hundred thousand times a day, and you can feel it right now on your wrist.",
+ "test": {
+  "hook": "A",
+  "engage": "do_with_me"
+ },
+ "hook": "How many times has your heart beaten today?",
+ "banner": [
+  "YOUR HEART",
+  "NEVER STOPS"
+ ],
+ "env": "room",
+ "scene": "couch",
+ "mood_music": "wonder",
+ "face0": "smile",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "tan",
+  "outfit": "tshirt",
+  "hairStyle": "cap",
+  "capColor": "#2f9e8f",
+  "suit": "#6a4fb0",
+  "suitDark": "#4f3a8a",
+  "pants": "#3a3f4a",
+  "pantsDark": "#2a2e36",
+  "patch": "#6a4fb0"
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "hbus",
+   "at": "@0.0"
+  },
+  {
+   "r": "hopen",
+   "at": "@0.0"
+  },
+  {
+   "r": "hopen",
+   "arg": "pulse",
+   "at": "heart"
+  },
+  {
+   "r": "hopen",
+   "arg": "pulse",
+   "at": "today"
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Put two fingers on the inside of your wrist, below your thumb.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "hwrist",
+       "at": "@0.0",
+       "o": {
+        "turn": 0.25,
+        "end": 12.0
+       }
+      },
+      {
+       "r": "clear",
+       "arg": "htoday,hchest",
+       "at": "@0.4"
+      },
+      {
+       "r": "hwrist",
+       "arg": "fingers",
+       "at": "two"
+      },
+      {
+       "r": "hwrist",
+       "arg": "tag",
+       "at": "below",
+       "o": {
+        "text": "BELOW THUMB",
+        "glow": 0.42,
+        "size": 68,
+        "zoom": 1.28
+       }
+      },
+      {
+       "r": "hwrist",
+       "arg": "tag",
+       "at": "the",
+       "o": {
+        "text": "INSIDE",
+        "hold": 0.7,
+        "zoom": 1.22
+       }
+      },
+      {
+       "r": "hwrist",
+       "arg": "tag",
+       "at": "wrist",
+       "o": {
+        "text": "WRIST",
+        "hold": 0.55,
+        "zoom": 1.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Not your thumb. Press until you feel it. What's your number?",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "hwrist",
+       "arg": "thumb",
+       "at": "Not",
+       "o": {
+        "hold": 1.5
+       }
+      },
+      {
+       "r": "hwrist",
+       "arg": "press",
+       "at": "Press"
+      },
+      {
+       "r": "hwrist",
+       "arg": "num",
+       "at": "What's",
+       "o": {
+        "z": 1.14
+       }
+      },
+      {
+       "r": "hwrist",
+       "arg": "tag",
+       "at": "Press",
+       "o": {
+        "text": "PRESS",
+        "hold": 0.6,
+        "zoom": 1.22
+       }
+      },
+      {
+       "r": "hwrist",
+       "arg": "tag",
+       "at": "feel",
+       "o": {
+        "text": "FEEL IT",
+        "hold": 0.7,
+        "zoom": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Now count the beats for fifteen seconds. Go.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "hwrist",
+       "arg": "tag",
+       "at": "Now",
+       "o": {
+        "text": "COUNT",
+        "hold": 0.62,
+        "zoom": 1
+       }
+      },
+      {
+       "r": "hmath",
+       "arg": "tally",
+       "at": "beats",
+       "o": {
+        "until": 2.3
+       }
+      },
+      {
+       "r": "htimer",
+       "at": "fifteen"
+      },
+      {
+       "r": "htimer",
+       "arg": "go",
+       "at": "Go"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Times four, and that's your beats per minute.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "hmath",
+       "arg": "q",
+       "at": "Times"
+      },
+      {
+       "r": "hmath",
+       "arg": "x4",
+       "at": "four"
+      },
+      {
+       "r": "hmath",
+       "arg": "bpm",
+       "at": "beats"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Most adults land between sixty and a hundred at rest.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "hwrist",
+       "arg": "off",
+       "at": "@0.0"
+      },
+      {
+       "r": "hgauge",
+       "at": "adults"
+      },
+      {
+       "r": "hgauge",
+       "arg": "band",
+       "at": "sixty"
+      },
+      {
+       "r": "hgauge",
+       "arg": "rest",
+       "at": "rest"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "At that pace, your heart beats about a hundred thousand times a day.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "hgauge,hface",
+       "at": "At"
+      },
+      {
+       "r": "hday",
+       "at": "pace",
+       "o": {
+        "dur": 1.9
+       }
+      },
+      {
+       "r": "hchest",
+       "at": "heart",
+       "o": {
+        "until": 5.45
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Each minute it pushes almost one and a half gallons of blood.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "hday",
+       "at": "@0.0"
+      },
+      {
+       "r": "hjug",
+       "at": "minute",
+       "o": {
+        "fill": 1.7,
+        "mark": 2.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Through about sixty thousand miles of blood vessels, more than twice around the Earth.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "hglobe",
+       "at": "@0.0",
+       "o": {
+        "line": 0.72,
+        "label": 0.85
+       }
+      },
+      {
+       "r": "clear",
+       "arg": "hjug,hchest",
+       "at": "@0.3"
+      },
+      {
+       "r": "hglobe",
+       "arg": "wrap",
+       "at": "more",
+       "o": {
+        "wrap": 0.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Over a lifetime, that's more than two point six billion beats.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "hglobe",
+       "at": "@0.0"
+      },
+      {
+       "r": "hlife",
+       "at": "Over",
+       "o": {
+        "dur": 2.74
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Comment the number you counted. And by midnight, your heart will hit about a hundred thousand.",
+  "do": [
+   {
+    "r": "clear",
+    "arg": "hlife,htimer,hface",
+    "at": "Comment"
+   },
+   {
+    "r": "stamp",
+    "arg": "COMMENT|YOUR COUNT",
+    "at": "Comment",
+    "o": {
+     "y": 150,
+     "hold": 1.6,
+     "size": 84
+    }
+   },
+   {
+    "r": "hchest",
+    "at": "heart",
+    "o": {
+     "keep": true
+    }
+   },
+   {
+    "r": "htoday",
+    "arg": "count",
+    "at": "midnight",
+    "o": {
+     "dur": 2.1
+    }
+   }
+  ]
+ },
+ "description": "Put two fingers on your wrist and count with me. Your heart beats about a hundred thousand times a day.",
+ "tags": [
+  "#heart",
+  "#pulse",
+  "#humanbody",
+  "#trythis",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Wrist pulse: use your index and middle fingers, not your thumb, over the underside of the opposite wrist below the base of the thumb; press with flat fingers until you feel the pulse.",
+   "source": "MedlinePlus (NIH), Pulse https://medlineplus.gov/ency/article/003399.htm"
+  },
+  {
+   "claim": "Count the beats for shorter times such as 10 or 15 seconds and multiply by 6 or 4 respectively.",
+   "source": "MedlinePlus (NIH), Pulse https://medlineplus.gov/ency/article/003399.htm (OK-number)"
+  },
+  {
+   "claim": "Children 10 years and older, and adults: 60 to 100 beats per minute; well-trained athletes: 40 to 60 beats per minute (athletes not used in the script).",
+   "source": "MedlinePlus (NIH), Pulse https://medlineplus.gov/ency/article/003399.htm (OK-number); AHA https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
+  },
+  {
+   "claim": "Your heart beats about 100,000 times per day; over the average lifetime more than 2.6 billion times.",
+   "source": "Cleveland Clinic https://health.clevelandclinic.org/facts-about-the-heart (OK-number)"
+  },
+  {
+   "claim": "Each minute, your heart pumps nearly 1.5 gallons (5.7 liters) of blood.",
+   "source": "Cleveland Clinic https://health.clevelandclinic.org/facts-about-the-heart (OK-number)"
+  },
+  {
+   "claim": "Your heart pumps blood through about 60,000 miles of blood vessels; Earth's equatorial diameter is 7,926 miles, so its circumference is about 24,900 miles and 60,000 miles is more than twice around.",
+   "source": "Cleveland Clinic https://health.clevelandclinic.org/facts-about-the-heart ; NASA https://science.nasa.gov/earth/facts/ (derived)"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 2,
+ "factcheck": {
+  "date": "2026-12-19",
+  "ok": true,
+  "by": "claude",
+  "note": "MedlinePlus Pulse: index+middle fingers, not thumb, wrist below thumb; count 15 s x 4; adults 60-100 bpm at rest. Cleveland Clinic: ~100,000 beats/day, >2.6 billion per lifetime, nearly 1.5 gallons per minute, ~60,000 miles of vessels. NASA: Earth circumference ~24,900 mi, so 60,000 mi is more than twice around. Viewer step: two fingers on own wrist, sitting; no neck, no diagnosis."
+ }
+}

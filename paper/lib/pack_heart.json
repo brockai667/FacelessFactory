@@ -1,0 +1,509 @@
+{
+ "moments": {
+  "hbus": {
+   "dur": 0.3,
+   "noblink": true,
+   "sfx": []
+  },
+  "hchest": {
+   "dur": 1.0,
+   "sfx": [
+    [
+     "pop.wav",
+     0,
+     0.35
+    ],
+    [
+     "heartbeat.wav",
+     0.3,
+     0.45
+    ],
+    [
+     "heartbeat.wav",
+     1.1,
+     0.35
+    ]
+   ]
+  },
+  "htoday": {
+   "dur": 1.2,
+   "sfx": {
+    "": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "tick.wav",
+      0.2,
+      0.3
+     ],
+     [
+      "tick.wav",
+      0.4,
+      0.3
+     ],
+     [
+      "tick.wav",
+      0.6,
+      0.3
+     ]
+    ],
+    "count": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ],
+     [
+      "tick.wav",
+      0.2,
+      0.3
+     ],
+     [
+      "tick.wav",
+      0.45,
+      0.3
+     ],
+     [
+      "tick.wav",
+      0.7,
+      0.3
+     ],
+     [
+      "tick.wav",
+      0.95,
+      0.3
+     ],
+     [
+      "thud.wav",
+      1.25,
+      0.5
+     ]
+    ]
+   }
+  },
+  "hwrist": {
+   "dur": 1.0,
+   "noblink": true,
+   "sfx": {
+    "": [
+     [
+      "whoosh.wav",
+      0,
+      0.45
+     ],
+     [
+      "paper.wav",
+      0.3,
+      0.4
+     ]
+    ],
+    "fingers": [
+     [
+      "whoosh.wav",
+      0,
+      0.35
+     ],
+     [
+      "pop.wav",
+      0.35,
+      0.45
+     ]
+    ],
+    "glow": [
+     [
+      "swell.wav",
+      0,
+      0.35
+     ],
+     [
+      "heartbeat.wav",
+      0.05,
+      0.4
+     ]
+    ],
+    "thumb": [
+     [
+      "whoosh.wav",
+      0,
+      0.35
+     ],
+     [
+      "thud.wav",
+      0.5,
+      0.55
+     ]
+    ],
+    "press": [
+     [
+      "heartbeat.wav",
+      0.6,
+      0.45
+     ],
+     [
+      "heartbeat.wav",
+      1.4,
+      0.4
+     ]
+    ],
+    "off": [
+     [
+      "whoosh.wav",
+      0,
+      0.45
+     ]
+    ],
+    "num": [
+     [
+      "pop.wav",
+      0,
+      0.5
+     ],
+     [
+      "swell.wav",
+      0.15,
+      0.3
+     ]
+    ],
+    "tag": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "paper.wav",
+      0.05,
+      0.3
+     ]
+    ],
+    "zoom": [
+     [
+      "whoosh.wav",
+      0,
+      0.3
+     ]
+    ]
+   }
+  },
+  "htimer": {
+   "dur": 0.8,
+   "noblink": true,
+   "sfx": {
+    "": [
+     [
+      "pop.wav",
+      0,
+      0.5
+     ],
+     [
+      "tick.wav",
+      0.25,
+      0.4
+     ]
+    ],
+    "go": [
+     [
+      "beep.wav",
+      0,
+      0.5
+     ],
+     [
+      "beep.wav",
+      15.0,
+      0.55
+     ]
+    ],
+    "small": [
+     [
+      "whoosh.wav",
+      0,
+      0.3
+     ]
+    ]
+   }
+  },
+  "hmath": {
+   "dur": 0.8,
+   "noblink": true,
+   "sfx": {
+    "tally": [
+     [
+      "paper.wav",
+      0,
+      0.4
+     ],
+     [
+      "tick.wav",
+      0.12,
+      0.35
+     ]
+    ],
+    "q": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ]
+    ],
+    "x4": [
+     [
+      "thud.wav",
+      0.2,
+      0.55
+     ],
+     [
+      "sub_hit.wav",
+      0.2,
+      0.3
+     ]
+    ],
+    "bpm": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "sparkle.wav",
+      0.1,
+      0.3
+     ]
+    ]
+   }
+  },
+  "hgauge": {
+   "dur": 1.2,
+   "sfx": {
+    "": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "swell.wav",
+      0.2,
+      0.35
+     ]
+    ],
+    "band": [
+     [
+      "swell.wav",
+      0,
+      0.3
+     ],
+     [
+      "sparkle.wav",
+      0.3,
+      0.4
+     ]
+    ],
+    "rest": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ],
+     [
+      "sparkle.wav",
+      0.1,
+      0.3
+     ]
+    ]
+   }
+  },
+  "hday": {
+   "dur": 2.2,
+   "sfx": [
+    [
+     "pop.wav",
+     0,
+     0.45
+    ],
+    [
+     "whoosh.wav",
+     0.1,
+     0.3
+    ],
+    [
+     "tick.wav",
+     0.4,
+     0.3
+    ],
+    [
+     "tick.wav",
+     0.8,
+     0.3
+    ],
+    [
+     "tick.wav",
+     1.2,
+     0.3
+    ],
+    [
+     "tick.wav",
+     1.6,
+     0.3
+    ],
+    [
+     "thud.wav",
+     1.9,
+     0.55
+    ]
+   ]
+  },
+  "hjug": {
+   "dur": 2.0,
+   "sfx": [
+    [
+     "pop.wav",
+     0,
+     0.4
+    ],
+    [
+     "tick.wav",
+     0.3,
+     0.3
+    ],
+    [
+     "pour.wav",
+     0.4,
+     0.45
+    ],
+    [
+     "fill.wav",
+     0.6,
+     0.4
+    ],
+    [
+     "thud.wav",
+     2.3,
+     0.5
+    ]
+   ]
+  },
+  "hglobe": {
+   "dur": 1.5,
+   "noblink": true,
+   "sfx": {
+    "": [
+     [
+      "whoosh.wav",
+      0,
+      0.45
+     ],
+     [
+      "swell.wav",
+      0.6,
+      0.4
+     ],
+     [
+      "thud.wav",
+      1.8,
+      0.5
+     ]
+    ],
+    "wrap": [
+     [
+      "whoosh.wav",
+      0,
+      0.45
+     ],
+     [
+      "sparkle.wav",
+      0.4,
+      0.45
+     ],
+     [
+      "pop.wav",
+      0.6,
+      0.4
+     ]
+    ]
+   }
+  },
+  "hlife": {
+   "dur": 2.3,
+   "sfx": [
+    [
+     "pop.wav",
+     0,
+     0.4
+    ],
+    [
+     "pop.wav",
+     0.3,
+     0.35
+    ],
+    [
+     "pop.wav",
+     0.6,
+     0.35
+    ],
+    [
+     "pop.wav",
+     0.9,
+     0.35
+    ],
+    [
+     "tick.wav",
+     1.4,
+     0.3
+    ],
+    [
+     "thud.wav",
+     2.75,
+     0.55
+    ]
+   ]
+  },
+  "hopen": {
+   "dur": 0.6,
+   "noblink": true,
+   "sfx": {
+    "": [
+     [
+      "thud.wav",
+      0.02,
+      0.5
+     ],
+     [
+      "heartbeat.wav",
+      0.1,
+      0.45
+     ],
+     [
+      "tick.wav",
+      0.35,
+      0.25
+     ],
+     [
+      "tick.wav",
+      0.6,
+      0.25
+     ],
+     [
+      "heartbeat.wav",
+      0.9,
+      0.4
+     ]
+    ],
+    "pulse": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ],
+     [
+      "heartbeat.wav",
+      0.05,
+      0.35
+     ]
+    ]
+   }
+  }
+ }
+}
