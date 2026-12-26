@@ -1,0 +1,90 @@
+{
+ "v": 2,
+ "draft": true,
+ "topic": "Find your own pulse and count it, then see how far your heart pushes blood every day.",
+ "slug": "your-heart-never-stops",
+ "title": "Your Heart Never Stops",
+ "idea": "Your heart beats about a hundred thousand times a day, and you can feel it right now on your wrist.",
+ "test": {
+  "hook": "A",
+  "engage": "do_with_me"
+ },
+ "hook": "How many times has your heart beaten today?",
+ "beats": [
+  {
+   "line": "Put two fingers on the inside of your wrist, below your thumb.",
+   "see": "Close-up of a hand on a bus seat holding a phone; the other wrist turns up and two fingers (index + middle) land on it, a soft pulse ring glows under them. Wrist turns on 'Put', fingers land on 'two fingers', glow on 'thumb'."
+  },
+  {
+   "line": "Not your thumb. Press until you feel the beat.",
+   "see": "Same wrist: a thumb hovers in and gets a small red X, the two fingertips press and a little heart icon starts thumping in time. X on 'not your thumb', press on 'press', heart thumps on 'beat'."
+  },
+  {
+   "line": "Now count the beats for fifteen seconds. Go.",
+   "see": "A big fifteen-second ring timer appears over the wrist with a tally counter beside it; the ring starts sweeping on 'Go' and the tally ticks up with each thump. Timer pops on 'fifteen seconds', sweep starts on 'Go'."
+  },
+  {
+   "line": "Times four, and that's your beats per minute.",
+   "see": "The tally number (shown as '?') flies into a sum '? × 4 =' and a bpm gauge needle swings up. Sum and '× 4' on 'Times four', gauge on 'beats per minute'."
+  },
+  {
+   "line": "Most adults land between sixty and a hundred at rest.",
+   "see": "The gauge shows a green band 60–100 with a calm sitting figure. Band on 'sixty and a hundred', figure on 'at rest'."
+  },
+  {
+   "line": "At that pace, your heart beats about a hundred thousand times a day.",
+   "see": "Clock face spins through a full day while a counter races to 100,000 next to a beating cartoon heart. Clock spins on 'At that pace', counter lands on 'hundred thousand'."
+  },
+  {
+   "line": "Each minute it pushes almost one and a half gallons of blood.",
+   "see": "One-minute timer beside a big jug that fills with red to a 1.5 GAL mark as the heart squeezes. Timer on 'Each minute', jug fills on 'pushes', mark on 'gallons'."
+  },
+  {
+   "line": "Through about sixty thousand miles of blood vessels, more than twice around the Earth.",
+   "see": "A red vessel line unspools out of the heart, zooms out and wraps around a globe two and a bit times. Line unspools on 'sixty thousand miles', wraps on 'twice around the Earth'."
+  },
+  {
+   "line": "Over a lifetime, that's more than two point six billion beats.",
+   "see": "Timeline from baby to old person, a beat counter rolling up to 2.6 BILLION as the figure ages. Timeline on 'lifetime', counter lands on 'two point six billion'."
+  }
+ ],
+ "end": {
+  "line": "So how many times has your heart beaten today? By midnight, about a hundred thousand.",
+  "see": "Back to the wrist with the two fingers from the start, the pulse glow still thumping; a small day counter in the corner ticks toward 100,000. Wrist on 'heart', counter on 'midnight', last frame = hook frame."
+ },
+ "description": "Put two fingers on your wrist and count with me. Your heart beats about a hundred thousand times a day.",
+ "tags": [
+  "#heart",
+  "#pulse",
+  "#humanbody",
+  "#trythis",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Wrist pulse: use your index and middle fingers, not your thumb, over the underside of the opposite wrist below the base of the thumb; press with flat fingers until you feel the pulse.",
+   "source": "MedlinePlus (NIH), Pulse https://medlineplus.gov/ency/article/003399.htm"
+  },
+  {
+   "claim": "Count the beats for shorter times such as 10 or 15 seconds and multiply by 6 or 4 respectively.",
+   "source": "MedlinePlus (NIH), Pulse https://medlineplus.gov/ency/article/003399.htm (OK-number)"
+  },
+  {
+   "claim": "Children 10 years and older, and adults: 60 to 100 beats per minute; well-trained athletes: 40 to 60 beats per minute (athletes not used in the script).",
+   "source": "MedlinePlus (NIH), Pulse https://medlineplus.gov/ency/article/003399.htm (OK-number); AHA https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
+  },
+  {
+   "claim": "Your heart beats about 100,000 times per day; over the average lifetime more than 2.6 billion times.",
+   "source": "Cleveland Clinic https://health.clevelandclinic.org/facts-about-the-heart (OK-number)"
+  },
+  {
+   "claim": "Each minute, your heart pumps nearly 1.5 gallons (5.7 liters) of blood.",
+   "source": "Cleveland Clinic https://health.clevelandclinic.org/facts-about-the-heart (OK-number)"
+  },
+  {
+   "claim": "Your heart pumps blood through about 60,000 miles of blood vessels; Earth's equatorial diameter is 7,926 miles, so its circumference is about 24,900 miles and 60,000 miles is more than twice around.",
+   "source": "Cleveland Clinic https://health.clevelandclinic.org/facts-about-the-heart ; NASA https://science.nasa.gov/earth/facts/ (derived)"
+  }
+ ],
+ "notes": "Do-with-me is wrist only, sitting, no pressing on the neck. No diagnosis lines: never tell the viewer their number is 'bad' or to worry; the ranges are only shown as typical. The 100,000/day figure is an average (Cleveland Clinic), so the end says 'about'. 'More than twice around the Earth' is derived (60,000 / ~24,900 mi). Planned on-screen numbers: 15 s, × 4, 60–100, 40–60, 100,000, 1.5 GAL, 60,000 MI, 2.6 BILLION. Setting: a viewer on a city bus (not a bedroom, 060 uses that)."
+}

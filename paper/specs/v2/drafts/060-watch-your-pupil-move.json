@@ -1,0 +1,82 @@
+{
+ "v": 2,
+ "draft": true,
+ "topic": "Use your selfie camera to watch your pupil react to light.",
+ "slug": "watch-your-pupil-move",
+ "title": "Watch Your Own Eye Change",
+ "idea": "Your pupils change size on their own, and light in one eye makes both of them react.",
+ "test": {
+  "hook": "A",
+  "engage": "do_with_me"
+ },
+ "hook": "Can you watch your own eye change size?",
+ "beats": [
+  {
+   "line": "Open your selfie camera and look close at one eye.",
+   "see": "Dark bedroom at night, lamp on; a hand flips a phone to the front camera and the screen fills with one big eye. Flip on 'selfie camera', eye fills on 'one eye'."
+  },
+  {
+   "line": "See the black circle in the middle? That's your pupil, the opening that lets light in.",
+   "see": "A ring highlights the pupil; a beam of light arrows into it and lands on the back of the eye in a small cut-away. Ring on 'black circle', beam on 'lets light in'."
+  },
+  {
+   "line": "Now cover your other eye with your palm, and count to five.",
+   "see": "Split view: the palm covers the second eye; five dots count down along the bottom. Palm on 'cover', dots tick on 'count to five'."
+  },
+  {
+   "line": "Uncover it, and watch the first eye closely.",
+   "see": "The palm slides away; the camera pushes in on the first eye's pupil. Slide on 'Uncover', push-in on 'watch'."
+  },
+  {
+   "line": "Did the pupil shrink a little? Light hit the other eye, but both pupils reacted.",
+   "see": "The pupil tightens by a small step; a light line goes into the second eye and a link line jumps across to the first eye, both pupils tighten together. Shrink on 'shrink', link on 'both pupils'."
+  },
+  {
+   "line": "In bright light, a pupil is about two to four millimeters wide.",
+   "see": "A millimeter ruler under the eye; the pupil sits between the 2 and 4 marks with a sun icon. Ruler on 'bright light', marks on 'two to four millimeters'."
+  },
+  {
+   "line": "In dim light, it can open up to eight.",
+   "see": "The room lamp clicks off, a moon icon; the pupil swells past 4 up to the 8 mark. Lamp off on 'dim light', swell on 'eight'."
+  },
+  {
+   "line": "Stress and adrenaline can widen it too.",
+   "see": "A tiny adrenaline bolt hits the eye and the pupil puffs wider for a beat. Bolt on 'adrenaline', widen on 'widen'."
+  },
+  {
+   "line": "Doctors shine a light in your eyes to check that both pupils shrink.",
+   "see": "Cartoon eye doctor with a penlight (aimed by the doctor, not the viewer); both pupils on screen tighten together, a check mark pops. Penlight on 'doctors', check on 'both pupils shrink'."
+  }
+ ],
+ "end": {
+  "line": "So can you watch your own eye change size? You just did.",
+  "see": "Back to the selfie-camera eye from the hook, the pupil does one more small squeeze; a tick appears. Eye on 'watch', squeeze on 'change size', last frame = hook frame."
+ },
+ "description": "Open your selfie camera and try this with me: cover one eye, then watch your pupil change size.",
+ "tags": [
+  "#eyes",
+  "#humanbody",
+  "#trythis",
+  "#brain",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "The pupillary light reflex changes the size of your pupil. The reflex affects both of your eyes, even if the change in light affects one eye. An eye care specialist shines a light into your eyes to see if both of your pupils shrink.",
+   "source": "Cleveland Clinic, Pupillary Light Reflex https://my.clevelandclinic.org/health/articles/pupillary-light-reflex-plr"
+  },
+  {
+   "claim": "When you're in bright light, your pupil constricts and gets smaller. When the light is dim, your pupil dilates and gets bigger. The pupil lets light into the eye.",
+   "source": "Cleveland Clinic, Pupil of the eye https://my.clevelandclinic.org/health/body/24317-pupil-of-the-eye"
+  },
+  {
+   "claim": "A pupil's normal size is 2 to 4 millimeters in bright light and 4 to 8 millimeters in dim light (dilated).",
+   "source": "Cleveland Clinic, Dilated pupils https://my.clevelandclinic.org/health/symptoms/22238-dilated-pupils (OK-number)"
+  },
+  {
+   "claim": "Pupils dilate due to light changes and emotional variables; anxiety can cause pupils to dilate as a result of adrenaline; stress can stimulate adrenaline hormones, resulting in dilated pupils.",
+   "source": "Cleveland Clinic, Dilated pupils (above)"
+  }
+ ],
+ "notes": "Do-with-me is 100 % safe: palm over one eye, room light only. Never tell the viewer to shine the phone flashlight or any light into their own eyes; the doctor's penlight is shown only as what a clinician does. The change is small; the line is a question ('Did it shrink a little?') and there is no line suggesting something is wrong if they don't see it. Covering one eye dims light for both eyes, uncovering brightens it, so both pupils tighten (consensual reflex, Cleveland Clinic). Reaction speed and dark-adaptation minutes left out (no page read gives them). Setting: dark bedroom at night with a lamp. Planned on-screen numbers: 2–4 MM, 8 MM."
+}
