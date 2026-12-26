@@ -1,0 +1,502 @@
+{
+ "v": 2,
+ "topic": "A plane loses cabin pressure at cruising height. How long can your brain keep working?",
+ "slug": "oxygen-masks-dropped",
+ "title": "The Oxygen Masks Just Dropped",
+ "idea": "After a sudden loss of cabin pressure at cruising height you may have only fifteen to thirty seconds of clear thinking, and you might feel fine, so the mask goes on first.",
+ "test": {
+  "hook": "B",
+  "engage": "guess_number"
+ },
+ "hook": "The oxygen masks just dropped in front of your face.",
+ "banner": [
+  "OXYGEN MASKS",
+  "JUST DROPPED"
+ ],
+ "hook_mode": "B",
+ "env": "room",
+ "scene": "couch",
+ "mood_music": "tense",
+ "face0": "worried",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "light",
+  "outfit": "suit",
+  "hairStyle": "long",
+  "hair": "#8a3b1e",
+  "suit": "#6a3d8f",
+  "suitDark": "#4f2c6c",
+  "lashes": true
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "cabin",
+   "arg": "drop",
+   "at": "@0.0"
+  },
+  {
+   "r": "cguess",
+   "at": "@0.0"
+  },
+  {
+   "r": "cface",
+   "arg": "shocked",
+   "at": "@0.15",
+   "o": {
+    "look": [
+     10,
+     -12
+    ]
+   }
+  },
+  {
+   "r": "cabin",
+   "arg": "cam",
+   "at": "masks",
+   "o": {
+    "s": 1.12,
+    "x": 560,
+    "y": 990,
+    "d": 0.45
+   }
+  },
+  {
+   "r": "cabin",
+   "arg": "swing",
+   "at": "dropped",
+   "o": {
+    "amp": 14
+   }
+  },
+  {
+   "r": "cabin",
+   "arg": "cam",
+   "at": "front",
+   "o": {
+    "s": 1.2,
+    "x": 600,
+    "y": 1000
+   }
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "You're at thirty five thousand feet, and the cabin just lost pressure.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "cabin",
+       "arg": "alt",
+       "at": "thirty"
+      },
+      {
+       "r": "cabin",
+       "arg": "cam",
+       "at": "thousand",
+       "o": {
+        "s": 1.14,
+        "x": 560,
+        "y": 1000,
+        "d": 0.6
+       }
+      },
+      {
+       "r": "cabin",
+       "arg": "flicker",
+       "at": "feet",
+       "o": {
+        "n": 2
+       }
+      },
+      {
+       "r": "cabin",
+       "arg": "flicker",
+       "at": "cabin"
+      },
+      {
+       "r": "cabin",
+       "arg": "fog",
+       "at": "lost"
+      },
+      {
+       "r": "cabin",
+       "arg": "cam",
+       "at": "pressure",
+       "o": {
+        "s": 1.06,
+        "x": 528,
+        "y": 980,
+        "d": 0.3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Guess how many seconds you have before you can't help yourself anymore.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "cguess",
+       "arg": "pulse",
+       "at": "Guess"
+      },
+      {
+       "r": "cguess",
+       "arg": "run",
+       "at": "seconds"
+      },
+      {
+       "r": "cabin",
+       "arg": "cam",
+       "at": "before",
+       "o": {
+        "s": 1.3,
+        "x": 545,
+        "y": 990
+       }
+      },
+      {
+       "r": "cabin",
+       "arg": "dim",
+       "at": "help"
+      },
+      {
+       "r": "cface",
+       "arg": "tired",
+       "at": "anymore",
+       "o": {
+        "look": [
+         0,
+         0
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Normally, at this height, it's about thirty seconds to a minute.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "cdim,face",
+       "at": "Normally"
+      },
+      {
+       "r": "cabin",
+       "arg": "swing",
+       "at": "height",
+       "o": {
+        "amp": 6
+       }
+      },
+      {
+       "r": "cguess",
+       "arg": "avg",
+       "at": "thirty"
+      },
+      {
+       "r": "cguess",
+       "arg": "pulse",
+       "at": "minute"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "But after a sudden loss of pressure, it can drop to fifteen to thirty seconds.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "calt",
+       "at": "But"
+      },
+      {
+       "r": "cguess",
+       "arg": "snap",
+       "at": "sudden"
+      },
+      {
+       "r": "cabin",
+       "arg": "flicker",
+       "at": "pressure"
+      },
+      {
+       "r": "cface",
+       "arg": "shocked",
+       "at": "drop"
+      },
+      {
+       "r": "stamp",
+       "arg": "15–30|SECONDS",
+       "at": "fifteen",
+       "o": {
+        "y": 250,
+        "size": 92,
+        "hold": 1.4
+       }
+      },
+      {
+       "r": "cabin",
+       "arg": "cam",
+       "at": "fifteen",
+       "o": {
+        "s": 1.16,
+        "x": 540,
+        "y": 1000
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "The scary part: you might feel fine.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "cabin",
+       "arg": "warn",
+       "at": "scary"
+      },
+      {
+       "r": "cabin",
+       "arg": "cam",
+       "at": "might",
+       "o": {
+        "s": 1.3,
+        "x": 545,
+        "y": 990
+       }
+      },
+      {
+       "r": "cface",
+       "arg": "smile",
+       "at": "feel"
+      },
+      {
+       "r": "cface",
+       "arg": "happy",
+       "at": "fine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "In altitude chamber tests, some people felt great but couldn't write their own name.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "cwarn,face",
+       "at": "In"
+      },
+      {
+       "r": "cguess",
+       "arg": "hide",
+       "at": "In"
+      },
+      {
+       "r": "ccham",
+       "at": "altitude"
+      },
+      {
+       "r": "ccham",
+       "arg": "great",
+       "at": "great"
+      },
+      {
+       "r": "ccham",
+       "arg": "write",
+       "at": "write"
+      },
+      {
+       "r": "ccham",
+       "arg": "name",
+       "at": "name"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "That's hypoxia, and the brain is the first part to show it, usually as bad judgment.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "chypo",
+       "at": "hypoxia"
+      },
+      {
+       "r": "chypo",
+       "arg": "brain",
+       "at": "brain"
+      },
+      {
+       "r": "chypo",
+       "arg": "first",
+       "at": "first"
+      },
+      {
+       "r": "chypo",
+       "arg": "scale",
+       "at": "bad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "So don't wait to see how you feel. Pull the mask on right away.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "chypo",
+       "at": "So"
+      },
+      {
+       "r": "cguess",
+       "arg": "show",
+       "at": "So"
+      },
+      {
+       "r": "stamp",
+       "arg": "DON'T WAIT",
+       "at": "don't",
+       "o": {
+        "y": 250,
+        "size": 96,
+        "hold": 1.0
+       }
+      },
+      {
+       "r": "cguess",
+       "arg": "run",
+       "at": "wait"
+      },
+      {
+       "r": "cwear",
+       "at": "Pull"
+      },
+      {
+       "r": "cguess",
+       "arg": "freeze",
+       "at": "right"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Comment your guess. The masks just dropped. You have seconds. Mask first.",
+  "do": [
+   {
+    "r": "clear",
+    "arg": "face,clook,cwarn,cdim",
+    "at": "Comment"
+   },
+   {
+    "r": "stamp",
+    "arg": "COMMENT|YOUR GUESS",
+    "at": "Comment",
+    "o": {
+     "y": 250,
+     "size": 84,
+     "hold": 1.6
+    }
+   },
+   {
+    "r": "cabin",
+    "arg": "swing",
+    "at": "dropped",
+    "o": {
+     "amp": 10
+    }
+   },
+   {
+    "r": "cguess",
+    "arg": "pulse",
+    "at": "seconds"
+   },
+   {
+    "r": "cwear",
+    "arg": "pulse",
+    "at": "Mask"
+   }
+  ]
+ },
+ "description": "The oxygen masks just dropped at thirty five thousand feet. Guess how many seconds you have before you can't help yourself.",
+ "tags": [
+  "#aviation",
+  "#flying",
+  "#humanbody",
+  "#survival",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Time of Useful Consciousness (TUC) is the period from interruption of the oxygen supply, or exposure to an oxygen-poor environment, to the time when an individual is no longer capable of taking proper corrective and protective action.",
+   "source": "FAA Advisory Circular AC 61-107B, par. 2-7 https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-107B.pdf"
+  },
+  {
+   "claim": "Figure 2-3: at 35,000 ft, TUC/EPT 30 s–1 min; following rapid decompression 15–30 s. 'The above times are to be used as averages only and are based on an individual at rest.'",
+   "source": "FAA AC 61-107B, Figure 2-3 https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-107B.pdf (OK-number)"
+  },
+  {
+   "claim": "The TUC does not mean the onset of unconsciousness. Impaired performance may be immediate. Prompt use of 100 percent oxygen is critical.",
+   "source": "FAA AC 61-107B, par. 2-7 https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-107B.pdf"
+  },
+  {
+   "claim": "Altitude chamber tests have shown that some people in an oxygen deficient environment actually experience a sense of euphoria; these subjects can't write their name intelligibly, yet they think they're doing just fine. The brain is the first part of the body to reflect a diminished oxygen supply, and the evidence of that is usually a loss of judgment.",
+   "source": "FAA Pilot Safety Brochure, Hypoxia https://www.faa.gov/pilots/safety/pilotsafetybrochures/Hypoxia.pdf"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 1,
+ "factcheck": {
+  "date": "2026-12-26",
+  "ok": true,
+  "by": "claude",
+  "note": "All claims from FACTS-batch-056-060.md (059, OK list). FAA AC 61-107B Figure 2-3, 35,000 ft row: 30 s–1 min average, 15–30 s after rapid decompression (averages for a person at rest); 'can't help yourself' = TUC definition (no longer capable of corrective and protective action), never said as passing out. FAA Hypoxia brochure: chamber subjects felt euphoric / thought they were fine but could not write their name intelligibly; brain is the first part to show low oxygen, usually as loss of judgment. 'Pull the mask on right away' = AC 'prompt use of 100 percent oxygen is critical'. On-screen numbers: 35,000 FT, ?, 30 s–1 min, 15–30 s, axis 0/15/30/60 s. No 'help others after your own mask' line (not found on an FAA page)."
+ }
+}
