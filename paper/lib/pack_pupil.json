@@ -1,0 +1,429 @@
+{
+ "moments": {
+  "puroom": {
+   "dur": 0.4,
+   "noblink": true,
+   "sfx": {
+    "": [],
+    "off": [
+     [
+      "tick.wav",
+      0,
+      0.6
+     ],
+     [
+      "air_low.wav",
+      0.05,
+      0.4
+     ]
+    ],
+    "on": [
+     [
+      "tick.wav",
+      0,
+      0.5
+     ]
+    ],
+    "flick": [
+     [
+      "tick.wav",
+      0,
+      0.35
+     ],
+     [
+      "tick.wav",
+      0.15,
+      0.3
+     ]
+    ]
+   }
+  },
+  "puopen": {
+   "dur": 1.0,
+   "sfx": {
+    "": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "paper.wav",
+      0.1,
+      0.35
+     ]
+    ],
+    "pulse": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ]
+    ],
+    "change": [
+     [
+      "wobble.wav",
+      0,
+      0.4
+     ],
+     [
+      "pop.wav",
+      0.36,
+      0.4
+     ]
+    ],
+    "home": [],
+    "back": [
+     [
+      "paper.wav",
+      0,
+      0.4
+     ],
+     [
+      "pop.wav",
+      0.15,
+      0.4
+     ]
+    ],
+    "squeeze": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ],
+     [
+      "sparkle.wav",
+      0.2,
+      0.45
+     ]
+    ]
+   }
+  },
+  "pucam": {
+   "dur": 1.0,
+   "noblink": true,
+   "sfx": {
+    "": [
+     [
+      "whoosh.wav",
+      0,
+      0.45
+     ],
+     [
+      "beep.wav",
+      0.35,
+      0.3
+     ]
+    ],
+    "look": [
+     [
+      "whoosh.wav",
+      0,
+      0.3
+     ]
+    ],
+    "one": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ],
+     [
+      "pop.wav",
+      0.2,
+      0.35
+     ]
+    ],
+    "ring": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "paper.wav",
+      0.05,
+      0.3
+     ]
+    ],
+    "tag": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ],
+     [
+      "paper.wav",
+      0,
+      0.3
+     ]
+    ],
+    "move": [
+     [
+      "wobble.wav",
+      0,
+      0.45
+     ],
+     [
+      "sub_hit.wav",
+      0.1,
+      0.35
+     ]
+    ],
+    "both": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ]
+    ],
+    "palm": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ],
+     [
+      "thud.wav",
+      0.28,
+      0.45
+     ]
+    ],
+    "dots": [
+     [
+      "tick.wav",
+      0.15,
+      0.4
+     ],
+     [
+      "tick.wav",
+      0.45,
+      0.4
+     ],
+     [
+      "tick.wav",
+      0.75,
+      0.4
+     ],
+     [
+      "tick.wav",
+      1.05,
+      0.4
+     ],
+     [
+      "tick.wav",
+      1.35,
+      0.4
+     ]
+    ],
+    "uncover": [
+     [
+      "whoosh.wav",
+      0,
+      0.45
+     ]
+    ],
+    "watch": [
+     [
+      "whoosh.wav",
+      0,
+      0.35
+     ],
+     [
+      "pop.wav",
+      0.2,
+      0.35
+     ]
+    ],
+    "close": [
+     [
+      "swell.wav",
+      0,
+      0.3
+     ]
+    ],
+    "shrink": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "tick.wav",
+      0.2,
+      0.35
+     ]
+    ],
+    "light": [
+     [
+      "whoosh.wav",
+      0,
+      0.35
+     ],
+     [
+      "sparkle.wav",
+      0.1,
+      0.4
+     ]
+    ],
+    "link": [
+     [
+      "swell.wav",
+      0,
+      0.35
+     ],
+     [
+      "pop.wav",
+      0.32,
+      0.45
+     ],
+     [
+      "sparkle.wav",
+      0.35,
+      0.35
+     ]
+    ],
+    "off": [
+     [
+      "whoosh.wav",
+      0,
+      0.4
+     ]
+    ],
+    "cut": [
+     [
+      "whoosh.wav",
+      0,
+      0.3
+     ]
+    ]
+   }
+  },
+  "puruler": {
+   "dur": 1.0,
+   "sfx": {
+    "": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "paper.wav",
+      0,
+      0.35
+     ]
+    ],
+    "band": [
+     [
+      "fill.wav",
+      0,
+      0.35
+     ],
+     [
+      "pop.wav",
+      0.25,
+      0.4
+     ]
+    ],
+    "moon": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ]
+    ],
+    "eight": [
+     [
+      "swell.wav",
+      0,
+      0.4
+     ],
+     [
+      "pop.wav",
+      0.45,
+      0.4
+     ]
+    ],
+    "reset": [],
+    "bolt": [
+     [
+      "thud.wav",
+      0.2,
+      0.55
+     ],
+     [
+      "sub_hit.wav",
+      0.2,
+      0.4
+     ]
+    ],
+    "widen": [
+     [
+      "swell.wav",
+      0,
+      0.35
+     ],
+     [
+      "pop.wav",
+      0.1,
+      0.35
+     ]
+    ]
+   }
+  },
+  "pudoc": {
+   "dur": 1.0,
+   "sfx": {
+    "": [
+     [
+      "pop.wav",
+      0,
+      0.45
+     ],
+     [
+      "paper.wav",
+      0,
+      0.35
+     ]
+    ],
+    "beam": [
+     [
+      "beep.wav",
+      0,
+      0.3
+     ],
+     [
+      "whoosh.wav",
+      0,
+      0.25
+     ]
+    ],
+    "both": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ],
+     [
+      "tick.wav",
+      0.1,
+      0.35
+     ]
+    ],
+    "ok": [
+     [
+      "pop.wav",
+      0,
+      0.4
+     ],
+     [
+      "sparkle.wav",
+      0.1,
+      0.45
+     ]
+    ]
+   }
+  }
+ }
+}

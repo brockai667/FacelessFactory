@@ -1,0 +1,410 @@
+{
+ "v": 2,
+ "topic": "Use your selfie camera to watch your pupil react to light.",
+ "slug": "watch-your-pupil-move",
+ "title": "Watch Your Own Eye Change",
+ "idea": "Your pupils change size on their own, and light in one eye makes both of them react.",
+ "test": {
+  "hook": "A",
+  "engage": "do_with_me"
+ },
+ "hook": "Can you watch your own eye change size?",
+ "banner": [
+  "WATCH YOUR OWN",
+  "EYE CHANGE"
+ ],
+ "env": "room",
+ "scene": "couch",
+ "mood_music": "wonder",
+ "face0": "smile",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "light",
+  "outfit": "pajamas",
+  "hairStyle": "spiky",
+  "hair": "#3a2a20",
+  "suit": "#e06a55",
+  "suitDark": "#b84c3a",
+  "pants": "#e06a55",
+  "pantsDark": "#b84c3a",
+  "patch": "#f6c343"
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "puroom",
+   "at": "@0.0"
+  },
+  {
+   "r": "puopen",
+   "at": "@0.0"
+  },
+  {
+   "r": "puopen",
+   "arg": "pulse",
+   "at": "watch"
+  },
+  {
+   "r": "puroom",
+   "arg": "flick",
+   "at": "watch"
+  },
+  {
+   "r": "puopen",
+   "arg": "change",
+   "at": "change"
+  },
+  {
+   "r": "puroom",
+   "arg": "flick",
+   "at": "size",
+   "o": {
+    "n": 2
+   }
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Open your selfie camera and look close at one eye.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "pucam",
+       "at": "selfie"
+      },
+      {
+       "r": "pucam",
+       "arg": "look",
+       "at": "look"
+      },
+      {
+       "r": "pucam",
+       "arg": "one",
+       "at": "one"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "See the black circle? That's your pupil, and you're about to make it move.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "pucam",
+       "arg": "ring",
+       "at": "black",
+       "o": {
+        "view": "A2",
+        "hold": 1.8
+       }
+      },
+      {
+       "r": "pucam",
+       "arg": "tag",
+       "at": "That's",
+       "o": {
+        "text": "PUPIL",
+        "view": "A",
+        "hold": 1.0
+       }
+      },
+      {
+       "r": "pucam",
+       "arg": "cut",
+       "at": "and",
+       "o": {
+        "view": "A2"
+       }
+      },
+      {
+       "r": "pucam",
+       "arg": "move",
+       "at": "move"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Cover your other eye with your palm, and count to five.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "pucam",
+       "arg": "both",
+       "at": "Cover"
+      },
+      {
+       "r": "pucam",
+       "arg": "palm",
+       "at": "palm"
+      },
+      {
+       "r": "pucam",
+       "arg": "dots",
+       "at": "count"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Uncover it, and watch the first eye closely.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "pucam",
+       "arg": "uncover",
+       "at": "Uncover"
+      },
+      {
+       "r": "pucam",
+       "arg": "watch",
+       "at": "watch"
+      },
+      {
+       "r": "pucam",
+       "arg": "close",
+       "at": "closely"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Did it shrink a little? Light hit the other eye, but both pupils reacted.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "pucam",
+       "arg": "shrink",
+       "at": "shrink"
+      },
+      {
+       "r": "pucam",
+       "arg": "light",
+       "at": "Light"
+      },
+      {
+       "r": "pucam",
+       "arg": "link",
+       "at": "both"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "In bright light, it's about two to four millimeters wide.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "pucam",
+       "arg": "off",
+       "at": "@0.0"
+      },
+      {
+       "r": "puruler",
+       "at": "bright"
+      },
+      {
+       "r": "puruler",
+       "arg": "band",
+       "at": "two"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "In dim light, it can open up to eight.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "puroom",
+       "arg": "off",
+       "at": "dim"
+      },
+      {
+       "r": "puruler",
+       "arg": "moon",
+       "at": "light"
+      },
+      {
+       "r": "puruler",
+       "arg": "eight",
+       "at": "open"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Stress and adrenaline can widen it too.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "puroom",
+       "arg": "on",
+       "at": "Stress"
+      },
+      {
+       "r": "puruler",
+       "arg": "reset",
+       "at": "Stress"
+      },
+      {
+       "r": "puruler",
+       "arg": "bolt",
+       "at": "adrenaline"
+      },
+      {
+       "r": "puruler",
+       "arg": "widen",
+       "at": "widen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Eye doctors shine a light in your eyes to check that both pupils shrink.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "puruler,puface",
+       "at": "@0.0"
+      },
+      {
+       "r": "pudoc",
+       "at": "doctors"
+      },
+      {
+       "r": "pudoc",
+       "arg": "beam",
+       "at": "shine"
+      },
+      {
+       "r": "pudoc",
+       "arg": "both",
+       "at": "both"
+      },
+      {
+       "r": "pudoc",
+       "arg": "ok",
+       "at": "shrink"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Did yours move? Comment yes or no. You just watched your own eye change size.",
+  "do": [
+   {
+    "r": "clear",
+    "arg": "pudoc,puface,pulamp,puhero,face,look",
+    "at": "Did"
+   },
+   {
+    "r": "puopen",
+    "arg": "home",
+    "at": "Did"
+   },
+   {
+    "r": "stamp",
+    "arg": "COMMENT|YES OR NO",
+    "at": "Comment",
+    "o": {
+     "y": 300,
+     "hold": 1.7,
+     "size": 84
+    }
+   },
+   {
+    "r": "puopen",
+    "arg": "back",
+    "at": "watched"
+   },
+   {
+    "r": "puopen",
+    "arg": "squeeze",
+    "at": "change"
+   }
+  ]
+ },
+ "description": "Open your selfie camera and try this with me: cover one eye, count to five, then watch your pupil change size.",
+ "tags": [
+  "#eyes",
+  "#humanbody",
+  "#trythis",
+  "#brain",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "The pupillary light reflex changes the size of your pupil. The reflex affects both of your eyes, even if the change in light affects one eye. An eye care specialist shines a light into your eyes to see if both of your pupils shrink.",
+   "source": "Cleveland Clinic, Pupillary Light Reflex https://my.clevelandclinic.org/health/articles/pupillary-light-reflex-plr"
+  },
+  {
+   "claim": "When you're in bright light, your pupil constricts and gets smaller. When the light is dim, your pupil dilates and gets bigger.",
+   "source": "Cleveland Clinic, Pupil of the eye https://my.clevelandclinic.org/health/body/24317-pupil-of-the-eye"
+  },
+  {
+   "claim": "A pupil's normal size is 2 to 4 millimeters in bright light and 4 to 8 millimeters in dim light (on screen: 2-4 MM, UP TO 8 MM).",
+   "source": "Cleveland Clinic, Dilated pupils https://my.clevelandclinic.org/health/symptoms/22238-dilated-pupils (OK-number)"
+  },
+  {
+   "claim": "Anxiety can cause pupils to dilate as a result of adrenaline; stress can stimulate adrenaline hormones, resulting in dilated pupils.",
+   "source": "Cleveland Clinic, Dilated pupils https://my.clevelandclinic.org/health/symptoms/22238-dilated-pupils"
+  },
+  {
+   "claim": "Viewer step: selfie camera, room light, palm over the other eye for a count of five, then uncover. No light aimed at the viewer's eyes; the penlight is shown only as what an eye doctor does.",
+   "source": "Safety rules for 060 in FACTS-batch-056-060.md"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 0,
+ "factcheck": {
+  "date": "2026-12-26",
+  "ok": true,
+  "by": "claude",
+  "note": "Cleveland Clinic (PLR, Pupil of the eye, Dilated pupils): reflex reaches both eyes even when light changes in one; bright light 2-4 mm, dim light up to 8 mm; stress/adrenaline dilates; eye care specialist shines a light to see both pupils shrink. Spoken numbers two to four, eight; on screen 2-4 MM, UP TO 8 MM. Viewer step only palm over one eye in room light; the change is asked as a question; no medical hint if nothing is seen; no reaction speed, no dark-adaptation minutes."
+ }
+}
