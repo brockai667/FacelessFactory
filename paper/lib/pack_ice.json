@@ -1,0 +1,66 @@
+{
+ "moments": {
+  "ice": {
+   "dur": 1.0,
+   "noblink": true,
+   "sfx": {
+    "": [],
+    "open": [["sub_hit.wav", 0, 0.5], ["pour.wav", 0.02, 0.45], ["whoosh.wav", 0, 0.35]],
+    "crack": [["thud.wav", 0, 0.45], ["tick.wav", 0.05, 0.45], ["tick.wav", 0.15, 0.4], ["rumble.wav", 0.05, 0.35]],
+    "dunk": [["pour.wav", 0.05, 0.4], ["thud.wav", 0.05, 0.3]],
+    "cam": [["whoosh.wav", 0, 0.25]],
+    "turn": [["whoosh.wav", 0, 0.35], ["pour.wav", 0.1, 0.25]],
+    "steps": [["pop.wav", 0, 0.3], ["pop.wav", 0.16, 0.3], ["pop.wav", 0.32, 0.3], ["pop.wav", 0.48, 0.3]],
+    "strong": [["swell.wav", 0, 0.35], ["sparkle.wav", 0.1, 0.35], ["pop.wav", 0.12, 0.35]],
+    "hands": [["whoosh.wav", 0, 0.3], ["thud.wav", 0.3, 0.45], ["sparkle.wav", 0.32, 0.25]],
+    "solid": [["sparkle.wav", 0, 0.35]],
+    "kick": [["pour.wav", 0, 0.35], ["fill.wav", 0.1, 0.25]],
+    "out": [["whoosh.wav", 0, 0.35], ["pour.wav", 0.4, 0.45], ["thud.wav", 0.95, 0.4]],
+    "ghost": [["paper.wav", 0, 0.3], ["tick.wav", 0.25, 0.45], ["thud.wav", 0.55, 0.55], ["sub_hit.wav", 0.55, 0.4]],
+    "gold": [["swell.wav", 0, 0.35], ["sparkle.wav", 0.1, 0.35]]
+   }
+  },
+  "iface": {
+   "dur": 0.4,
+   "noblink": true,
+   "sfx": []
+  },
+  "icouch": {
+   "dur": 1.0,
+   "sfx": {
+    "": [["paper.wav", 0, 0.45], ["pop.wav", 0.15, 0.4]],
+    "sit": [["thud.wav", 0, 0.35], ["wobble.wav", 0.05, 0.25]],
+    "1": [["pop.wav", 0, 0.45], ["tick.wav", 0.05, 0.35]],
+    "2": [["pop.wav", 0, 0.45], ["tick.wav", 0.05, 0.35]],
+    "3": [["pop.wav", 0, 0.45], ["tick.wav", 0.05, 0.35]],
+    "4": [["pop.wav", 0, 0.45], ["tick.wav", 0.05, 0.35]],
+    "point": [["whoosh.wav", 0, 0.35]],
+    "flat": [["thud.wav", 0.18, 0.4], ["thud.wav", 0.68, 0.35]],
+    "feet": [["wobble.wav", 0, 0.3], ["tick.wav", 0.2, 0.25], ["tick.wav", 0.45, 0.25]]
+   }
+  },
+  "imap": {
+   "dur": 1.0,
+   "sfx": {
+    "": [["whoosh.wav", 0, 0.45], ["pour.wav", 0.15, 0.3]],
+    "arrows": [["pop.wav", 0, 0.35], ["pop.wav", 0.14, 0.35], ["pop.wav", 0.28, 0.35], ["pop.wav", 0.42, 0.35]],
+    "same": [["wobble.wav", 0, 0.35], ["pop.wav", 0.05, 0.3]],
+    "tease": [["tick.wav", 0, 0.35], ["tick.wav", 0.22, 0.35], ["tick.wav", 0.44, 0.35], ["tick.wav", 0.66, 0.35], ["tick.wav", 0.88, 0.35]],
+    "trail": [["sparkle.wav", 0, 0.35], ["swell.wav", 0.05, 0.3]],
+    "lie": [["pour.wav", 0, 0.4], ["whoosh.wav", 0.05, 0.3]],
+    "roll": [["whoosh.wav", 0, 0.35], ["paper.wav", 0.3, 0.3], ["whoosh.wav", 0.6, 0.3]],
+    "warm": [["tick.wav", 0.1, 0.25], ["tick.wav", 0.3, 0.25], ["swell.wav", 0.55, 0.35]],
+    "dry": [["pop.wav", 0, 0.4], ["sparkle.wav", 0.1, 0.3]],
+    "off": [["whoosh.wav", 0, 0.35]]
+   }
+  },
+  "iruler": {
+   "dur": 1.0,
+   "sfx": {
+    "": [["paper.wav", 0, 0.45], ["whoosh.wav", 0.28, 0.3], ["thud.wav", 0.46, 0.5]],
+    "thin": [["tick.wav", 0, 0.4], ["thud.wav", 0.27, 0.5], ["sub_hit.wav", 0.27, 0.35]],
+    "four": [["thud.wav", 0.18, 0.5], ["pop.wav", 0.05, 0.35]]
+   }
+  }
+ }
+}

@@ -1,0 +1,411 @@
+{
+ "v": 2,
+ "topic": "You fall through the ice on a frozen pond. Act out the way out with your hands, sitting down.",
+ "slug": "fell-through-the-ice",
+ "title": "You Just Fell Through Ice",
+ "idea": "If you fall through ice, turn back the way you came, get flat, kick onto the ice and roll away instead of standing up.",
+ "test": {
+  "hook": "B",
+  "engage": "do_with_me"
+ },
+ "hook": "The ice just cracked, and you're in the water.",
+ "banner": [
+  "YOU FELL",
+  "THROUGH ICE"
+ ],
+ "hook_mode": "B",
+ "env": "field",
+ "scene": "meadow",
+ "mood_music": "tense",
+ "face0": "worried",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "brown",
+  "outfit": "suit",
+  "hairStyle": "cap",
+  "capColor": "#f08a2b",
+  "suit": "#2e8a57",
+  "suitDark": "#1f6640",
+  "patch": "#f6c343",
+  "boots": "#3a3f4a"
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "ice",
+   "arg": "",
+   "at": "@0.0"
+  },
+  {
+   "r": "ice",
+   "arg": "open",
+   "at": "@0.0"
+  },
+  {
+   "r": "iface",
+   "arg": "shocked",
+   "at": "@0.9"
+  },
+  {
+   "r": "ice",
+   "arg": "crack",
+   "at": "@0.9"
+  },
+  {
+   "r": "ice",
+   "arg": "cam",
+   "at": "@1.69",
+   "o": {
+    "s": 1.22,
+    "x": 540,
+    "y": 880,
+    "d": 0.5
+   }
+  },
+  {
+   "r": "ice",
+   "arg": "dunk",
+   "at": "@2.04"
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Every way out looks the same, but only one has ice that already held you.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "face",
+       "at": "Every"
+      },
+      {
+       "r": "imap",
+       "arg": "",
+       "at": "Every"
+      },
+      {
+       "r": "imap",
+       "arg": "arrows",
+       "at": "way"
+      },
+      {
+       "r": "imap",
+       "arg": "same",
+       "at": "same"
+      },
+      {
+       "r": "imap",
+       "arg": "tease",
+       "at": "but"
+      },
+      {
+       "r": "imap",
+       "arg": "trail",
+       "at": "already"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Do this with me, right where you're sitting.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "imap",
+       "at": "Do"
+      },
+      {
+       "r": "icouch",
+       "arg": "",
+       "at": "Do"
+      },
+      {
+       "r": "ice",
+       "arg": "cam",
+       "at": "right",
+       "o": {
+        "s": 1.4,
+        "x": 548,
+        "y": 800,
+        "d": 0.25
+       }
+      },
+      {
+       "r": "icouch",
+       "arg": "sit",
+       "at": "sitting"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "One, point behind you. Turn back the way you came, that ice is likely the strongest.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "icouch",
+       "arg": "1",
+       "at": "One"
+      },
+      {
+       "r": "icouch",
+       "arg": "point",
+       "at": "point"
+      },
+      {
+       "r": "ice",
+       "arg": "turn",
+       "at": "behind"
+      },
+      {
+       "r": "ice",
+       "arg": "steps",
+       "at": "came"
+      },
+      {
+       "r": "ice",
+       "arg": "strong",
+       "at": "strongest"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Two, hands flat in front of you, like on solid ice.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "icouch",
+       "arg": "2",
+       "at": "Two"
+      },
+      {
+       "r": "icouch",
+       "arg": "flat",
+       "at": "hands"
+      },
+      {
+       "r": "ice",
+       "arg": "hands",
+       "at": "flat"
+      },
+      {
+       "r": "ice",
+       "arg": "solid",
+       "at": "solid"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Three, wiggle your feet. In the water, you kick to get flat and onto the ice.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "icouch",
+       "arg": "3",
+       "at": "Three"
+      },
+      {
+       "r": "icouch",
+       "arg": "feet",
+       "at": "wiggle"
+      },
+      {
+       "r": "ice",
+       "arg": "kick",
+       "at": "kick"
+      },
+      {
+       "r": "ice",
+       "arg": "out",
+       "at": "flat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Four, don't stand up yet. Lie flat and roll away from the hole.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "icouch",
+       "arg": "4",
+       "at": "Four"
+      },
+      {
+       "r": "ice",
+       "arg": "ghost",
+       "at": "don't"
+      },
+      {
+       "r": "imap",
+       "arg": "",
+       "at": "Lie",
+       "o": {
+        "str": 0.3
+       }
+      },
+      {
+       "r": "imap",
+       "arg": "lie",
+       "at": "flat"
+      },
+      {
+       "r": "clear",
+       "arg": "ipose,iturn,isteps,istrong",
+       "at": "and"
+      },
+      {
+       "r": "imap",
+       "arg": "roll",
+       "at": "roll"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Then get somewhere warm and dry, fast.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "icouch",
+       "at": "Then"
+      },
+      {
+       "r": "imap",
+       "arg": "warm",
+       "at": "warm"
+      },
+      {
+       "r": "imap",
+       "arg": "dry",
+       "at": "dry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "And next time, stay off clear ice thinner than four inches.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "iruler",
+       "arg": "",
+       "at": "next"
+      },
+      {
+       "r": "iruler",
+       "arg": "thin",
+       "at": "thinner"
+      },
+      {
+       "r": "iruler",
+       "arg": "four",
+       "at": "four"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "The ice just cracked, and now you know the way out. Comment the first move.",
+  "do": [
+   {
+    "r": "clear",
+    "arg": "imap,iruler,icouch,face,ipose,iturn,isteps,istrong",
+    "at": "The"
+   },
+   {
+    "r": "ice",
+    "arg": "gold",
+    "at": "way"
+   },
+   {
+    "r": "stamp",
+    "arg": "COMMENT|THE FIRST MOVE",
+    "at": "Comment",
+    "o": {
+     "y": 190,
+     "size": 84,
+     "hold": 1.6
+    }
+   },
+   {
+    "r": "clear",
+    "arg": "igold",
+    "at": "move"
+   }
+  ]
+ },
+ "description": "You just fell through the ice. Do the four moves with me from your couch: turn back, hands flat, kick, roll. Save it for winter.",
+ "tags": [
+  "#ice",
+  "#winter",
+  "#survival",
+  "#trythis",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "If you fall through the ice: Do not panic. Do not remove winter clothing. Turn toward the direction you came (likely where the strongest ice is). Place your hands and arms on the unbroken surface. Kick your legs and work your way back onto the solid ice. Lie flat and roll away. Get to a warm, dry, sheltered area and re-warm yourself immediately.",
+   "source": "Connecticut DEEP, Ice Safety https://portal.ct.gov/deep/outdoor-recreation/ice-safety"
+  },
+  {
+   "claim": "Ice thickness for new, clear ice: Under 4\" - STAY OFF; 4\" - ice fishing or other activities on foot.",
+   "source": "Connecticut DEEP, Ice Safety https://portal.ct.gov/deep/outdoor-recreation/ice-safety (OK-number: four inches)"
+  },
+  {
+   "claim": "Turn back in the direction you came from. Kick your feet out behind you in order to get your body horizontal in the water. Stay horizontal and roll away from the hole.",
+   "source": "Lifesaving Resources (G. Dworkin), Ice Safety and Survival https://lifesaving.com/ice-water-rescue/ice-safety-and-survival/"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 2,
+ "factcheck": {
+  "date": "2026-12-26",
+  "ok": true,
+  "by": "claude",
+  "note": "All steps from FACTS-batch-061-065.md (061, OK list): CT DEEP Ice Safety https://portal.ct.gov/deep/outdoor-recreation/ice-safety (turn toward the direction you came, likely strongest ice; hands and arms on the unbroken surface; kick and work back onto solid ice; lie flat and roll away; get to a warm, dry place; new clear ice under 4 in = stay off) and Lifesaving Resources https://lifesaving.com/ice-water-rescue/ice-safety-and-survival/ (kick to get horizontal, stay horizontal and roll away). Only on-screen number: 4 IN. No time limits, no 1-10-1, no rescue promise; the viewer only does safe seated gestures."
+ }
+}
