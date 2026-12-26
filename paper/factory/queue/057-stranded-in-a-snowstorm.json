@@ -1,0 +1,484 @@
+{
+ "v": 2,
+ "topic": "Your car is stuck in a snowstorm. What keeps you alive until help comes?",
+ "slug": "stranded-in-a-snowstorm",
+ "title": "Stranded In A Snowstorm",
+ "idea": "When a snowstorm traps your car, stay inside it, and keep the exhaust pipe clear so the heat doesn't poison you.",
+ "test": {
+  "hook": "B",
+  "engage": "howto_card"
+ },
+ "hook": "Your car just got stuck in a snowstorm.",
+ "banner": [
+  "STRANDED IN",
+  "A SNOWSTORM"
+ ],
+ "hook_mode": "B",
+ "env": "field",
+ "scene": "road",
+ "mood_music": "tense",
+ "face0": "worried",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "dark",
+  "outfit": "hoodie",
+  "hairStyle": "curly",
+  "hair": "#16100c",
+  "suit": "#d9a21e",
+  "suitDark": "#a87a10"
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "snowcar",
+   "at": "@0.0"
+  },
+  {
+   "r": "snowcar",
+   "arg": "open",
+   "at": "@0.0"
+  },
+  {
+   "r": "snowcar",
+   "arg": "cam",
+   "at": "just",
+   "o": {
+    "s": 1.22,
+    "x": 330,
+    "y": 1230
+   }
+  },
+  {
+   "r": "snowcar",
+   "arg": "spin",
+   "at": "stuck"
+  },
+  {
+   "r": "sface",
+   "arg": "shocked",
+   "at": "stuck"
+  },
+  {
+   "r": "snowcar",
+   "arg": "gust",
+   "at": "snowstorm",
+   "o": {
+    "out": true
+   }
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Snow keeps piling up, and walking for help feels smart.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "snowcar",
+       "arg": "pile",
+       "at": "keeps"
+      },
+      {
+       "r": "snowcar",
+       "arg": "cam",
+       "at": "Snow",
+       "o": {
+        "s": 1.25,
+        "x": 700,
+        "y": 1180
+       }
+      },
+      {
+       "r": "snowcar",
+       "arg": "cam",
+       "at": "piling",
+       "o": {
+        "s": 1.0,
+        "x": 540,
+        "y": 960,
+        "d": 0.3
+       }
+      },
+      {
+       "r": "snowcar",
+       "arg": "door",
+       "at": "walking"
+      },
+      {
+       "r": "snowcar",
+       "arg": "cam",
+       "at": "feels",
+       "o": {
+        "s": 1.4,
+        "x": 200,
+        "y": 1080
+       }
+      },
+      {
+       "r": "sface",
+       "arg": "smile",
+       "at": "smart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Don't, save these four steps instead.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "snowcar",
+       "arg": "x",
+       "at": "Don't"
+      },
+      {
+       "r": "sface",
+       "arg": "shocked",
+       "at": "Don't"
+      },
+      {
+       "r": "sslots",
+       "arg": "",
+       "at": "save"
+      },
+      {
+       "r": "snowcar",
+       "arg": "cam",
+       "at": "these",
+       "o": {
+        "s": 1.3,
+        "x": 540,
+        "y": 980
+       }
+      },
+      {
+       "r": "sslots",
+       "arg": "all",
+       "at": "instead"
+      },
+      {
+       "r": "snowcar",
+       "arg": "cam",
+       "at": "instead",
+       "o": {
+        "s": 1.0,
+        "x": 540,
+        "y": 960,
+        "d": 0.3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "One, stay in the car. Out in wind-driven snow, you get lost fast.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "step",
+       "arg": 1,
+       "at": "One",
+       "o": {
+        "text": "STAY IN THE CAR",
+        "y": 112
+       }
+      },
+      {
+       "r": "sslots",
+       "arg": "1",
+       "at": "One"
+      },
+      {
+       "r": "swhite",
+       "at": "Out"
+      },
+      {
+       "r": "swhite",
+       "arg": "lost",
+       "at": "lost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Two, clear the snow from your exhaust pipe, so poison gas can't build up inside.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "step",
+       "arg": 2,
+       "at": "Two",
+       "o": {
+        "text": "CLEAR THE PIPE",
+        "y": 112
+       }
+      },
+      {
+       "r": "sslots",
+       "arg": "2",
+       "at": "Two"
+      },
+      {
+       "r": "spipe",
+       "at": "clear"
+      },
+      {
+       "r": "spipe",
+       "arg": "dig",
+       "at": "exhaust"
+      },
+      {
+       "r": "spipe",
+       "arg": "gas",
+       "at": "poison"
+      },
+      {
+       "r": "spipe",
+       "arg": "x",
+       "at": "can't"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Three, run the engine about ten minutes each hour for heat, with a window open a little.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "step",
+       "arg": 3,
+       "at": "Three",
+       "o": {
+        "text": "10 MIN / HOUR",
+        "y": 112
+       }
+      },
+      {
+       "r": "sslots",
+       "arg": "3",
+       "at": "Three"
+      },
+      {
+       "r": "snowcar",
+       "arg": "heat",
+       "at": "engine"
+      },
+      {
+       "r": "sclock",
+       "at": "engine"
+      },
+      {
+       "r": "sclock",
+       "arg": "fill",
+       "at": "ten"
+      },
+      {
+       "r": "snowcar",
+       "arg": "window",
+       "at": "window"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Four, make yourself easy to find.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "sclock,swin,swarm,face",
+       "at": "Four"
+      },
+      {
+       "r": "step",
+       "arg": 4,
+       "at": "Four",
+       "o": {
+        "text": "BE SEEN",
+        "y": 112
+       }
+      },
+      {
+       "r": "sslots",
+       "arg": "4",
+       "at": "Four"
+      },
+      {
+       "r": "saerial",
+       "at": "make"
+      },
+      {
+       "r": "saerial",
+       "arg": "find",
+       "at": "easy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Tie a bright cloth to the antenna, and turn on the dome light at night while the engine runs.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "saerial",
+       "at": "Tie"
+      },
+      {
+       "r": "snowcar",
+       "arg": "cloth",
+       "at": "bright"
+      },
+      {
+       "r": "snowcar",
+       "arg": "dome",
+       "at": "dome"
+      },
+      {
+       "r": "snowcar",
+       "arg": "runs",
+       "at": "engine"
+      },
+      {
+       "r": "sface",
+       "arg": "smile",
+       "at": "night"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "When the snow stops, raise the hood.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "snowcar",
+       "arg": "stop",
+       "at": "snow"
+      },
+      {
+       "r": "snowcar",
+       "arg": "hood",
+       "at": "raise"
+      },
+      {
+       "r": "snowcar",
+       "arg": "plow",
+       "at": "hood"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Comment the step you'd forget. Your car just got stuck in a snowstorm. Stay in it, and make it easy to spot.",
+  "do": [
+   {
+    "r": "clear",
+    "arg": "step,face,look",
+    "at": "Comment"
+   },
+   {
+    "r": "stamp",
+    "arg": "COMMENT|1, 2, 3 OR 4",
+    "at": "Comment",
+    "o": {
+     "y": 300,
+     "size": 84,
+     "hold": 1.6
+    }
+   },
+   {
+    "r": "sslots",
+    "arg": "all",
+    "at": "forget"
+   },
+   {
+    "r": "clear",
+    "arg": "sstop",
+    "at": "snowstorm"
+   },
+   {
+    "r": "sslots",
+    "arg": "p1",
+    "at": "Stay"
+   },
+   {
+    "r": "sslots",
+    "arg": "p4",
+    "at": "spot"
+   }
+  ]
+ },
+ "description": "Your car is stuck in a snowstorm. Four steps the National Weather Service gives for waiting it out. Save this for winter.",
+ "tags": [
+  "#winter",
+  "#snowstorm",
+  "#driving",
+  "#survival",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Stay in the vehicle! If you leave your vehicle, you will become disoriented quickly in wind-driven snow and cold.",
+   "source": "US National Weather Service, Winter Weather Safety https://www.weather.gov/safety/winter-during"
+  },
+  {
+   "claim": "Clear snow from the exhaust pipe to avoid gas poisoning.",
+   "source": "NWS https://www.weather.gov/safety/winter-during"
+  },
+  {
+   "claim": "Run the motor about 10 minutes each hour for heat. While running the motor, open the window a little for fresh air to avoid carbon monoxide poisoning.",
+   "source": "NWS https://www.weather.gov/safety/winter-during (OK-number)"
+  },
+  {
+   "claim": "Turn on the dome light at night when running the engine. Tie a bright colored cloth, preferably red, to your antenna or door. After snow stops falling, raise the hood to indicate you need help.",
+   "source": "NWS https://www.weather.gov/safety/winter-during"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 0,
+ "factcheck": {
+  "date": "2026-12-26",
+  "ok": true,
+  "by": "claude",
+  "note": "All four steps from FACTS-batch-056-060.md (057, OK list), NWS Winter Weather Safety https://www.weather.gov/safety/winter-during: stay in the vehicle (disoriented quickly in wind-driven snow); clear snow from the exhaust pipe to avoid gas poisoning; run the motor about 10 minutes each hour for heat with the window open a little; dome light at night while the engine runs, bright (red) cloth on the antenna, raise the hood after snow stops. Only on-screen number: 10 MIN (per hour). No rescue promise, the plow is a visual only. End asks for a comment (no new claim)."
+ }
+}
