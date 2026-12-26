@@ -1,0 +1,82 @@
+{
+ "v": 2,
+ "draft": true,
+ "topic": "How cold can a human body get and still be brought back? The skier who survived a body temperature of 56.7 °F.",
+ "slug": "coldest-body-that-came-back",
+ "title": "The Coldest Body That Came Back",
+ "idea": "A skier trapped under ice survived a body temperature of 56.7 °F after her heart stopped, which is why a frozen person who seems dead still gets CPR and help.",
+ "test": {
+  "hook": "A",
+  "engage": "guess_number"
+ },
+ "hook": "How cold can a human body get, and still come back?",
+ "beats": [
+  {
+   "line": "Guess the lowest body temperature someone survived.",
+   "see": "A giant body thermometer stands in a snowy ravine, its red line hidden behind a big '? °F' card; a slider waits next to it. Thermometer on 'Guess', '?' pulses on 'lowest body temperature'."
+  },
+  {
+   "line": "Her heart had stopped, and doctors didn't give up.",
+   "see": "A heart icon beside the thermometer goes flat on a monitor line; a hospital door bursts open with a team running in. Flatline on 'heart had stopped', door on 'didn't give up'."
+  },
+  {
+   "line": "Hint: hypothermia starts below ninety five degrees Fahrenheit.",
+   "see": "The thermometer shows a blue band starting at 95°F labelled HYPOTHERMIA; the slider drops a marker there. Band on 'hypothermia', marker on 'ninety five degrees'."
+  },
+  {
+   "line": "In nineteen ninety nine, skier Anna Bagenholm fell into a frozen stream in Norway.",
+   "see": "Steep snowy mountainside near a fjord, a skier in a red jacket and white helmet slips and drops through a crust into an icy stream; a small map pin NORWAY 1999. Pin on 'nineteen ninety nine', fall on 'fell into a frozen stream'."
+  },
+  {
+   "line": "She was trapped under the ice for about eighty minutes.",
+   "see": "Cut-away under the ice: the skier upside down in a small air pocket, a clock ring sweeps to 80 MIN; friends on the surface pull at her skis. Air pocket on 'trapped', ring on 'eighty minutes'."
+  },
+  {
+   "line": "At the hospital, her body was fifty six point seven degrees, about fourteen Celsius.",
+   "see": "The '? °F' card flips: the red line plunges far below the 95 band to a stamp 56.7°F / 13.7°C. Flip on 'At the hospital', stamp on 'fifty six point seven', °C label on 'fourteen Celsius'."
+  },
+  {
+   "line": "Doctors slowly rewarmed her, refusing to call her dead until warm and dead.",
+   "see": "Operating room: a heart-lung machine with tubes glowing from blue to red as the thermometer line creeps up; a quote card WARM AND DEAD. Tubes on 'slowly rewarmed her', quote card on 'warm and dead'."
+  },
+  {
+   "line": "Her heart started again, and she later went back to work.",
+   "see": "The flatline jumps into a heartbeat; time-lapse to the woman in a white coat walking through the same hospital doors. Beat on 'heart started', walk on 'went back to work'."
+  },
+  {
+   "line": "So if a frozen person seems dead, get help and start CPR.",
+   "see": "Back in the snow: a rescuer kneels by a still figure, a phone icon pulses and CPR hands press on the chest. Phone on 'get help', hands on 'start CPR'."
+  }
+ ],
+ "end": {
+  "line": "How cold can a body get, and still come back? Comment your guess.",
+  "see": "Back to the giant thermometer in the snowy ravine from the hook, '? °F' card in place again with the slider; a COMMENT YOUR GUESS stamp. Thermometer on 'How cold', stamp on 'Comment', last frame = hook frame."
+ },
+ "description": "How cold can a human body get and still come back? Guess the number before the answer, then comment how close you were.",
+ "tags": [
+  "#hypothermia",
+  "#humanbody",
+  "#survival",
+  "#winter",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Anna Bågenholm, skiing near Narvik, Norway (20 May 1999), had been in the water for 80 minutes when rescued; circulatory arrest after 40 minutes; body temperature at Tromsø University Hospital 13.7 °C (56.7 °F), the lowest survived body temperature recorded in accidental hypothermia at the time (previous: 14.4 °C in a child). Rewarmed on a bypass machine; returned to work in October 1999. Cites Gilbert M. et al., The Lancet 2000; 355(9201): 375–376.",
+   "source": "Wikipedia, Anna Bågenholm https://en.wikipedia.org/wiki/Anna_B%C3%A5genholm (OK-number: 56.7 °F / 13.7 °C, 80 minutes, 1999)"
+  },
+  {
+   "claim": "Stuck in a frozen stream, she found a pocket of air; she had been under the ice for 80 minutes; her heart wasn't beating when rescuers reached her; her temperature was 13.7 °C (56.7 °F) when she reached the operating room; doctors hooked her to a heart-lung machine and very gradually, over several hours, her temperature rose. Mads Gilbert: 'We will not declare her dead until she is warm and dead.' She works at the hospital that saved her.",
+   "source": "ScienceAlert https://www.sciencealert.com/this-woman-survived-the-lowest-body-temperature-ever-recorded"
+  },
+  {
+   "claim": "Hypothermia is a dangerously low body temperature, below 95°F (35°C). Do not assume that someone found lying motionless in the cold is already dead.",
+   "source": "MedlinePlus (NIH), Hypothermia https://medlineplus.gov/ency/article/000038.htm (OK-number: ninety five)"
+  },
+  {
+   "claim": "Severe hypothermia: the person may seem to have no pulse or breathing; get emergency help immediately; perform CPR, even if the person appears dead, and continue until the person responds or medical aid becomes available; some hypothermia victims who appear dead can be successfully resuscitated.",
+   "source": "CDC, Preventing hypothermia and frostbite https://www.cdc.gov/winter-weather/prevention/index.html"
+  }
+ ],
+ "notes": "Answer for the guess: 56.7 °F (13.7 °C). Never say 'lowest ever': Wikipedia says lowest 'at the time', and later child cases are reported lower (Explorersweb snippet, 12.7 °C, not used). Dates: the accident was in May (late-season skiing), so do not call it a winter storm; the script only says 1999. Time 'under the ice about eighty minutes' is in both Wikipedia and ScienceAlert. Wake-up day (10 vs 12 days) and 'fully' vs 'almost fully' recovered disagree between the two sources, so the script says only 'later went back to work' (both agree she works / returned to work). 'Warm and dead' line paraphrases the ScienceAlert quote of Mads Gilbert. The Lancet paper itself (Elsevier/PubMed) did not load; it is cited through Wikipedia. CPR line = CDC/MedlinePlus; no promise that CPR brings anyone back. Hero: skier in red jacket and white helmet, Norwegian ravine. Planned on-screen numbers: '? °F', 95°F, 1999, 80 MIN, 56.7°F / 13.7°C."
+}

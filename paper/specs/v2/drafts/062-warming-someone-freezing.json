@@ -1,0 +1,86 @@
+{
+ "v": 2,
+ "draft": true,
+ "topic": "Someone is shivering, fumbling and confused after hours in the cold. What do you warm first?",
+ "slug": "warming-someone-freezing",
+ "title": "Warming Someone Who's Freezing",
+ "idea": "With hypothermia you warm the center of the body first, chest, neck, head and groin, not with hot water or a heating pad.",
+ "test": {
+  "hook": "A",
+  "engage": "howto_card"
+ },
+ "hook": "Someone's freezing and confused. What do you warm first?",
+ "beats": [
+  {
+   "line": "A hot bath seems obvious, but it's on the don't list.",
+   "see": "The man from the hook stares at a steaming bathtub that slides in; it gets a big red X and a DON'T stamp. Tub on 'hot bath', X on 'don't list'."
+  },
+  {
+   "line": "Save these four steps.",
+   "see": "Four empty step cards stack on the right side, a SAVE bookmark icon pulses. Cards on 'four steps', bookmark on 'Save'."
+  },
+  {
+   "line": "Shivering, fumbling hands, slurred words, sleepy. That can be hypothermia, an emergency.",
+   "see": "Bus shelter on a snowy night: an older man in a grey coat shivers, drops his keys twice, a speech bubble wobbles; four sign icons pop beside him and merge into a red HYPOTHERMIA tag. Icons on 'Shivering', 'fumbling hands', 'slurred words', 'sleepy'; tag on 'hypothermia'."
+  },
+  {
+   "line": "One, get them into a warm room, and call for help.",
+   "see": "Step card 1 WARM ROOM + CALL; a friend (young woman, yellow scarf) walks him into a lit room, a phone icon pulses. Card on 'One', door on 'warm room', phone on 'call for help'."
+  },
+  {
+   "line": "Two, peel off anything wet.",
+   "see": "Step card 2 OFF WITH WET; a dripping jacket flies off to the side and lands in a heap. Card on 'Two', jacket flies on 'peel off'."
+  },
+  {
+   "line": "Three, warm the center first: chest, neck, head and groin.",
+   "see": "Step card 3 CENTER FIRST; a body outline appears, the arms and legs stay blue while a warm orange glow fills the torso, neck and head zones. Card on 'Three', glow starts on 'center first', zones light on 'chest', 'neck', 'head'."
+  },
+  {
+   "line": "Use blankets, or skin to skin under dry layers.",
+   "see": "Dry blankets wrap the man layer by layer; a small hug icon under the blanket glows. Blankets on 'blankets', hug on 'skin to skin'."
+  },
+  {
+   "line": "Four, if they're awake, a warm drink helps. No alcohol.",
+   "see": "Step card 4 WARM DRINK; a mug slides into his hands with steam; a beer bottle tries to slide in and gets an X. Card on 'Four', mug on 'warm drink', X on 'No alcohol'."
+  },
+  {
+   "line": "And skip hot water, heating pads and heat lamps on their skin.",
+   "see": "Three icons (hot tap, heating pad, heat lamp) pop up and each gets a red X in turn. X's on 'hot water', 'heating pads', 'heat lamps'."
+  },
+  {
+   "line": "It can even happen above forty degrees, if someone gets wet.",
+   "see": "Back outside: a thermometer reads 40°F with rain falling on a jogger; a drip of water turns into a blue chill wave. Thermometer on 'forty degrees', rain on 'gets wet'."
+  }
+ ],
+ "end": {
+  "line": "Someone's freezing and confused? Warm the center first. Comment the step you'd have skipped.",
+  "see": "Back to the bus shelter from the hook, the man shivering; the body-outline torso glows orange over him, all four step cards tick; a COMMENT stamp. Shelter on 'freezing', glow on 'center first', stamp on 'Comment', last frame = hook frame."
+ },
+ "description": "Someone's freezing and confused. What do you warm first? Four steps from the CDC and MedlinePlus. Save this for winter.",
+ "tags": [
+  "#hypothermia",
+  "#winter",
+  "#firstaid",
+  "#survival",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Hypothermia warning signs in adults: shivering, exhaustion or feeling very tired, confusion, fumbling hands, memory loss, slurred speech, drowsiness. Hypothermia is a medical emergency.",
+   "source": "CDC, Preventing hypothermia and frostbite (Winter weather) https://www.cdc.gov/winter-weather/prevention/index.html"
+  },
+  {
+   "claim": "If you cannot get medical help right away: move the person to a warm room or shelter; remove any wet clothing; warm the center of the person's body (chest, neck, head and groin); skin-to-skin contact under loose, dry layers of blankets, clothing, towels or sheets; warm drinks can help increase body temperature, but do not give alcoholic drinks; do not try to give beverages to an unconscious person.",
+   "source": "CDC https://www.cdc.gov/winter-weather/prevention/index.html"
+  },
+  {
+   "claim": "Hypothermia can occur even at cool temperatures (above 40°F) if a person becomes chilled from rain, sweat, or submersion in cold water.",
+   "source": "CDC https://www.cdc.gov/winter-weather/prevention/index.html (OK-number: forty degrees F)"
+  },
+  {
+   "claim": "Do not use direct heat (such as hot water, a heating pad, or a heat lamp) to warm the person. Do not give the person alcohol. Take the person inside and cover with warm blankets; remove wet clothes; if necessary, use your own body heat to aid the warming; stay with the person until medical help arrives.",
+   "source": "MedlinePlus (NIH), Hypothermia https://medlineplus.gov/ency/article/000038.htm"
+  }
+ ],
+ "notes": "The hook's answer is CDC's 'warm the center of the person's body' (chest, neck, head, groin). 'Hot bath on the don't list' = MedlinePlus 'Do not use direct heat (such as hot water...)'. CDC also allows an electric blanket for the core, while MedlinePlus forbids a heating pad; to avoid a confusing contradiction the script says only blankets or skin to skin. 'Call for help' = CDC 'get medical attention' / MedlinePlus 'stay until medical help arrives'. The drink step says 'if they're awake' (CDC: no drinks for an unconscious person). Severe hypothermia / CPR is in 064, left out here. Not frostbite (058). Hero: older man in a grey coat, friend in a yellow scarf, snowy bus shelter. Planned on-screen numbers: 40°F."
+}

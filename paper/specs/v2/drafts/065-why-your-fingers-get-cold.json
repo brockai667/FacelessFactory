@@ -1,0 +1,78 @@
+{
+ "v": 2,
+ "draft": true,
+ "topic": "Why do your fingers get cold before the rest of you? Press your nail and watch your blood come back.",
+ "slug": "why-your-fingers-get-cold",
+ "title": "Why Your Fingers Freeze First",
+ "idea": "In the cold, your body narrows the blood vessels in your hands and feet on purpose, so warm blood stays around your core and your heart.",
+ "test": {
+  "hook": "A",
+  "engage": "do_with_me"
+ },
+ "hook": "Why do your fingers get cold first?",
+ "beats": [
+  {
+   "line": "Try this with me. Gently press your thumbnail until it turns white.",
+   "see": "Kitchen by a frosty window at morning, a hand (dark skin, teal knitted sleeve) fills the screen; the index finger presses the thumbnail and the pink nail bed fades to white. DO WITH ME stamp on 'Try this', fade on 'turns white'."
+  },
+  {
+   "line": "Now let go and watch. Doctors use this exact test.",
+   "see": "The finger lifts; the camera pushes in on the white nail; a small doctor's clipboard icon slides in at the corner. Lift on 'let go', push-in on 'watch', clipboard on 'Doctors'."
+  },
+  {
+   "line": "Pink again? That's blood flowing back into your fingertip.",
+   "see": "Cut-away of the fingertip: tiny red vessels under the nail refill from the base to the tip and the nail turns pink. Refill on 'blood flowing back', pink on 'fingertip'."
+  },
+  {
+   "line": "It checks blood flow to your hands and feet, farthest from your heart.",
+   "see": "Full body outline: a heart pulses in the chest, long arrows run out to the hands and feet, which sit at the far ends. Arrows on 'hands and feet', heart pulse on 'farthest from your heart'."
+  },
+  {
+   "line": "Now touch your fingertips to your cheek. Colder?",
+   "see": "The hand rises and fingertips touch the cheek of a smiling face; a small blue thermometer pops on the fingers and an orange one on the cheek. Touch on 'cheek', thermometers on 'Colder?'."
+  },
+  {
+   "line": "In the cold, blood vessels in your hands and feet narrow on purpose.",
+   "see": "Outside the window snow starts; inside the body outline the vessels in the hands and feet squeeze thin like pinched hoses. Snow on 'In the cold', squeeze on 'narrow on purpose'."
+  },
+  {
+   "line": "More blood stays around your core, to keep your heart and organs warm.",
+   "see": "Red dots stream back from the hands and pool in the torso; the chest glows warm orange around a shield over the heart. Stream on 'More blood', glow on 'core', shield on 'heart and organs'."
+  },
+  {
+   "line": "So your fingers get less warm blood, and cool first.",
+   "see": "The fingertips on the outline shift from orange to blue, first the tips, then the hands. Shift on 'less warm blood', tips blue on 'cool first'."
+  },
+  {
+   "line": "Shivering is another way your body makes heat.",
+   "see": "The whole outline buzzes with small shake lines and little heat sparks pop off the muscles. Shake on 'Shivering', sparks on 'make heat'."
+  }
+ ],
+ "end": {
+  "line": "So why do fingers get cold first? To guard your core. Comment cold or warm hands.",
+  "see": "Back to the hand by the frosty window from the hook, the thumbnail pink again; a COLD or WARM? stamp with two small hand icons. Hand on 'fingers', shield flash on 'guard your core', stamp on 'Comment', last frame = hook frame."
+ },
+ "description": "Why do your fingers get cold first? Press your thumbnail with me, then see what your blood vessels do in the cold.",
+ "tags": [
+  "#humanbody",
+  "#winter",
+  "#trythis",
+  "#cold",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Capillary nail refill test: pressure is applied to the nail bed until it turns white; once pressure is removed, the time for the color to return is measured. It shows how well blood flows to the hands and feet, the parts of the body farthest from the heart.",
+   "source": "MedlinePlus (NIH), Capillary nail refill test https://medlineplus.gov/ency/article/003394.htm"
+  },
+  {
+   "claim": "\"Blood vessels in your hands and feet constrict as a normal, healthy response to cold.\" \"This process preserves your core temperature and protects vital organs, like your heart.\"",
+   "source": "Cleveland Clinic Health Essentials, Why are my hands and feet always cold https://health.clevelandclinic.org/why-are-my-hands-and-feet-always-cold-and-should-i-worry"
+  },
+  {
+   "claim": "\"When air temperatures drop, blood vessels constrict to prevent heat loss and to keep more blood around the body's core.\" \"Blood is moving away from the periphery to this area, which is why fingers and toes get cold.\" \"Shivering is another way to generate heat.\"",
+   "source": "American Heart Association News, What cold weather does to the body (3 Jan 2025) https://www.heart.org/en/news/2025/01/03/what-cold-weather-does-to-the-body-and-how-to-protect-yourself-this-winter"
+  }
+ ],
+ "notes": "Do-with-me is 100 % safe: gently press your own thumbnail with a finger, let go, then touch fingertips to your cheek. No squeezing hard, nothing cold or hot applied, no breath holding. 'Colder?' is a question, not a claim; no temperature numbers. The MedlinePlus normal value (pink back in under 2 seconds) and its list of causes of slow refill (dehydration, hypothermia, low blood pressure, PVD, shock) are deliberately NOT used: a viewer with cold hands in a cold room could think something is wrong. No Raynaud's talk (Cleveland Clinic: exaggerated version of this response) and no 'see a doctor' scare. 'Another way your body makes heat' = AHA 'another way to generate heat'; no claim about which response comes first. Not the heartbeat video (056) or frostbite (058). Hero: hand with dark skin and teal knitted sleeve, kitchen with frosty window. No on-screen numbers."
+}
