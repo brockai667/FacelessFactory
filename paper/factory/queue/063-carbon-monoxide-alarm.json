@@ -1,0 +1,444 @@
+{
+ "v": 2,
+ "topic": "Your carbon monoxide alarm goes off on a winter night. Get out, or find the leak first?",
+ "slug": "carbon-monoxide-alarm",
+ "title": "Your Carbon Monoxide Alarm Screams",
+ "idea": "When a carbon monoxide alarm sounds, get everyone outside first and call for help from there; you can't sense the gas, so hunting for the leak keeps you breathing it.",
+ "test": {
+  "hook": "B",
+  "engage": "choice_ab"
+ },
+ "hook": "Your carbon monoxide alarm is screaming. A or B?",
+ "hook_mode": "B",
+ "banner": [
+  "CO ALARM",
+  "SCREAMING"
+ ],
+ "env": "field",
+ "scene": "meadow",
+ "mood_music": "tense",
+ "face0": "worried",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "dark",
+  "outfit": "tshirt",
+  "hairStyle": "bald",
+  "glasses": true,
+  "suit": "#2f6fb5",
+  "suitDark": "#24528a",
+  "pants": "#4a4f5c",
+  "pantsDark": "#363a44",
+  "patch": "#f2c94c"
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "cmhall",
+   "at": "@0.0"
+  },
+  {
+   "r": "cmopen",
+   "at": "@0.0"
+  },
+  {
+   "r": "cmhall",
+   "arg": "siren",
+   "at": "@0.1"
+  },
+  {
+   "r": "cmhall",
+   "arg": "jolt",
+   "at": "screaming"
+  },
+  {
+   "r": "cmopen",
+   "arg": "A",
+   "at": "A"
+  },
+  {
+   "r": "cmopen",
+   "arg": "B",
+   "at": "B"
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "A, get out now. B, find the leak.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "choice",
+       "arg": "A",
+       "at": "@0.0",
+       "o": {
+        "text": "<span style=\"font-size:56px\">GET OUT NOW</span>"
+       }
+      },
+      {
+       "r": "choice",
+       "arg": "B",
+       "at": "@0.12",
+       "o": {
+        "text": "<span style=\"font-size:56px\">FIND THE LEAK</span>"
+       }
+      },
+      {
+       "r": "pick",
+       "arg": "A",
+       "at": "get"
+      },
+      {
+       "r": "cmhall",
+       "arg": "door",
+       "at": "out"
+      },
+      {
+       "r": "pick",
+       "arg": "B",
+       "at": "B"
+      },
+      {
+       "r": "cmhall",
+       "arg": "leak",
+       "at": "leak"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "B feels smart, but this gas can mess with your judgment before you notice.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "pick",
+       "arg": "B",
+       "at": "B"
+      },
+      {
+       "r": "cmhero",
+       "arg": "torch",
+       "at": "B"
+      },
+      {
+       "r": "cmtease",
+       "arg": 0.9,
+       "at": "smart"
+      },
+      {
+       "r": "cmhaze",
+       "at": "gas"
+      },
+      {
+       "r": "cmhaze",
+       "arg": "head",
+       "at": "judgment"
+      },
+      {
+       "r": "cmhaze",
+       "arg": "tri",
+       "at": "notice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "You can't see it, smell it or taste it.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "choice",
+       "arg": "small",
+       "at": "@0.0"
+      },
+      {
+       "r": "cmsense",
+       "arg": "see",
+       "at": "see"
+      },
+      {
+       "r": "cmsense",
+       "arg": "smell",
+       "at": "smell"
+      },
+      {
+       "r": "cmsense",
+       "arg": "taste",
+       "at": "taste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Early on, it feels like the flu, without the fever.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "cmsense",
+       "at": "Early"
+      },
+      {
+       "r": "pain",
+       "at": "feels"
+      },
+      {
+       "r": "cmflu",
+       "at": "flu"
+      },
+      {
+       "r": "cmflu",
+       "arg": "fever",
+       "at": "fever"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "The answer is A. Get everyone out into fresh air, then call nine one one from outside.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "cmhaze,cmflu,cmtorch,face",
+       "at": "The"
+      },
+      {
+       "r": "choice",
+       "arg": "big",
+       "at": "answer"
+      },
+      {
+       "r": "pick",
+       "arg": "A",
+       "at": "A",
+       "o": {
+        "mark": "ok"
+       }
+      },
+      {
+       "r": "pick",
+       "arg": "B",
+       "at": "everyone",
+       "o": {
+        "mark": "x"
+       }
+      },
+      {
+       "r": "cmout",
+       "at": "out"
+      },
+      {
+       "r": "cmout",
+       "arg": "phone",
+       "at": "nine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Don't go back in for pets or stuff, and don't wait for symptoms.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "cmphone",
+       "at": "Don't"
+      },
+      {
+       "r": "choice",
+       "arg": "small",
+       "at": "@0.0"
+      },
+      {
+       "r": "cmno",
+       "arg": "door",
+       "at": "back"
+      },
+      {
+       "r": "cmno",
+       "arg": "pets",
+       "at": "pets"
+      },
+      {
+       "r": "cmno",
+       "arg": "wait",
+       "at": "wait"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Stay out until responders say it's safe.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "cmno",
+       "at": "Stay"
+      },
+      {
+       "r": "shiver",
+       "arg": 1.0,
+       "at": "Stay"
+      },
+      {
+       "r": "cmsafe",
+       "at": "responders"
+      },
+      {
+       "r": "thumbs_up",
+       "at": "say"
+      },
+      {
+       "r": "cmsafe",
+       "arg": "ok",
+       "at": "safe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Asleep, people can die from it before any symptoms, so keep alarms outside sleeping areas.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "cmsafe,face",
+       "at": "Asleep"
+      },
+      {
+       "r": "cmhouse",
+       "at": "Asleep"
+      },
+      {
+       "r": "cmhouse",
+       "arg": "haze",
+       "at": "die"
+      },
+      {
+       "r": "cmhouse",
+       "arg": "alarms",
+       "at": "alarms"
+      },
+      {
+       "r": "cmhouse",
+       "arg": "ok",
+       "at": "sleeping"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Your carbon monoxide alarm is screaming. Comment A or B, then check yours tonight.",
+  "do": [
+   {
+    "r": "clear",
+    "arg": "cmhouse,cmsafe,cmno,cmout,cmphone,face,look",
+    "at": "Your"
+   },
+   {
+    "r": "choice",
+    "arg": "big",
+    "at": "Your"
+   },
+   {
+    "r": "cmhall",
+    "arg": "blare",
+    "at": "screaming"
+   },
+   {
+    "r": "pick",
+    "arg": "A",
+    "at": "A"
+   },
+   {
+    "r": "stamp",
+    "arg": "COMMENT|A OR B",
+    "at": "Comment",
+    "o": {
+     "y": 1030,
+     "hold": 1.5,
+     "size": 84
+    }
+   },
+   {
+    "r": "cmhall",
+    "arg": "test",
+    "at": "check"
+   }
+  ]
+ },
+ "description": "Your carbon monoxide alarm is screaming. A: get out now, or B: open windows and find the leak? Comment A or B.",
+ "tags": [
+  "#carbonmonoxide",
+  "#winter",
+  "#homesafety",
+  "#survival",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "If a CO alarm sounds: get everyone outside into fresh air immediately; call 911 from outside, account for everyone, and stay out until emergency responders say it is safe to return; do not go back inside to look for people, pets, or belongings; do not wait for symptoms.",
+   "source": "Oregon State Fire Marshal, Carbon monoxide https://www.oregon.gov/osfm/education/Pages/carbon-monoxide.aspx"
+  },
+  {
+   "claim": "Carbon monoxide is a poisonous gas you cannot see, smell, or taste. Carbon monoxide poisoning can resemble the flu, often without a fever. Exposure can also impair judgment, so people may not realize they are in danger.",
+   "source": "Oregon State Fire Marshal https://www.oregon.gov/osfm/education/Pages/carbon-monoxide.aspx"
+  },
+  {
+   "claim": "Carbon monoxide is a deadly, colorless, odorless, poisonous gas; initial symptoms of low to moderate CO poisoning are similar to the flu (but without the fever). If the alarm sounds, move outside to fresh air, call 911, and do not go back inside until emergency responders say it is safe. Install CO alarms on every level of the home and outside sleeping areas.",
+   "source": "US CPSC, Carbon Monoxide Questions and Answers https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers"
+  },
+  {
+   "claim": "People who are sleeping, drunk, or under the influence of other substances can die from CO poisoning before they have symptoms.",
+   "source": "CDC, About carbon monoxide poisoning https://www.cdc.gov/carbon-monoxide/about/index.html"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 0,
+ "factcheck": {
+  "date": "2026-12-26",
+  "ok": true,
+  "by": "claude",
+  "note": "All claims from FACTS-batch-061-065.md (063, OK list). Get everyone outside into fresh air, call 911 from outside, stay out until responders say it is safe, do not go back inside for pets or belongings, do not wait for symptoms (Oregon OSFM; CPSC). Cannot see, smell or taste it (OSFM). Like the flu without the fever (CPSC; OSFM 'often without a fever'). Can impair judgment so people may not realize they are in danger = 'mess with your judgment before you notice', does not reveal which pick (OSFM). Sleeping people can die before symptoms (CDC). CO alarms outside sleeping areas and on every level (CPSC; picture shows alarms outside bedrooms and one downstairs). No death counts, no minutes, no claim that open windows make it safe. Only on-screen number: 911. Correct card A GET OUT NOW."
+ }
+}
