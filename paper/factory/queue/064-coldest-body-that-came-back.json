@@ -1,0 +1,508 @@
+{
+ "v": 2,
+ "topic": "How cold can a human body get and still be brought back? The skier who survived a body temperature of 56.7 °F.",
+ "slug": "coldest-body-that-came-back",
+ "title": "The Coldest Body That Came Back",
+ "idea": "A skier trapped under ice survived a body temperature of 56.7 °F after her heart stopped, which is why a frozen person who seems dead still gets CPR and help.",
+ "test": {
+  "hook": "A",
+  "engage": "guess_number"
+ },
+ "hook": "How cold can a human body get, and still come back?",
+ "banner": [
+  "THE COLDEST BODY",
+  "THAT CAME BACK"
+ ],
+ "env": "room",
+ "scene": "couch",
+ "mood_music": "wonder",
+ "face0": "smile",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "tan",
+  "outfit": "hoodie",
+  "hairStyle": "cap",
+  "capColor": "#f4f4f2",
+  "suit": "#d23b34",
+  "suitDark": "#a52a25"
+ },
+ "cta": false,
+ "hook_do": [
+  {
+   "r": "zrav",
+   "at": "@0.0"
+  },
+  {
+   "r": "ztherm",
+   "at": "@0.0"
+  },
+  {
+   "r": "zrav",
+   "arg": "gust",
+   "at": "@0.2"
+  },
+  {
+   "r": "ztherm",
+   "arg": "frost",
+   "at": "human"
+  },
+  {
+   "r": "zrav",
+   "arg": "gust",
+   "at": "get"
+  },
+  {
+   "r": "ztherm",
+   "arg": "frost",
+   "at": "back"
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Guess how cold her body got, and she still survived.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "ztherm",
+       "arg": "pulse",
+       "at": "Guess"
+      },
+      {
+       "r": "ztherm",
+       "arg": "scan",
+       "at": "how"
+      },
+      {
+       "r": "zrav",
+       "arg": "cam",
+       "at": "how",
+       "o": {
+        "s": 1.2,
+        "x": 560,
+        "y": 880,
+        "d": 0.4
+       }
+      },
+      {
+       "r": "ztherm",
+       "arg": "frost",
+       "at": "body"
+      },
+      {
+       "r": "zface",
+       "arg": "worried",
+       "at": "still",
+       "o": {
+        "look": [
+         12,
+         -4
+        ]
+       }
+      },
+      {
+       "r": "zrav",
+       "arg": "cam",
+       "at": "survived",
+       "o": {
+        "s": 1.06,
+        "x": 528,
+        "y": 980,
+        "d": 0.3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Her heart had stopped, and doctors didn't give up.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "zmon",
+       "at": "Her"
+      },
+      {
+       "r": "zmon",
+       "arg": "flat",
+       "at": "stopped"
+      },
+      {
+       "r": "zface",
+       "arg": "shocked",
+       "at": "stopped",
+       "o": {
+        "look": [
+         0,
+         8
+        ]
+       }
+      },
+      {
+       "r": "zrav",
+       "arg": "cam",
+       "at": "and",
+       "o": {
+        "s": 1.16,
+        "x": 540,
+        "y": 860,
+        "d": 0.35
+       }
+      },
+      {
+       "r": "zmon",
+       "arg": "team",
+       "at": "doctors"
+      },
+      {
+       "r": "zrav",
+       "arg": "cam",
+       "at": "up",
+       "o": {
+        "s": 1.06,
+        "x": 528,
+        "y": 980,
+        "d": 0.25
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Hint: hypothermia starts below ninety five degrees Fahrenheit.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "zmon,face,zlook",
+       "at": "Hint"
+      },
+      {
+       "r": "zrav",
+       "arg": "gust",
+       "at": "Hint",
+       "o": {
+        "big": false
+       }
+      },
+      {
+       "r": "ztherm",
+       "arg": "band",
+       "at": "hypothermia"
+      },
+      {
+       "r": "shiver",
+       "arg": 1.3,
+       "at": "starts"
+      },
+      {
+       "r": "ztherm",
+       "arg": "mark95",
+       "at": "ninety"
+      },
+      {
+       "r": "ztherm",
+       "arg": "pulse",
+       "at": "Fahrenheit",
+       "o": {
+        "s": 1.12
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "In nineteen ninety nine, skier Anna Bagenholm fell into a frozen stream in Norway.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "zstream",
+       "at": "In"
+      },
+      {
+       "r": "zstream",
+       "arg": "pin",
+       "at": "nineteen"
+      },
+      {
+       "r": "zstream",
+       "arg": "ski",
+       "at": "skier"
+      },
+      {
+       "r": "zstream",
+       "arg": "fall",
+       "at": "fell"
+      },
+      {
+       "r": "zstream",
+       "arg": "pin",
+       "at": "Norway"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "She was trapped under the ice for about eighty minutes.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "zrav",
+       "arg": "jolt",
+       "at": "She",
+       "o": {
+        "amp": 6
+       }
+      },
+      {
+       "r": "zstream",
+       "arg": "under",
+       "at": "trapped"
+      },
+      {
+       "r": "zstream",
+       "arg": "pull",
+       "at": "ice"
+      },
+      {
+       "r": "zstream",
+       "arg": "clock",
+       "at": "about",
+       "o": {
+        "dur": 0.7
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "At the hospital, her body was fifty six point seven degrees, about fourteen Celsius.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "zstream",
+       "at": "At"
+      },
+      {
+       "r": "zhosp",
+       "at": "hospital"
+      },
+      {
+       "r": "ztherm",
+       "arg": "answer",
+       "at": "fifty"
+      },
+      {
+       "r": "stamp",
+       "arg": "56.7°F",
+       "at": "degrees",
+       "o": {
+        "y": 205,
+        "size": 110,
+        "hold": 1.0
+       }
+      },
+      {
+       "r": "ztherm",
+       "arg": "c",
+       "at": "fourteen"
+      },
+      {
+       "r": "zrav",
+       "arg": "jolt",
+       "at": "Celsius",
+       "o": {
+        "amp": 6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Doctors slowly rewarmed her, refusing to call her dead until warm and dead.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "zhosp",
+       "arg": "tubes",
+       "at": "slowly",
+       "o": {
+        "dur": 2.4
+       }
+      },
+      {
+       "r": "ztherm",
+       "arg": "rise",
+       "at": "rewarmed",
+       "o": {
+        "dur": 2.9,
+        "to": 72
+       }
+      },
+      {
+       "r": "zhosp",
+       "arg": "quote",
+       "at": "until"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Her heart started again, and she later went back to work.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "zrav",
+       "arg": "jolt",
+       "at": "heart",
+       "o": {
+        "amp": 6
+       }
+      },
+      {
+       "r": "zhosp",
+       "arg": "beat",
+       "at": "started"
+      },
+      {
+       "r": "zhosp",
+       "arg": "work",
+       "at": "went"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "So if a frozen person seems dead, get help and start CPR.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "clear",
+       "arg": "zhosp",
+       "at": "So"
+      },
+      {
+       "r": "zcpr",
+       "at": "frozen"
+      },
+      {
+       "r": "zcpr",
+       "arg": "phone",
+       "at": "help"
+      },
+      {
+       "r": "zcpr",
+       "arg": "cpr",
+       "at": "start"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Comment your guess. How cold can a body get, and still come back?",
+  "do": [
+   {
+    "r": "clear",
+    "arg": "zcpr,zans,zband,face,zlook",
+    "at": "Comment"
+   },
+   {
+    "r": "stamp",
+    "arg": "COMMENT|YOUR GUESS",
+    "at": "Comment",
+    "o": {
+     "y": 90,
+     "size": 74,
+     "hold": 1.4
+    }
+   },
+   {
+    "r": "ztherm",
+    "arg": "pulse",
+    "at": "How"
+   },
+   {
+    "r": "ztherm",
+    "arg": "frost",
+    "at": "body"
+   }
+  ]
+ },
+ "description": "How cold can a human body get and still come back? Guess the number before the answer, then comment how close you were.",
+ "tags": [
+  "#hypothermia",
+  "#humanbody",
+  "#survival",
+  "#winter",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Anna Bågenholm, skiing near Narvik, Norway (20 May 1999), had been in the water for 80 minutes when rescued; circulatory arrest after 40 minutes; body temperature at Tromsø University Hospital 13.7 °C (56.7 °F), the lowest survived body temperature recorded in accidental hypothermia at the time (previous: 14.4 °C in a child). Rewarmed on a bypass machine; returned to work in October 1999. Cites Gilbert M. et al., The Lancet 2000; 355(9201): 375–376.",
+   "source": "Wikipedia, Anna Bågenholm https://en.wikipedia.org/wiki/Anna_B%C3%A5genholm (OK-number: 56.7 °F / 13.7 °C, 80 minutes, 1999)"
+  },
+  {
+   "claim": "Stuck in a frozen stream, she found a pocket of air; she had been under the ice for 80 minutes; her heart wasn't beating when rescuers reached her; her temperature was 13.7 °C (56.7 °F) when she reached the operating room; doctors hooked her to a heart-lung machine and very gradually, over several hours, her temperature rose. Mads Gilbert: 'We will not declare her dead until she is warm and dead.' She works at the hospital that saved her.",
+   "source": "ScienceAlert https://www.sciencealert.com/this-woman-survived-the-lowest-body-temperature-ever-recorded"
+  },
+  {
+   "claim": "Hypothermia is a dangerously low body temperature, below 95°F (35°C). Do not assume that someone found lying motionless in the cold is already dead.",
+   "source": "MedlinePlus (NIH), Hypothermia https://medlineplus.gov/ency/article/000038.htm (OK-number: ninety five)"
+  },
+  {
+   "claim": "Severe hypothermia: the person may seem to have no pulse or breathing; get emergency help immediately; perform CPR, even if the person appears dead, and continue until the person responds or medical aid becomes available; some hypothermia victims who appear dead can be successfully resuscitated.",
+   "source": "CDC, Preventing hypothermia and frostbite https://www.cdc.gov/winter-weather/prevention/index.html"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 1,
+ "factcheck": {
+  "date": "2026-12-26",
+  "ok": true,
+  "by": "claude",
+  "note": "All claims from FACTS-batch-061-065.md (064, OK list). Wikipedia (Anna Bågenholm, cites Gilbert et al., Lancet 2000): 1999, Norway, 80 minutes in the water, 13.7 °C (56.7 °F) on arrival, rewarmed on a bypass machine, returned to work. ScienceAlert: under the ice for 80 minutes, air pocket, heart wasn't beating when rescuers reached her, heart-lung machine, temperature rose very gradually; quote card shows only the verbatim part '…until she is warm and dead.' of Mads Gilbert's line. MedlinePlus: hypothermia below 95°F; do not assume someone motionless in the cold is dead (card DON'T ASSUME). CDC: get emergency help, CPR even if the person appears dead. Never called a record or 'lowest ever' (Wikipedia: lowest at the time). 'about fourteen Celsius' = 13.7 °C rounded; on screen exact 13.7°C. On-screen numbers: ?°F, 95°F, 1999, 80 MIN, 56.7°F, 13.7°C; thermometer ticks unlabeled, rewarming arrow has no number. No wake-up day, no 'fully recovered', no promise that CPR brings anyone back."
+ }
+}
