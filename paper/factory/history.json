@@ -1,21 +1,6 @@
 [
  {
   "format": "countdown",
-  "chrome": "sticky",
-  "trans": "circle",
-  "pres": "full",
-  "cam": "dynamic",
-  "hair": "curly",
-  "skin": "brown",
-  "palette": "p4",
-  "cta": "FOLLOW FOR MORE",
-  "species": "human",
-  "slug": "salad-lunch-swap",
-  "topic": "What happens if you replace lunch with a salad?",
-  "env": "room"
- },
- {
-  "format": "countdown",
   "chrome": "bubble",
   "trans": "tear",
   "pres": "card",
@@ -472,5 +457,21 @@
   "slug": "your-heart-never-stops",
   "topic": "Find your own pulse and count it, then see how far your heart pushes blood every day.",
   "env": "room"
+ },
+ {
+  "format": "timeline",
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic",
+  "hair": "curly",
+  "skin": "dark",
+  "palette": "p0",
+  "cta": "FOLLOW FOR MORE",
+  "species": "human",
+  "v": 2,
+  "slug": "stranded-in-a-snowstorm",
+  "topic": "Your car is stuck in a snowstorm. What keeps you alive until help comes?",
+  "env": "field"
  }
 ]
