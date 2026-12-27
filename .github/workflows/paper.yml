@@ -15,8 +15,8 @@ on:
       slot:
         description: "Hodina zverejnenia (Bratislava), napr. 22 = dnes o 22:00"
         default: "11"
-  schedule:                          # 20:41 UTC večer vopred (cron mešká 4-6 h) -> video v TikTok appke do 10:00 SK; YT/IG ostáva slot 11:00 (BUFFER_SLOT_HOURS)
-    - cron: "41 20 * * *"
+  schedule:                          # DEŇ DOPREDU (user 27. 12.): 10:41 UTC = až po dnešnom slote 11:00 SK -> diel na zajtra; aj pri meškaní cronu (do 6 h) je v appke dávno pred nočným nahrávaním o 4:00
+    - cron: "41 10 * * *"
 
 permissions:
   contents: write                    # stav fabriky (fronta -> done, history.json), pushed.json, release s videom
