@@ -11,6 +11,8 @@ Ten isty subor je vo vsetkych fabrikach; lisi sa len nove/kanal.json. Bezi v Git
 
 Poradie krokov je umyselne: najprv telefon (ten Buffer nepotrebuje), potom Buffer. Prepadnuty token (90 dni) tak
 zastavi len YouTube a Instagram a beh je cerveny. Prazdna zasoba = nevyjde nic (stary format sa nikdy neprimiesa).
+YouTube: Buffer ma pre vsetkych spolocny denny strop, vynuluje sa o 9:00 (polnoc v Kalifornii). Preto vychadza hned po
+9:00, spusta sa viac behov denne a co strop odmietne, dalsi beh doplni sam (28. 12. 2026 stal cely YouTube).
 Videa sa nikde nemazu. Token sa nikdy nevypisuje."""
 import argparse
 import datetime as dt
@@ -32,6 +34,7 @@ API = "https://api.buffer.com"
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 KANAL = json.loads((TU / "kanal.json").read_text(encoding="utf-8"))
 MIN_ZASOBA = 3                      # pri tolkych a menej hotovych videach varovanie
+STROP = "maximum number of posts"    # hlaska Buffera pri dennom strope: nie je to chyba videa, skusa sa znova
 
 
 def tz():
@@ -191,20 +194,56 @@ def naplanuj(sluzba, url, titulok, popis, due):
     return res["post"]["id"]
 
 
-def do_buffera(z, url, titulok, popis, due):
-    """Naplanuje chybajuce siete videa z (zaznam vo vydane). Vrati True, ak uz nic nechyba."""
-    z["pokusy"] = z.get("pokusy", 0) + 1
-    for s in KANAL["kanaly"]:
-        if s in z["sluzby"]:
+def chyba_siete(z):
+    return [s for s in KANAL["kanaly"] if s not in z["sluzby"]]
+
+
+def do_buffera(z, due):
+    """Naplanuje chybajuce siete videa z (zaznam vo vydane). Vrati False len pri skutocnej chybe, nie pri dennom strope."""
+    ok = True
+    for s in chyba_siete(z):
+        if z["pokusy"].get(s, 0) >= 3:
             continue
         try:
-            z["sluzby"][s] = naplanuj(s, url, titulok, popis, due)
+            z["sluzby"][s] = naplanuj(s, z["video"], z["titulok"], z["popis"], due)
             z.get("chyby", {}).pop(s, None)
             print(f"  [{s}] naplanovane {due:%d. %m. %H:%M}")
         except Exception as e:
             z.setdefault("chyby", {})[s] = str(e)[:200]
+            if STROP in str(e):
+                varuj(f"{KANAL['meno']}: {s} ma denny strop Buffera, {z['slug']} doplni dalsi beh")
+                continue
+            z["pokusy"][s] = z["pokusy"].get(s, 0) + 1
+            ok = False
             print(f"  [{s}] CHYBA: {str(e)[:200]}")
-    return all(s in z["sluzby"] for s in KANAL["kanaly"])
+    return ok
+
+
+def prispevky(stav, pocet=50):
+    """Prispevky organizacie v danom stave (scheduled, sending, error, sent), najnovsie prve."""
+    org = gql("query{account{organizations{id name}}}")["account"]["organizations"][0]["id"]
+    q = ('query($o:OrganizationId!,$s:[PostStatus!],$n:Int){posts(first:$n, input:{organizationId:$o, filter:{status:$s}, '
+         'sort:[{field:dueAt,direction:desc}]}){edges{node{id status dueAt channelId text error{message}}}}}')
+    return [e["node"] for e in (gql(q, {"o": org, "s": [stav], "n": pocet}).get("posts") or {}).get("edges") or []]
+
+
+def vrat_zlyhane(st):
+    """Buffer prispevok prijal, ale siet ho v case zverejnenia odmietla (stav error): zaznam ide spat medzi chybajuce."""
+    if not any(z["sluzby"] for z in st["vydane"][-7:]):
+        return
+    try:
+        zle = {p["id"]: (p.get("error") or {}).get("message") or "neznama chyba" for p in prispevky("error")}
+    except Exception as e:
+        print("  stav prispevkov sa nepodarilo precitat:", str(e)[:200])
+        return
+    for z in st["vydane"][-7:]:
+        for s, pid in list(z["sluzby"].items()):
+            if pid in zle:
+                z["sluzby"].pop(s)
+                z.setdefault("chyby", {})[s] = zle[pid][:200]
+                if "limit" not in zle[pid].lower():      # strop sa skusa stale, skutocna chyba najviac 3x
+                    z["pokusy"][s] = z["pokusy"].get(s, 0) + 1
+                varuj(f"{KANAL['meno']}: {z['slug']} na {s} zlyhal pri zverejneni: {zle[pid][:160]}")
 
 
 # ------------------------------------------------------------------ rezimy
@@ -214,7 +253,7 @@ def cielovy_den(now):
 
 
 def termin(den, hodina, now):
-    due = dt.datetime.combine(den, dt.time(hodina, random.randint(2, 27)), tzinfo=tz())
+    due = dt.datetime.combine(den, dt.time(hodina, random.randint(6, 40)), tzinfo=tz())
     return due if due >= now + dt.timedelta(minutes=30) else now + dt.timedelta(minutes=40)
 
 
@@ -238,11 +277,11 @@ def video(st, hodina):
         else:
             url = telefon_drop(slug, mp4, txt, jpg)
     z = {"slug": slug, "den": den.isoformat(), "due": due.isoformat(timespec="seconds"), "titulok": titulok, "popis": popis,
-         "video": url, "sluzby": {}, "pokusy": 0}
+         "video": url, "sluzby": {}, "chyby": {}, "pokusy": {}}
     st["fronta"].pop(0)
     st["vydane"].append(z)
     uloz(STAV, st)                       # telefon uz video ma; keby Buffer spadol, nevyda sa druhykrat
-    ok = do_buffera(z, url, titulok, popis, due)
+    ok = do_buffera(z, due)
     if KANAL["telefon"] == "stav":
         p = KOREN / "state.json"
         s = nacitaj(p)
@@ -255,16 +294,19 @@ def video(st, hodina):
 
 
 def doplnit(st):
-    """Siete, ktore zlyhali: dalsi pokus 3 hodiny po dnesnom videu, najviac 3 pokusy na video."""
-    now, ok = teraz(), True
+    """Siete, ktore nevysli (denny strop Buffera, chyba pri zverejneni): co najskor znova, najdlhsie tyzden spatne."""
+    now, ok, n = teraz(), True, 0
+    vrat_zlyhane(st)
     for z in st["vydane"][-7:]:
-        if all(s in z["sluzby"] for s in KANAL["kanaly"]) or z.get("pokusy", 0) >= 3:
+        if not chyba_siete(z):
             continue
-        stary = dt.datetime.fromisoformat(z["due"])
-        due = stary if stary >= now + dt.timedelta(minutes=30) else \
-            termin(cielovy_den(now), min(21, KANAL["hodina"] + 3), now)
-        print(f"doplnam {z['slug']}")
-        ok &= do_buffera(z, z["video"], z["titulok"], z["popis"], due)
+        due = dt.datetime.fromisoformat(z["due"])
+        if due < now + dt.timedelta(minutes=30):     # uz malo vyjst: hned po 9:00, inak o chvilu; viac videi po hodine
+            rano = dt.datetime.combine(now.date(), dt.time(9, random.randint(6, 25)), tzinfo=tz())
+            due = max(rano, now + dt.timedelta(minutes=12)) + dt.timedelta(hours=n)
+            n += 1
+        print(f"doplnam {z['slug']}: {', '.join(chyba_siete(z))}")
+        ok &= do_buffera(z, due)
         uloz(STAV, st)
     return ok
 
@@ -280,22 +322,17 @@ def kontrola(st):
             ok = False
             print(f"   CHYBA v zasobe: {slug} nema {', '.join(chyba)}")
     try:
-        org = gql("query{account{organizations{id name}}}")["account"]["organizations"][0]
-        print(f"== Buffer token OK, organizacia {org['name']}")
+        gql("query{account{id}}")
+        print("== Buffer token OK")
         for s in KANAL["kanaly"]:
             print(f"   polia {s}:", ", ".join(sorted(polia_siete(s))) or "schema nedostupna")
-        q = ('query($o:OrganizationId!,$s:[PostStatus!]){posts(input:{organizationId:$o, filter:{status:$s}, '
-             'sort:[{field:dueAt,direction:desc}]}){edges{node{id status dueAt channelId text}}}}')
         meno = {v: k for k, v in KANAL["kanaly"].items()}
         for stav in ("scheduled", "sending", "error"):
-            try:
-                uzly = [e["node"] for e in (gql(q, {"o": org["id"], "s": [stav]}).get("posts") or {}).get("edges") or []]
-            except Exception as e:
-                print(f"   {stav}: {str(e)[:160]}")
-                continue
+            uzly = prispevky(stav)
             print(f"== {stav}: {len(uzly)}")
             for p in uzly[:14]:
-                print(f"   {p['dueAt']} {meno.get(p['channelId'], '?'):9} {re.sub(chr(10), ' ', p.get('text') or '')[:70]}")
+                print(f"   {p['dueAt']} {meno.get(p['channelId'], '?'):9} {re.sub(chr(10), ' ', p.get('text') or '')[:60]}"
+                      + (f" | {p['error'].get('message')}" if p.get("error") else ""))
     except Exception as e:
         ok = False
         print("== Buffer CHYBA:", str(e)[:300])

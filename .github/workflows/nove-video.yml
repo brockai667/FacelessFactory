@@ -3,12 +3,14 @@
 name: Nove video
 
 on:
-  schedule:                      # DEN DOPREDU: aj pri meskani cronu (do 11 h) je video v appke davno pred 4:00
-    - cron: "7 6 * * *"
+  schedule:                      # DEN DOPREDU; kazdy beh urobi len to, co este chyba (zajtrajsie video, zlyhane siete)
+    - cron: "7 1 * * *"          # GitHub meska 5 az 11 hodin: tento zvykne prist okolo 9:00, ked sa Bufferu vynuluje strop pre YouTube
+    - cron: "7 5 * * *"
+    - cron: "7 9 * * *"
   workflow_dispatch:
     inputs:
       rezim:
-        description: "kontrola = nic nepublikuje (token, fronta, zasoba) | video = dnesne video von | doplnit = znova siete, ktore zlyhali"
+        description: "kontrola = nic nepublikuje (token, fronta, zasoba) | video = dnesne video von | doplnit = len znova siete, ktore nevysli"
         type: choice
         options: [kontrola, video, doplnit]
         default: kontrola
