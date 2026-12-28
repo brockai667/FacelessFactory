@@ -1,0 +1,226 @@
+{
+ "v": 2,
+ "topic": "Your legs are crossed and one is falling asleep. Uncross them, wiggle your toes and find the slow foot.",
+ "slug": "ep05",
+ "title": "Your Leg Is Already Falling Asleep",
+ "idea": "A leg that falls asleep did not run out of blood: you squeezed a nerve and the tiny vessels that feed it, and the prickling after you let go is the nerve waking up.",
+ "test": {
+  "hook": "B",
+  "engage": "do_with_me",
+  "open": "yourbody"
+ },
+ "hook": "Legs crossed? Then one of them is already falling asleep.",
+ "banner": [
+  "YOUR LEG IS",
+  "FALLING ASLEEP"
+ ],
+ "env": "room",
+ "scene": "couch",
+ "mood_music": "playful",
+ "face0": "smile",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "dark",
+  "outfit": "hoodie",
+  "hairStyle": "spiky",
+  "hair": "#1d1413",
+  "suit": "#ffae2b",
+  "suitDark": "#cf7a0c"
+ },
+ "cta": false,
+ "hook_mode": "B",
+ "hook_do": [
+  { "r": "lgk", "arg": "open", "at": "@0.0" },
+  { "r": "lgk", "arg": "one", "at": "one" },
+  { "r": "lgk", "arg": "dots", "at": "already" },
+  { "r": "lgk", "arg": "sleep", "at": "asleep" }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Uncross them. Now wiggle your toes. Which foot is slower?",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      { "r": "lgk", "arg": "uncross", "at": "@0.0" },
+      { "r": "lgk", "arg": "wiggle", "at": "Now" },
+      { "r": "lgk", "arg": "which", "at": "Which" },
+      { "r": "lgk", "arg": "slower", "at": "slower" }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Keep wiggling. Left, or right?",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      { "r": "lgk", "arg": "keep", "at": "@0.0" },
+      { "r": "lgk", "arg": "left", "at": "Left" },
+      { "r": "lgk", "arg": "right", "at": "right" }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Slow foot? It didn't run out of blood. You squashed a nerve.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      { "r": "lgk", "arg": "slow", "at": "@0.0" },
+      { "r": "lgn", "arg": "leg", "at": "It" },
+      { "r": "lgn", "arg": "open", "at": "run" },
+      { "r": "lgn", "arg": "blood", "at": "blood" },
+      { "r": "lgn", "arg": "squash", "at": "squashed" },
+      { "r": "lgn", "arg": "nerve", "at": "nerve" }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "And the tiny vessels that feed it. So your foot went quiet.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      { "r": "lgn", "arg": "tiny", "at": "tiny" },
+      { "r": "lgn", "arg": "feed", "at": "feed" },
+      { "r": "lgw", "arg": "bed", "at": "So" },
+      { "r": "lgw", "arg": "quiet", "at": "quiet" }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "And the pins and needles after? That's not falling asleep. That's your foot waking up.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      { "r": "lgw", "arg": "pins", "at": "pins" },
+      { "r": "lgw", "arg": "needles", "at": "needles" },
+      { "r": "lgw", "arg": "nope", "at": "not" },
+      { "r": "lgw", "arg": "strike", "at": "asleep" },
+      { "r": "lgw", "arg": "wake", "at": "waking" },
+      { "r": "lgw", "arg": "up", "at": "up" }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "So don't jump up yet. You can't feel the floor, and you trip.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      { "r": "lgt", "arg": "sit", "at": "@0.0" },
+      { "r": "lgt", "arg": "jump", "at": "jump" },
+      { "r": "lgt", "arg": "numb", "at": "can't" },
+      { "r": "lgt", "arg": "floor", "at": "floor" },
+      { "r": "lgt", "arg": "trip", "at": "and" }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Wiggle until you feel the floor again. Then stand.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      { "r": "lgt", "arg": "wig", "at": "Wiggle" },
+      { "r": "lgt", "arg": "feel", "at": "feel" },
+      { "r": "lgt", "arg": "solid", "at": "again" },
+      { "r": "lgt", "arg": "stand", "at": "Then" }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "If it keeps coming back, or never wakes up, see a doctor.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      { "r": "lgd", "arg": "days", "at": "@0.0" },
+      { "r": "lgd", "arg": "back", "at": "back" },
+      { "r": "lgd", "arg": "never", "at": "never" },
+      { "r": "lgd", "arg": "doctor", "at": "see" }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Now look down. You crossed them again.",
+  "do": [
+   { "r": "lgk", "arg": "phone", "at": "Now" },
+   { "r": "lgk", "arg": "down", "at": "down" },
+   { "r": "lgk", "arg": "cross", "at": "crossed" },
+   { "r": "lgk", "arg": "loop", "at": "again" }
+  ]
+ },
+ "description": "Your legs are crossed and one of them is going quiet. Uncross them, wiggle your toes and find the slow foot. Not medical advice.",
+ "tags": [
+  "#humanbody",
+  "#pinsandneedles",
+  "#health",
+  "#didyouknow",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Temporary pins and needles happen when sustained pressure is placed on a nerve, for example after sitting with legs crossed for too long; the feeling quickly goes away once the pressure is relieved.",
+   "source": "NINDS Paresthesia, republished by BrainFacts.org https://www.brainfacts.org/diseases-and-disorders/neurological-disorders-az/diseases-a-to-z-from-ninds/paresthesia (ninds.nih.gov itself answered 403)"
+  },
+  {
+   "claim": "A foot falls asleep when pressure is put on the nerve that supplies it (usually the peroneal or sciatic nerve). The pressure interferes with the blood supply to the nerve; relieving it restores that supply and the nerve works again.",
+   "source": "MSD Manual https://www.msdmanuals.com/home/multimedia/table/when-the-foot-is-asleep and https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/peripheral-nerve-and-related-disorders/mononeuropathy"
+  },
+  {
+   "claim": "It is usually NOT because a major blood vessel is cut off; the pressure affects the nerve and the blood flow within the nerve itself (which of the two matters more is still open).",
+   "source": "Neurology researcher M. S. Mykland, NTNU https://www.sciencenorway.no/human-body/why-do-hands-arms-and-legs-fall-asleep/2638868 ; Harvard Health: the cause is simply pressure on one or more nerves https://www.harvardhealth.org/blog/hands-or-feet-asleep-what-to-do-2020022118924 ; NHS: the blood supply to the nerves is cut off https://www.nhs.uk/symptoms/pins-and-needles/"
+  },
+  {
+   "claim": "Crossing the legs presses the peroneal nerve at the knee, close under the skin on the outer side.",
+   "source": "MedlinePlus https://medlineplus.gov/ency/article/000791.htm ; MSD Manual, Mononeuropathy (link above)"
+  },
+  {
+   "claim": "When you move and let go, blood comes back and the nerve signals start firing all at once; the prickling is the limb waking up and fades after a couple of minutes.",
+   "source": "Cleveland Clinic https://health.clevelandclinic.org/worry-pins-needles ; NBC News with neurologist R. Daroff https://www.nbcnews.com/news/amp/wbna3076701"
+  },
+  {
+   "claim": "Do not stand on a foot that is still asleep: with less feeling you injure it more easily, and numb feet cause stumbles and falls.",
+   "source": "MedlinePlus Numbness and tingling https://medlineplus.gov/ency/article/003206.htm ; CDC STEADI Stay Independent brochure https://www.cdc.gov/steadi/pdf/stay_independent_brochure-print.pdf ; Healthline (avoid standing until it is back to normal) https://www.healthline.com/health/how-to-wake-up-your-foot"
+  },
+  {
+   "claim": "See a doctor if pins and needles are constant or keep coming back; weakness or being unable to move together with numbness is an emergency.",
+   "source": "NHS https://www.nhs.uk/symptoms/pins-and-needles/ ; Harvard Health (link above) ; MedlinePlus https://medlineplus.gov/ency/article/003206.htm"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "gap": { "hook": 0.14, "b1": 0.14, "b2": 0.34, "b3": 0.14, "b4": 0.14, "b5": 0.14, "b6": 0.6, "b7": 0.14, "b8": 0.14 },
+ "music_i": 1,
+ "factcheck": {
+  "date": "2026-12-28",
+  "ok": true,
+  "by": "claude",
+  "note": "We do not say which leg (upper or lower) goes numb: the sources disagree. 'Waking up' is said only about the prickling AFTER you let go, because some tingling can start while the nerve is still squeezed. 'Slow foot?' is a question, many viewers will feel no difference."
+ }
+}

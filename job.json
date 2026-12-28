@@ -1,0 +1,20 @@
+{
+ "slug": "paper-005-your-leg-is-falling-asleep",
+ "spec": "specs/ep05.json",
+ "txt": "caption.txt",
+ "cover": 0.2,
+ "gate": [
+  "--kind",
+  "wakeup",
+  "--min",
+  "27",
+  "--max",
+  "38",
+  "--dark",
+  "60",
+  "--still",
+  "1.2",
+  "--loop",
+  "12"
+ ]
+}
