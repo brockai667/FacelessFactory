@@ -1,0 +1,60 @@
+# Nove 9:16 formaty (od 29. 12. 2026): kazdy den 1 hotove video zo zasoby (Release 'zasoba', poradie nove/stav.json)
+# -> telefon (TikTok o 4:00) + Buffer (YouTube, Instagram). Popis: nove/denne.py. Bez PC, zadarmo.
+name: Nove video
+
+on:
+  schedule:                      # DEN DOPREDU: aj pri meskani cronu (do 11 h) je video v appke davno pred 4:00
+    - cron: "7 6 * * *"
+  workflow_dispatch:
+    inputs:
+      rezim:
+        description: "kontrola = nic nepublikuje (token, fronta, zasoba) | video = dnesne video von | doplnit = znova siete, ktore zlyhali"
+        type: choice
+        options: [kontrola, video, doplnit]
+        default: kontrola
+      hodina:
+        description: "Ina hodina zverejnenia na YouTube a Instagrame (prazdne = podla nove/kanal.json)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write                # Release s videom, nove/stav.json
+
+concurrency:
+  group: daily                 # rovnaka skupina ako stare behy: nikdy sucasne (spolocny stav v repozitari)
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: nove   # repo ma stovky MB starych videi, tu netreba
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -q requests tzdata
+
+      - name: Video zo zasoby
+        env:
+          BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}   # plati 90 dni, obnovuje Damian
+          GH_TOKEN: ${{ github.token }}
+          REZIM: ${{ github.event.inputs.rezim || 'video' }}
+          HODINA: ${{ github.event.inputs.hodina }}
+          PYTHONIOENCODING: utf-8
+        run: python -u nove/denne.py "$REZIM" ${HODINA:+--hodina "$HODINA"}
+
+      - name: Ulozit stav
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add nove/stav.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "nove video: stav $(date -u +%F)"
+          for i in 1 2 3 4; do git pull --rebase --autostash -q && git push -q && exit 0; sleep 10; done
+          echo "::error::stav sa nepodarilo ulozit"; exit 1
