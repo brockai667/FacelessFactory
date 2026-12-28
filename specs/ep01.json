@@ -1,0 +1,362 @@
+{
+ "v": 2,
+ "topic": "A four second microsleep at fifty five miles an hour. How far does the car go without you?",
+ "slug": "ep01",
+ "title": "You Just Fell Asleep",
+ "idea": "In a four second microsleep at highway speed your car covers a football field with nobody driving, and you may never notice it happened.",
+ "test": {
+  "hook": "B",
+  "engage": "guess_number",
+  "open": "already"
+ },
+ "hook": "You just fell asleep at the wheel, and you didn't even notice.",
+ "banner": [
+  "YOU JUST FELL",
+  "ASLEEP"
+ ],
+ "env": "field",
+ "scene": "road",
+ "mood_music": "tense",
+ "face0": "sleepy",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "tan",
+  "outfit": "tshirt",
+  "hairStyle": "short",
+  "hair": "#2a1d18",
+  "suit": "#c9472f",
+  "suitDark": "#9c3422"
+ },
+ "cta": false,
+ "hook_mode": "B",
+ "hook_do": [
+  {
+   "r": "msl",
+   "arg": "open",
+   "at": "@0.0"
+  },
+  {
+   "r": "msl",
+   "arg": "lids",
+   "at": "@0.1"
+  },
+  {
+   "r": "msl",
+   "arg": "drift",
+   "at": "asleep"
+  },
+  {
+   "r": "msl",
+   "arg": "jerk",
+   "at": "notice"
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "You were gone for four seconds. Guess how far the car went.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "msl",
+       "arg": "top",
+       "at": "@0.0"
+      },
+      {
+       "r": "mslg",
+       "arg": "release",
+       "at": "four"
+      },
+      {
+       "r": "mslg",
+       "arg": "q",
+       "at": "Guess"
+      },
+      {
+       "r": "mslg",
+       "arg": "run",
+       "at": "far"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "One thousand one, one thousand two, one thousand three, one thousand four.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "msl",
+       "arg": "shut",
+       "at": "@0.0"
+      },
+      {
+       "r": "msl",
+       "arg": "s1",
+       "at": "one#1"
+      },
+      {
+       "r": "msl",
+       "arg": "s2",
+       "at": "two"
+      },
+      {
+       "r": "msl",
+       "arg": "s3",
+       "at": "three"
+      },
+      {
+       "r": "msl",
+       "arg": "s4",
+       "at": "four"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "At fifty five miles an hour, that's a whole football field.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "msl",
+       "arg": "top2",
+       "at": "@0.0"
+      },
+      {
+       "r": "mslg",
+       "arg": "speed",
+       "at": "fifty"
+      },
+      {
+       "r": "mslg",
+       "arg": "field",
+       "at": "hour"
+      },
+      {
+       "r": "mslg",
+       "arg": "land",
+       "at": "football"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "And nobody was driving.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "msl",
+       "arg": "cabin",
+       "at": "@0.0"
+      },
+      {
+       "r": "msl",
+       "arg": "empty",
+       "at": "nobody"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "It's called a microsleep, and people often don't know it happened.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "msl",
+       "arg": "head",
+       "at": "@0.0"
+      },
+      {
+       "r": "msl",
+       "arg": "flap",
+       "at": "called"
+      },
+      {
+       "r": "msl",
+       "arg": "off",
+       "at": "microsleep"
+      },
+      {
+       "r": "msl",
+       "arg": "on",
+       "at": "people"
+      },
+      {
+       "r": "msl",
+       "arg": "gap",
+       "at": "know"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Opening a window won't keep you alert. Neither will the radio.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "msl",
+       "arg": "window",
+       "at": "@0.0"
+      },
+      {
+       "r": "msl",
+       "arg": "x1",
+       "at": "alert"
+      },
+      {
+       "r": "msl",
+       "arg": "radio",
+       "at": "Neither"
+      },
+      {
+       "r": "msl",
+       "arg": "x2",
+       "at": "radio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Can't stop yawning? Pull over somewhere safe, and nap for twenty minutes.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "msl",
+       "arg": "tired",
+       "at": "@0.0"
+      },
+      {
+       "r": "msl",
+       "arg": "yawn",
+       "at": "stop"
+      },
+      {
+       "r": "msl",
+       "arg": "stop",
+       "at": "Pull"
+      },
+      {
+       "r": "msl",
+       "arg": "nap",
+       "at": "nap"
+      },
+      {
+       "r": "stamp",
+       "arg": "NAP|20 MINUTES",
+       "at": "twenty",
+       "o": {
+        "y": 300,
+        "size": 100,
+        "hold": 1.6
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Because the next four seconds would look exactly like this.",
+  "do": [
+   {
+    "r": "msl",
+    "arg": "wheel",
+    "at": "Because"
+   },
+   {
+    "r": "msl",
+    "arg": "close",
+    "at": "exactly"
+   }
+  ]
+ },
+ "description": "Four seconds asleep at highway speed. Guess how far your car goes without you.",
+ "tags": [
+  "#driving",
+  "#sleep",
+  "#roadsafety",
+  "#humanbody",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Microsleeps are brief losses of consciousness of 4 to 5 seconds; at 55 mph a 4-second microsleep means you travel the length of a football field.",
+   "source": "NHTSA, remarks at the National Sleep Foundation Drowsy Driving Forum https://www.nhtsa.gov/speeches-presentations/national-sleep-foundation-drowsy-driving-forum (55 mph x 4 s = 323 ft; field with end zones 360 ft, 300 ft without)"
+  },
+  {
+   "claim": "A sleep-deprived person cannot control the onset of microsleeps and often is unaware that they are occurring.",
+   "source": "CDC/NIOSH Training for Nurses, module 3 https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/03.html"
+  },
+  {
+   "claim": "No research has shown anything like rolling the window down, turning up the radio, or pinching yourself will keep you alert.",
+   "source": "CDC/NIOSH https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/drowsy.html"
+  },
+  {
+   "claim": "Warning signs: frequent yawning or blinking, drifting across lanes, not remembering the last miles.",
+   "source": "CDC via Harvard Health https://www.health.harvard.edu/blog/many-drivers-asleep-at-the-wheel-201301045758"
+  },
+  {
+   "claim": "If you feel sleepy, pull over for a short 20-minute nap in a safe place.",
+   "source": "NHTSA https://www.nhtsa.gov/risky-driving/drowsy-driving"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 0,
+ "factcheck": {
+  "date": "2026-12-27",
+  "ok": true,
+  "by": "claude",
+  "note": "Wording limits: 'nobody was driving' = NHTSA 'blind and unconscious'. NHTSA pages return 403 to WebFetch, text was read as search excerpts; open them by hand before the queue."
+ },
+ "music_dips": [
+  [
+   "b2",
+   0.22
+  ],
+  [
+   "b4",
+   0.12
+  ]
+ ],
+ "gap": {
+  "hook": 0.14,
+  "b1": 0.14,
+  "b2": 0.44,
+  "b3": 0.14,
+  "b4": 0.14,
+  "b5": 0.14,
+  "b6": 0.14,
+  "b7": 0.14
+ }
+}

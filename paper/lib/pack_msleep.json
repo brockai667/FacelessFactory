@@ -1,0 +1,23 @@
+{"moments": {
+ "msl": {"dur": 0.5, "noblink": true, "sfx": {"": [],
+   "open": [["ms_hum3.wav", 0, 0.55]],
+   "lids": [["ms_lid.wav", 0, 0.7], ["sub_hit.wav", 0.4, 0.55]],
+   "drift": [["ms_down.wav", 0, 0.45], ["wobble.wav", 0.5, 0.2]],
+   "jerk": [["ms_open.wav", -0.04, 0.8], ["ms_horn.wav", 0.12, 0.5], ["thud.wav", 0.1, 0.45]],
+   "top": [["whoosh.wav", -0.12, 0.4], ["ms_hum3.wav", 0.05, 0.25]],
+   "shut": [["ms_lid.wav", 0, 0.8], ["sub_hit.wav", 0.1, 0.5], ["ms_hum5.wav", 0, 0.3]],
+   "s1": [["tick.wav", 0, 0.8], ["ms_pole.wav", 0.18, 0.5]], "s2": [["tick.wav", 0, 0.8], ["ms_pole.wav", 0.18, 0.55]],
+   "s3": [["tick.wav", 0, 0.8], ["ms_pole.wav", 0.18, 0.6], ["heartbeat.wav", 0.3, 0.5]], "s4": [["tick.wav", 0, 0.9], ["swell.wav", 0, 0.5]],
+   "top2": [["sub_hit.wav", -0.05, 1.0], ["thud.wav", -0.04, 0.7], ["ms_hum3.wav", 0, 0.25]],
+   "cabin": [["whoosh.wav", -0.1, 0.35], ["air_low.wav", 0, 0.4]], "empty": [["ms_open.wav", -0.05, 0.6], ["tick.wav", 0.25, 0.4], ["wobble.wav", 0.35, 0.3]],
+   "head": [["paper.wav", -0.12, 0.5]], "flap": [["paper.wav", 0, 0.7], ["pop.wav", 0.12, 0.5]], "off": [["ms_switch.wav", 0.1, 0.9], ["ms_down.wav", 0.12, 0.6]], "on": [["ms_switch.wav", 0, 0.9], ["sparkle.wav", 0.05, 0.35]],
+   "gap": [["ms_tape.wav", 0, 0.35], ["thud.wav", 0.5, 0.4]],
+   "window": [["paper.wav", -0.12, 0.45], ["ms_wind.wav", 0.3, 0.8]], "x1": [["thud.wav", 0.12, 0.7], ["sub_hit.wav", 0.12, 0.4]],
+   "radio": [["whoosh.wav", -0.05, 0.4], ["ms_radio.wav", 0.12, 0.45]], "x2": [["thud.wav", 0.14, 0.7], ["sub_hit.wav", 0.14, 0.4]],
+   "tired": [["whoosh.wav", -0.1, 0.35]], "yawn": [["ms_yawn.wav", 0, 0.75]],
+   "stop": [["paper.wav", -0.1, 0.45], ["ms_brake.wav", 0.2, 0.6]], "nap": [["wobble.wav", 0, 0.35], ["ms_snore.wav", 0.5, 0.6]],
+   "wheel": [["whoosh.wav", -0.1, 0.4], ["ms_hum5.wav", 0, 0.4]], "close": [["ms_lid.wav", 0.3, 0.7], ["ms_down.wav", 0.1, 0.45]]}},
+ "mslg": {"dur": 0.5, "noblink": true, "sfx": {"": [],
+   "release": [["ms_switch.wav", 0, 0.7], ["ms_tape.wav", 0.1, 0.5]], "q": [["pop.wav", 0, 0.7], ["wobble.wav", 0.1, 0.3]], "run": [["ms_tape.wav", 0, 0.45]],
+   "speed": [["pop.wav", 0, 0.6], ["thud.wav", 0.05, 0.4]], "field": [["paper.wav", 0, 0.7], ["ms_tape2.wav", 0, 0.6], ["swell.wav", 0.3, 0.4]], "land": [["ms_snap.wav", 0.02, 1.0], ["thud.wav", 0.04, 0.7], ["sub_hit.wav", 0.04, 0.5]]}}
+}}
