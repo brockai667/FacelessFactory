@@ -220,15 +220,20 @@
   },
   {
    "label": "",
-   "line": "It's scary, but usually harmless, and over in minutes.",
+   "line": "Sleep paralysis is scary, but usually harmless, and over in minutes.",
    "shots": [
     {
      "type": "world",
      "do": [
       {
        "r": "paral",
-       "arg": "scary",
+       "arg": "named",
        "at": "@0.0"
+      },
+      {
+       "r": "paral",
+       "arg": "scary",
+       "at": "scary"
       },
       {
        "r": "paral",
@@ -354,7 +359,7 @@
    "note": "NHS: muscles stay in sleep mode while the brain is active. Sleep Foundation: REM atonia and vivid dreaming carry over into wakefulness."
   },
   {
-   "claim": "Scary but usually harmless.",
+   "claim": "Sleep paralysis is scary but usually harmless.",
    "where": "b7",
    "url": [
     "https://www.nhs.uk/conditions/sleep-paralysis/",
