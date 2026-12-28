@@ -1,0 +1,374 @@
+{
+ "v": 2,
+ "topic": "You burned your hand. Ice, butter or the tap?",
+ "slug": "ep03",
+ "title": "You Grabbed A Hot Pan",
+ "idea": "On a fresh burn the best thing in the kitchen is the tap: cool running water for twenty minutes, not ice and not butter.",
+ "test": {
+  "hook": "B",
+  "engage": "choice_ab",
+  "open": "wrongmove"
+ },
+ "hook": "You grab a hot pan, and you run for the ice.",
+ "banner": [
+  "YOU GRABBED",
+  "A HOT PAN"
+ ],
+ "env": "room",
+ "scene": "desk",
+ "mood_music": "playful",
+ "face0": "shocked",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "light",
+  "outfit": "tshirt",
+  "hairStyle": "long",
+  "hair": "#d08a35",
+  "suit": "#4a6fb5",
+  "suitDark": "#365389",
+  "lashes": true
+ },
+ "cta": false,
+ "hook_mode": "B",
+ "hook_do": [
+  {
+   "r": "pan",
+   "arg": "open",
+   "at": "@0.0"
+  },
+  {
+   "r": "pan",
+   "arg": "hot",
+   "at": "hot"
+  },
+  {
+   "r": "pan",
+   "arg": "run",
+   "at": "run"
+  },
+  {
+   "r": "pan",
+   "arg": "ice",
+   "at": "ice"
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Stop right there. Ice, butter, or the tap?",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "pan",
+       "arg": "stop",
+       "at": "Stop"
+      },
+      {
+       "r": "panc",
+       "arg": "ice",
+       "at": "Ice"
+      },
+      {
+       "r": "panc",
+       "arg": "butter",
+       "at": "butter"
+      },
+      {
+       "r": "panc",
+       "arg": "tap",
+       "at": "tap"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "One helps your hand. The other two are on the don't list. Pick fast.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "panc",
+       "arg": "one",
+       "at": "One"
+      },
+      {
+       "r": "panc",
+       "arg": "list",
+       "at": "other"
+      },
+      {
+       "r": "panc",
+       "arg": "pick",
+       "at": "Pick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Not the ice. It can damage burned skin even more.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "panc",
+       "arg": "xice",
+       "at": "ice"
+      },
+      {
+       "r": "panst",
+       "arg": "ice",
+       "at": "It"
+      },
+      {
+       "r": "panst",
+       "arg": "frost",
+       "at": "damage"
+      },
+      {
+       "r": "panst",
+       "arg": "more",
+       "at": "even"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Not the butter either. No grease on a fresh burn.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "panc",
+       "arg": "back",
+       "at": "@0.0"
+      },
+      {
+       "r": "panc",
+       "arg": "xbutter",
+       "at": "butter"
+      },
+      {
+       "r": "panst",
+       "arg": "butter",
+       "at": "No"
+      },
+      {
+       "r": "panst",
+       "arg": "grease",
+       "at": "grease"
+      },
+      {
+       "r": "panst",
+       "arg": "fresh",
+       "at": "fresh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "It's the tap. Cool running water, for twenty minutes.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "panc",
+       "arg": "back2",
+       "at": "@0.0"
+      },
+      {
+       "r": "panc",
+       "arg": "ok",
+       "at": "tap"
+      },
+      {
+       "r": "panst",
+       "arg": "tap",
+       "at": "Cool"
+      },
+      {
+       "r": "panst",
+       "arg": "clock",
+       "at": "twenty"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Not twenty seconds. Twenty whole minutes.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "panst",
+       "arg": "secs",
+       "at": "@0.0"
+      },
+      {
+       "r": "panst",
+       "arg": "xsec",
+       "at": "seconds"
+      },
+      {
+       "r": "panst",
+       "arg": "sweep",
+       "at": "whole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Rings off, unless they're stuck. And a big or deep burn needs a hospital.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "panst",
+       "arg": "rings",
+       "at": "@0.0"
+      },
+      {
+       "r": "panst",
+       "arg": "off",
+       "at": "off"
+      },
+      {
+       "r": "panst",
+       "arg": "stuck",
+       "at": "stuck"
+      }
+     ]
+    },
+    {
+     "type": "world",
+     "from": "And",
+     "do": [
+      {
+       "r": "pan",
+       "arg": "hosp",
+       "at": "And"
+      },
+      {
+       "r": "pan",
+       "arg": "big",
+       "at": "big"
+      },
+      {
+       "r": "pan",
+       "arg": "deep",
+       "at": "deep"
+      },
+      {
+       "r": "pan",
+       "arg": "doors",
+       "at": "hospital"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "So, rewind. You grab a hot pan, and you run for the tap.",
+  "do": [
+   {
+    "r": "pan",
+    "arg": "rew",
+    "at": "So"
+   },
+   {
+    "r": "pan",
+    "arg": "again",
+    "at": "You"
+   },
+   {
+    "r": "pan",
+    "arg": "hot2",
+    "at": "hot"
+   },
+   {
+    "r": "pan",
+    "arg": "left",
+    "at": "run"
+   },
+   {
+    "r": "pan",
+    "arg": "water",
+    "at": "tap"
+   }
+  ]
+ },
+ "description": "You burned your hand on a hot pan. Ice, butter or the tap? One helps, two are on the don't list.",
+ "tags": [
+  "#firstaid",
+  "#kitchen",
+  "#burn",
+  "#didyouknow",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Cool the burn under cool running water for 20 minutes, as soon as possible and within 3 hours. Do not put creams, oils or butter on it. Remove clothing or jewellery near the burn, but nothing that is stuck to it. A very large or deep burn: call 999 or go to A&E.",
+   "source": "NHS, page last reviewed 31 March 2026, read 28 Dec 2026 https://www.nhs.uk/conditions/burns-and-scalds/treatment/"
+  },
+  {
+   "claim": "Cool with cool running tap water for 20 minutes, within 3 hours of the injury. Do not use ice or iced water. Remove jewellery near the burned area; leave anything stuck.",
+   "source": "British Burn Association, First Aid Clinical Practice Guidelines (April 2018), PDF read 28 Dec 2026 https://www.britishburnassociation.org/wp-content/uploads/2017/06/BBA-First-Aid-Guideline-24.9.18.pdf"
+  },
+  {
+   "claim": "What not to do: do not apply ice, oils, butter, toothpaste or other household substances to a burn. Cool running water for approximately 20 minutes is commonly advised for smaller burns.",
+   "source": "World Health Organization, fact sheet Burns, 21 October 2026, read 28 Dec 2026 https://www.who.int/news-room/fact-sheets/detail/burns"
+  },
+  {
+   "claim": "Ice can worsen the damage. Butter, oils and ointments trap heat. Take off rings and jewellery. Large or deep burns may need specialised care. (This page gives at least 5 minutes of running water.)",
+   "source": "American Burn Association, Burn First Aid, read 28 Dec 2026 https://www.ameriburn.org/patients/burn-first-aid"
+  },
+  {
+   "claim": "Hold the burn under cool running water for at least 20 minutes. Do not use ice, creams or gels: they may cause damage and increase the risk of infection. Remove jewellery unless it is stuck, before the area swells.",
+   "source": "St John Ambulance (UK), read 28 Dec 2026 https://www.sja.org.uk/first-aid-advice/burns-and-scalds/"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 0,
+ "factcheck": {
+  "date": "2026-12-28",
+  "ok": true,
+  "by": "claude",
+  "note": "Every claim is on the NHS, BBA, WHO, ABA or St John page, all opened and read on 28 Dec 2026. The current NHS page does not mention ice; the ice line stands on BBA + WHO (do not use) and ABA + St John (it can add damage). Cooling time differs by country: NHS, BBA, WHO and St John say 20 minutes, ABA at least 5 minutes, Mayo Clinic about 10 minutes. The Mayo Clinic and American Red Cross pages returned HTTP 403 and could not be opened (Mayo figure from a search excerpt). The beat about 2,495 children was cut. No burn wound is drawn: only a red glow on the hand."
+ },
+ "gap": {
+  "hook": 0.14,
+  "b1": 0.14,
+  "b2": 0.5,
+  "b3": 0.14,
+  "b4": 0.14,
+  "b5": 0.14,
+  "b6": 0.2,
+  "b7": 0.14
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "paper-003-you-grabbed-a-hot-pan",
+ "spec": "specs/ep03.json",
+ "txt": "caption.txt",
+ "cover": 0,
+ "gate": [
+  "--kind",
+  "wakeup",
+  "--min",
+  "27",
+  "--max",
+  "38",
+  "--dark",
+  "60",
+  "--still",
+  "1.2",
+  "--loop",
+  "12"
+ ]
+}
