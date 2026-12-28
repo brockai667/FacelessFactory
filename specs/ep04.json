@@ -1,0 +1,430 @@
+{
+ "v": 2,
+ "topic": "You wake up and can't move, and someone is standing at the door. One thing in the room isn't real: find it.",
+ "slug": "ep04",
+ "title": "You Wake Up And Can't Move",
+ "idea": "Sleep paralysis: your brain switches your muscles off every night so you don't act out your dreams. Wake up too early and the muscles are still off while the dream is still on.",
+ "test": {
+  "hook": "B",
+  "engage": "find_it",
+  "open": "already"
+ },
+ "hook": "You wake up, and you can't move.",
+ "banner": [
+  "YOU WAKE UP",
+  "CAN'T MOVE"
+ ],
+ "env": "room",
+ "scene": "bed",
+ "mood_music": "tense",
+ "face0": "worried",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "light",
+  "outfit": "pajamas",
+  "hairStyle": "curly",
+  "hair": "#c9542a",
+  "suit": "#3f86d6",
+  "suitDark": "#2a5f9e"
+ },
+ "cta": false,
+ "hook_mode": "B",
+ "hook_do": [
+  {
+   "r": "paral",
+   "arg": "open",
+   "at": "@0.0"
+  },
+  {
+   "r": "paral",
+   "arg": "strain",
+   "at": "can't"
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Only your eyes work.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "paral",
+       "arg": "eyes",
+       "at": "@0.0"
+      },
+      {
+       "r": "paral",
+       "arg": "dart",
+       "at": "eyes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "So look around. One thing in this room isn't real.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "paral",
+       "arg": "look",
+       "at": "@0.0"
+      },
+      {
+       "r": "paral",
+       "arg": "around",
+       "at": "around"
+      },
+      {
+       "r": "paral",
+       "arg": "quiz",
+       "at": "One"
+      },
+      {
+       "r": "paral",
+       "arg": "real",
+       "at": "real"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "The clock? The chair? Or the man at the door?",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "paral",
+       "arg": "clock",
+       "at": "clock"
+      },
+      {
+       "r": "paral",
+       "arg": "chair",
+       "at": "chair"
+      },
+      {
+       "r": "paral",
+       "arg": "man",
+       "at": "man"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "It's the man. Check the mirror. Your own brain put him there.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "paral",
+       "arg": "found",
+       "at": "man"
+      },
+      {
+       "r": "paral",
+       "arg": "mirror",
+       "at": "Check"
+      },
+      {
+       "r": "paral",
+       "arg": "brain",
+       "at": "Your"
+      },
+      {
+       "r": "paral",
+       "arg": "puppet",
+       "at": "put"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Every night, your brain switches your muscles off, so you don't act out your dreams.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "paral",
+       "arg": "night",
+       "at": "@0.0"
+      },
+      {
+       "r": "paral",
+       "arg": "reach",
+       "at": "switches"
+      },
+      {
+       "r": "paral",
+       "arg": "off",
+       "at": "off"
+      },
+      {
+       "r": "paral",
+       "arg": "still",
+       "at": "act"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "You just woke up too early. Muscles still off. Dream still on.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "paral",
+       "arg": "woke",
+       "at": "@0.0"
+      },
+      {
+       "r": "paral",
+       "arg": "early",
+       "at": "woke"
+      },
+      {
+       "r": "paral",
+       "arg": "moff",
+       "at": "Muscles"
+      },
+      {
+       "r": "paral",
+       "arg": "don",
+       "at": "Dream"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "It's scary, but usually harmless, and over in minutes.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "paral",
+       "arg": "scary",
+       "at": "@0.0"
+      },
+      {
+       "r": "paral",
+       "arg": "flat",
+       "at": "usually"
+      },
+      {
+       "r": "paral",
+       "arg": "minutes",
+       "at": "over"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "So stay calm, breathe slowly, and wiggle one finger.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "paral",
+       "arg": "calm",
+       "at": "@0.0"
+      },
+      {
+       "r": "paral",
+       "arg": "breathe",
+       "at": "breathe"
+      },
+      {
+       "r": "paral",
+       "arg": "finger",
+       "at": "wiggle"
+      },
+      {
+       "r": "paral",
+       "arg": "rip",
+       "at": "finger"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "And remember this, the next time...",
+  "do": [
+   {
+    "r": "paral",
+    "arg": "morning",
+    "at": "And"
+   },
+   {
+    "r": "paral",
+    "arg": "free",
+    "at": "remember"
+   },
+   {
+    "r": "paral",
+    "arg": "loop",
+    "at": "next"
+   }
+  ]
+ },
+ "description": "Someone is standing at your door and only your eyes work. One thing in this room isn't real: find it before the answer.",
+ "tags": [
+  "#sleepparalysis",
+  "#sleep",
+  "#dreams",
+  "#brain",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "You wake up and can't move or speak: this is sleep paralysis (waking up or falling asleep).",
+   "where": "hook",
+   "url": [
+    "https://www.nhs.uk/conditions/sleep-paralysis/",
+    "https://my.clevelandclinic.org/health/diseases/21974-sleep-paralysis"
+   ]
+  },
+  {
+   "claim": "Only your eyes work: eye movements stay intact. Breathing works too, so the line means 'of the parts you steer'.",
+   "where": "b1",
+   "url": [
+    "https://my.clevelandclinic.org/health/diseases/21974-sleep-paralysis",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4958367/"
+   ],
+   "note": "Cleveland Clinic: you can still move your eyes and breathe. Sharpless 2016: eye movements intact."
+  },
+  {
+   "claim": "The man at the door isn't real: a hallucination of a person in the room is typical, made by the still dreaming brain.",
+   "where": "b2-b4",
+   "url": [
+    "https://www.nhs.uk/conditions/sleep-paralysis/",
+    "https://my.clevelandclinic.org/health/diseases/21974-sleep-paralysis",
+    "https://health.osu.edu/health/sleep/whats-happening-to-the-body-during-sleep-paralysis",
+    "https://www.frontiersin.org/articles/10.3389/fpsyt.2017.00253/full"
+   ],
+   "note": "Ohio State: figures are vivid dream fragments while coming out of sleep. About 75 % of episodes have some hallucination (Sleep Foundation). Not everybody sees a figure; the video shows one typical case. The mirror is a drawn clue for the puzzle, not a medical claim."
+  },
+  {
+   "claim": "Every night your brain switches your muscles off in dream (REM) sleep so you don't act out your dreams.",
+   "where": "b5",
+   "url": [
+    "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+    "https://my.clevelandclinic.org/health/diseases/21974-sleep-paralysis",
+    "https://my.clevelandclinic.org/health/body/12148-sleep-basics"
+   ],
+   "note": "NIH: 'Your muscles normally become limp to prevent you from acting out your dreams.' 4-6 sleep cycles a night, each with REM."
+  },
+  {
+   "claim": "You woke up too early: muscles still off (atonia), dream still on.",
+   "where": "b6",
+   "url": [
+    "https://www.nhs.uk/conditions/sleep-paralysis/",
+    "https://www.sleepfoundation.org/parasomnias/sleep-paralysis",
+    "https://health.osu.edu/health/sleep/whats-happening-to-the-body-during-sleep-paralysis"
+   ],
+   "note": "NHS: muscles stay in sleep mode while the brain is active. Sleep Foundation: REM atonia and vivid dreaming carry over into wakefulness."
+  },
+  {
+   "claim": "Scary but usually harmless.",
+   "where": "b7",
+   "url": [
+    "https://www.nhs.uk/conditions/sleep-paralysis/",
+    "https://my.clevelandclinic.org/health/diseases/21974-sleep-paralysis",
+    "https://www.sleepfoundation.org/parasomnias/sleep-paralysis"
+   ]
+  },
+  {
+   "claim": "Over in minutes: seconds to a few minutes, at most about 20 minutes; average around 6.",
+   "where": "b7",
+   "url": [
+    "https://www.nhs.uk/conditions/sleep-paralysis/",
+    "https://my.clevelandclinic.org/health/diseases/21974-sleep-paralysis",
+    "https://www.sleepfoundation.org/parasomnias/sleep-paralysis",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4958367/"
+   ],
+   "note": "The clock runs from 3:07 to 3:12 as an example, no number is spoken."
+  },
+  {
+   "claim": "Stay calm, breathe slowly, wiggle one finger: small movements may help you come out of it sooner.",
+   "where": "b8",
+   "url": [
+    "https://my.clevelandclinic.org/health/diseases/21974-sleep-paralysis",
+    "https://www.sleepfoundation.org/parasomnias/sleep-paralysis",
+    "https://research.gold.ac.uk/id/eprint/33215"
+   ],
+   "note": "There is no sure way to stop an episode; the finger is a tip from the sources, not a cure. The tape that rips at once is a drawing."
+  },
+  {
+   "claim": "How common: between about 8 % (Sharpless & Barber 2011) and about 30 % (Hefnawy 2024, 76 studies, 167,133 people) have had it at least once.",
+   "where": "not in the voice",
+   "url": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156892/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10902800/",
+    "https://my.clevelandclinic.org/health/diseases/21974-sleep-paralysis"
+   ],
+   "note": "Sources disagree, so no number is spoken. The caption says 'as many as three in ten people'."
+  },
+  {
+   "claim": "See a doctor if it happens often, if you are very anxious about it or always tired.",
+   "where": "caption",
+   "url": [
+    "https://www.nhs.uk/conditions/sleep-paralysis/"
+   ]
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 2,
+ "factcheck": {
+  "date": "2026-12-28",
+  "ok": true,
+  "by": "claude",
+  "note": "Every spoken claim has an official source (NHS, NIH) or at least two independent ones. Prevalence numbers disagree and stay out of the voice."
+ },
+ "music_dips": [
+  [
+   "b4",
+   0.4
+  ]
+ ],
+ "gap": {
+  "hook": 0.14,
+  "b1": 0.14,
+  "b2": 0.14,
+  "b3": 0.14,
+  "b4": 0.14,
+  "b5": 0.14,
+  "b6": 0.14,
+  "b7": 0.14,
+  "b8": 0.62
+ }
+}
