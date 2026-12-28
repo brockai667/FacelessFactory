@@ -65,15 +65,18 @@
   function jit(sel, t, d, a) { tl.fromTo(sel, { x: -a, y: a * 0.4 }, { x: a, y: -a * 0.4, duration: 0.045, ease: "none", yoyo: true, repeat: Math.max(1, Math.round(d / 0.045)) | 1, immediateRender: false }, t); S(sel, { x: 0, y: 0 }, t + ((Math.max(1, Math.round(d / 0.045)) | 1) + 1) * 0.045 + 0.01); }
 
   // =====================================================================  P: panvica, ruka, tri karty (frame 0)
-  function fist(x, y, r, k, m) { var i, s = '<g transform="translate(' + x + " " + y + ") rotate(" + r + ") scale(" + (m * k) + " " + k + ')">', bk = "M-84 28 Q-96 118 -54 176 L72 188 Q110 120 86 26 Q0 -8 -84 28 Z"; s += sh(bk, 10, 0.3) + pa(bk, SK, SKD, 6) + ln("M-44 112 q36 20 84 6", SKD, 5, 'opacity="0.6"');
-    for (i = 0; i < 4; i++) { var yy = -62 + (i === 0 ? 14 : i === 3 ? 10 : 0); s += sh(rr(-84 + i * 42, yy, 44, 116, 22), 8, 0.25) + pa(rr(-84 + i * 42, yy, 44, 116, 22), SK, SKD, 6) + ln("M" + (-72 + i * 42) + " " + (yy + 82) + " h20 M" + (-72 + i * 42) + " " + (yy + 48) + " h20", SKD, 4, 'opacity="0.55"') + pa(rr(-75 + i * 42, yy + 5, 26, 26, 11), SKL); }
-    var th = "M84 70 Q142 44 150 -10 Q152 -46 122 -44 Q98 -40 96 -4 Q80 20 62 38 Z"; s += sh(th, 8, 0.25) + pa(th, SK, SKD, 6) + pa("M126 -36 q18 2 16 24 q-12 6 -24 0 q-2 -20 8 -24 Z", SKL); return s + "</g>"; }
-  function smokeCol(id, x, seed, k) { var s = "", i, j, r = PF.rnd(seed), q = [[0, 0, 1], [64, -200, 0.82], [-46, -392, 1.12]]; for (j = 0; j < 4; j++) for (i = 0; i < 3; i++) s += cloud(x + q[i][0] * k, 1060 - j * 570 + q[i][1], q[i][2] * k * 0.9, "#f8eef6", "#c9b3d3"); return g(id, s); }
+  // ruka na rucke: palec, dlan a predlaktie su JEDNA silueta (ziadny spoj na zapasti), styri prsty lezia navrchu
+  var ARM = "M1018 1110 C1042 1190 1042 1262 1014 1326 C1001 1356 1002 1384 1008 1414 C1040 1590 1100 1760 1190 1950 Q1290 2180 1330 2420 H930 Q900 2110 880 2010 C836 1790 816 1640 810 1490 C808 1440 798 1408 770 1374 C706 1302 652 1226 634 1130 C624 1072 646 1032 680 1032 C712 1033 722 1068 724 1100 C726 1134 738 1160 762 1180 L800 1090 Q876 1065 1018 1110 Z";
+  function fist(x, y, r, k, m) { var i, s = "", H4 = [26, 4, 0, 16], e = "";   // prsty vyrastaju z chrbta ruky: dole bez obrysu, medzi nimi len kratke ciary
+    for (i = 0; i < 4; i++) { var L = -86 + i * 43, T = -74 + H4[i], d = "M" + L + " 60 V" + (T + 22) + " q0 -22 21.5 -22 q21.5 0 21.5 22 V60";
+      s += pa(d + " V92 H" + (L + (i ? 0 : 12)) + " V60 Z", SK) + ln(d, SKD, 6) + pa(rr(L + 9, T + 6, 25, 27, 11), SKL) + ln("M" + (L + 13) + " " + (T + 52) + " q8.5 5 17 0", SKD, 4, 'opacity="0.55"'); e += ln("M" + (L + 10) + " 76 q11 -11 23 0", SKD, 4.5, 'opacity="0.6"'); }
+    return '<g transform="translate(' + x + " " + y + ") rotate(" + r + ") scale(" + (m * k) + " " + k + ')">' + s + e + "</g>"; }
+  function smokeCol(id, x, seed, k) { var s = "", i, j, r = PF.rnd(seed), q = [[0, 0, 1], [64, -200, 0.82], [-46, -392, 1.12]]; for (j = -1; j < 4; j++) for (i = 0; i < 3; i++) s += cloud(x + q[i][0] * k, 1060 - j * 570 + q[i][1], q[i][2] * k * 0.9, "#f8eef6", "#c9b3d3"); return g(id, s); }
   var FL = [[64, 60, 236], [164, 56, 178], [262, 52, 150], [360, 54, 160], [458, 52, 146], [556, 54, 166], [652, 58, 190], [738, 56, 214]];
   function buildP() {
-    var s = '<defs>' + rad("hp_gR", "#ff2f14", 0.95, 0) + rad("hp_gO", "#ffcf5a", 0.95, 0) + "</defs>", i;
+    var s = '<defs>' + rad("hp_gR", "#ff2f14", 0.95, 0) + rad("hp_gO", "#ffcf5a", 0.95, 0) + '<clipPath id="hp_cS"><rect x="-400" y="-400" width="1900" height="1490"/></clipPath></defs>', i;
     s += '<rect x="-400" y="-400" width="1900" height="2800" fill="#ff8343"/>' + g("hp_Pr", rays(540, 1050, "#ffa25f", 13)) + '<circle cx="420" cy="1080" r="620" fill="url(#hp_gO)" opacity="0.8"/>';
-    s += smokeCol("hp_Ps0", 250, 3, 1.05) + smokeCol("hp_Ps1", 560, 4, 0.9);
+    s += '<g clip-path="url(#hp_cS)">' + smokeCol("hp_Ps0", 250, 3, 1.05) + smokeCol("hp_Ps1", 560, 4, 0.9) + "</g>";   // orez: dym sa rodi az za okrajom panvice
     // sporak
     s += pa("M-60 1268 H1140 V1360 H-60 Z", "#5a5088", "#2b2448", 9) + ln("M40 1300 H760", "#2b2448", 26) + ln("M130 1262 V1300 M655 1262 V1300", "#2b2448", 22);
     FL.forEach(function (q, k) { s += g("hp_Pf" + k, flame(q[0], 1300, q[1], q[2])); });
@@ -84,8 +87,7 @@
     s += g("hp_Pp", panArt("hp_Pp"));
     s += '<circle id="hp_Pg" cx="872" cy="1084" r="290" fill="url(#hp_gR)"/>';
     s += g("hp_Pbs", at(872, 1070, g("hp_Pbsi", pa(burst(12, 210, 330, 0.1), "#fff3c4", null, 0) + pa(burst(12, 170, 272, 0.36), GOLD, null, 0) + pa(burst(12, 130, 214, 0.1), "#ff6a2a", null, 0))), 0);
-    var arm = "M799 1394 Q806 1640 880 2010 Q900 2110 930 2420 H1330 Q1290 2180 1190 1950 Q1050 1650 1000 1350 Z";
-    s += g("hp_Ph", sh(arm, 14, 0.3) + pa(arm, SK, SKD, 9) + ln("M836 1470 Q856 1640 890 1780", SKL, 14, 'opacity="0.8"') + fist(878, 1078, -7, 1.62, -1) + pa("M808 1356 L988 1318 L1002 1396 L814 1448 Z", SK) + g("hp_Phg", '<circle cx="878" cy="1090" r="190" fill="url(#hp_gR)" opacity="0.62"/>'));
+    s += g("hp_Ph", sh(ARM, 14, 0.3) + pa(ARM, SK, SKD, 10) + ln("M838 1486 Q856 1640 890 1780", SKL, 14, 'opacity="0.8"') + pa("M660 1050 q26 -8 34 18 q4 20 0 34 q-20 10 -36 0 q-8 -30 2 -52 Z", SKL) + ln("M664 1160 q18 16 40 6", SKD, 7, 'opacity="0.5"') + fist(878, 1078, -7, 1.62, -1) + g("hp_Phg", '<circle cx="878" cy="1090" r="190" fill="url(#hp_gR)" opacity="0.62"/>'));
     s += g("hp_Pb0", bolt(694, 934, -44, 1.12)) + g("hp_Pb1", bolt(866, 906, -4, 0.92)) + g("hp_Pb2", bolt(1030, 930, 40, 1.0));
     // karty
     s += g("hp_Pc", card("hp_Pc0", 206, 650, 304, 356, "#4aa3e8", "#22649f", iceCube(), "ICE", 66, -6, 0.98) + card("hp_Pc1", 540, 632, 304, 356, "#e5588a", "#a8325f", butter(), "BUTTER", 60, 2, 0.88) + card("hp_Pc2", 874, 650, 304, 356, "#ffb531", "#c77f12", tapIco(), "TAP", 66, 6, 0.92));
@@ -169,7 +171,7 @@
     s += '<circle cx="540" cy="620" r="760" fill="url(#hp_gV)"/>';
     for (k = 0; k < 3; k++) s += g("hp_Ce" + k, pa(rr(CX[k] - 150, 420, 300, 384, 34), "#1c1030", CREAM, 9, 'fill-opacity="0.25" stroke-dasharray="30 24"') + tx(CX[k], 676, 190, CREAM, "?", "opacity:0.75"));
     var ic = [["#4aa3e8", "#22649f", iceCube(), "ICE", 70, 1.06], ["#e5588a", "#a8325f", butter(), "BUTTER", 66, 0.94], ["#ffb531", "#c77f12", tapIco(), "TAP", 70, 1.02]];
-    o = ""; for (k = 0; k < 3; k++) { var q = ic[k]; o += g("hp_Cc" + k, card("hp_Cw" + k, CX[k], 612, 322, 400, q[0], q[1], q[2], q[3], q[4], 0, q[5]) + g("hp_Cx" + k, at(CX[k] - (k === 2 ? 96 : 0), k === 2 ? 474 : 580, g("hp_Cx" + k + "i", k === 2 ? tick(0.46) : bigX(0.56))), 0), 0); }
+    o = ""; for (k = 0; k < 3; k++) { var q = ic[k]; o += g("hp_Cc" + k, card("hp_Cw" + k, CX[k], 612, 322, 400, q[0], q[1], q[2], q[3], q[4], 0, q[5]) + g("hp_Cx" + k, at(CX[k] - (k === 2 ? 96 : 0), k === 2 ? 474 : 568, g("hp_Cx" + k + "i", k === 2 ? tick(0.46) : bigX(0.5))), 0), 0); }
     for (k = 0; k < 2; k++) o += g("hp_Cn" + k, at(0, 612, pa(rr(-176, -215, 352, 430, 50), "none", RED, 22)), 0);
     o += g("hp_Cs", at(0, 612, pa(rr(-176, -215, 352, 430, 50), "none", "#5fe39a", 24)), 0);
     s += g("hp_Cg", o);
@@ -180,7 +182,7 @@
     // zoznam
     var cl = sh(rr(-216, -226, 432, 470, 30), 16, 0.35) + pa(rr(-216, -226, 432, 470, 30), "#c98a4e", "#7d4f24", 10) + pa(rr(-188, -186, 376, 404, 12), CREAM, "#d8cbb0", 6) + pa(rr(-92, -262, 184, 70, 18), CHR, CHRD, 8) + ci(0, -236, 11, CHRD);
     cl += tx(0, -96, 62, RED, "DON’T LIST", "letter-spacing:-1px") + ln("M-160 -66 H160", INK, 7);
-    [18, 144].forEach(function (y, k) { cl += '<g transform="translate(-136 ' + (y - 22) + ') scale(0.13)">' + pa("M-250 -190 L-186 -254 L254 186 L190 250 Z M250 -194 L188 -256 L-254 190 L-188 254 Z", RED) + "</g>" + g("hp_Cq" + k, tx(34, y + 6, 78, "#a99b84", "? ? ?")) + g("hp_Cl" + k, tx(34, y + 2, 66, INK, k ? "BUTTER" : "ICE"), 0) + (k ? "" : ln("M-160 60 H160", "#d8cbb0", 5)); });
+    [18, 144].forEach(function (y, k) { cl += '<g transform="translate(-136 ' + (y - 22) + ') scale(0.13)">' + pa("M-250 -190 L-186 -254 L254 186 L190 250 Z", RED) + pa("M250 -194 L188 -256 L-254 190 L-188 254 Z", RED) + "</g>" + g("hp_Cq" + k, tx(34, y + 6, 78, "#85765d", "? ? ?")) + g("hp_Cl" + k, tx(34, y + 2, 66, INK, k ? "BUTTER" : "ICE"), 0) + (k ? "" : ln("M-160 60 H160", "#d8cbb0", 5)); });
     s += g("hp_Cbo", g("hp_Cb", at(800, 1120, cl, 4)), 0);
     // PICK ONE + ubiehajuci cas
     s += g("hp_Ct", g("hp_Cti", at(540, 208, sh(rr(-392, -108, 784, 216, 30), 14, 0.35) + pa(rr(-392, -108, 784, 216, 30), CREAM, RED, 14) + tx(0, 14, 120, RED, "PICK ONE", "letter-spacing:2px") + pa(rr(-350, 50, 700, 36, 18), INK) + g("hp_Cbar", pa(rr(-344, 56, 688, 24, 12), GOLD)) + g("hp_Cbar2", pa(rr(-344, 56, 688, 24, 12), "#ff5a3c"), 0), -1.5)));
@@ -210,8 +212,8 @@
     for (n = 0; n < 4; n++) { var k = [0, 1, 2, 1][n], a = t + 0.12 + n * 0.3; B.c.look([-15, 0, 15][k], -13, a, 0.08); X("hpc_head", { r: [-7, 0, 7][k] }, a, 0.12); X("hp_Cc" + k, { s: 1.1, ty: -14 }, a, 0.1, "power2.out"); X("hp_Cc" + k, { s: 1, ty: 0 }, a + 0.11, 0.16, "sine.inOut"); }
     X("hp_Ct", { ty: -420 }, e + 0.02, 0.2, "power2.in");
   };
-  function out(k, t, mo) { slam("hp_Cx" + k, t - 0.1, 11); X("hp_Cc" + k, { s: 0.9, r: k ? 5 : -5 }, t + 0.04, 0.16, "back.out(2)"); B.c.mouth(mo || "mO", t); B.c.look([-15, 0, 15][k], -13, t - 0.02, 0.08); S("#hp_Cq" + k, { opacity: 0 }, t + 0.3); S("#hp_Cl" + k, { opacity: 1 }, t + 0.3); ft("#hp_Cl" + k, { scale: 1.7, svgOrigin: "34 " + (k ? 124 : -2) }, { scale: 1, svgOrigin: "34 " + (k ? 124 : -2) }, t + 0.3, 0.14, "power3.in"); }
-  G.xice = function (t) { X("hp_Cg", { ty: -96, s: 1.05 }, PF.at("b3", "not") + 0.02, 0.3, "back.out(1.3)"); out(0, t); };
+  function out(k, t, mo) { slam("hp_Cx" + k, t - 0.1, 11); X("hp_Cc" + k, { s: 0.9, r: k ? 5 : -5 }, t + 0.04, 0.16, "back.out(2)"); B.c.mouth(mo || "mO", t); B.c.look([-15, 0, 15][k], -13, t - 0.02, 0.08); S("#hp_Cq" + k, { opacity: 0 }, t + 0.3); S("#hp_Cl" + k, { opacity: 1 }, t + 0.3); ft("#hp_Cl" + k, { scale: k ? 1.25 : 1.6, svgOrigin: "34 " + (k ? 124 : -2) }, { scale: 1, svgOrigin: "34 " + (k ? 124 : -2) }, t + 0.3, 0.14, "power3.in"); }
+  G.xice = function (t) { X("hp_Cg", { ty: -96, s: 0.98 }, PF.at("b3", "not") + 0.02, 0.3, "back.out(1.3)"); out(0, t); };
   G.back = function (t) { go(t + 0.02, "C", "iris", 540, 520); B.c.look(0, -13, t, 0); B.c.mouth("mWob", t); X("hpc_head", { r: 0 }, t, 0); X("hp_Cc1", { s: 1.1 }, t + 0.3, 0.12); X("hp_Cc1", { s: 1.02 }, t + 0.43, 0.14); };
   G.xbutter = function (t) { out(1, t); };
   G.back2 = function (t) { go(t + 0.02, "C", "iris", 886, 520); B.c.look(15, -13, t, 0); B.c.mouth("mWob", t); X("hpc_head", { r: 5 }, t, 0); X("hp_Cc2", { s: 1.1 }, t + 0.3, 0.12); X("hp_Cc2", { s: 1.02 }, t + 0.43, 0.14); };
@@ -260,7 +262,7 @@
     // ukazovatel skody
     s += g("hp_Hm", at(540, 196, sh(rr(-430, -118, 860, 236, 34), 16, 0.38) + pa(rr(-430, -118, 860, 236, 34), CREAM, INK, 11) + tx(0, -10, 104, RED, "DAMAGE", "letter-spacing:4px") + pa(rr(-392, 22, 784, 66, 33), INK) + '<clipPath id="hp_hmc"><path d="' + rr(-382, 32, 764, 46, 23) + '"/></clipPath><g clip-path="url(#hp_hmc)">' + g("hp_Hmb", '<rect x="-382" y="32" width="764" height="46" fill="url(#hp_gD)"/>') + "</g>", -1.5), 0);
     s += g("hp_Ht", at(540, 208, sh(rr(-420, -92, 840, 184, 30), 14, 0.38) + pa(rr(-420, -92, 840, 184, 30), CREAM, RED, 14) + tx(0, 40, 112, RED, "TRAPS HEAT"), -2), 0);
-    s += g("hp_Hl", at(560, 214, sh(rr(-370, -96, 740, 192, 30), 14, 0.38) + pa(rr(-370, -96, 740, 192, 30), CREAM, INK, 12) + tx(0, 44, 124, RED, "LEAVE IT"), 2), 0) + g("hp_Hla", ln("M842 330 Q880 470 722 548", CREAM, 44) + pa("M760 494 L664 584 L794 600 Z", CREAM, CREAM, 26) + ln("M842 330 Q880 470 722 548", RED, 24) + pa("M760 494 L664 584 L794 600 Z", RED, RED, 8), 0);
+    s += g("hp_Hl", at(560, 214, sh(rr(-370, -96, 740, 192, 30), 14, 0.38) + pa(rr(-370, -96, 740, 192, 30), CREAM, INK, 12) + tx(0, 44, 124, RED, "LEAVE IT"), 2), 0) + g("hp_Hla", ln("M834 330 Q870 470 698 546", CREAM, 44) + pa("M736 492 L640 582 L770 598 Z", CREAM, CREAM, 26) + ln("M834 330 Q870 470 698 546", RED, 24) + pa("M736 492 L640 582 L770 598 Z", RED, RED, 8), 0);
     s += g("hp_Hsp", [0, 1, 2, 3, 4, 5, 6, 7].map(function (k) { return g("hp_Hsp" + k, star(430, 430, 2.1, k % 2 ? GOLD : "#ffffff")); }).join(""), 0);
     svgScene("H", '<defs>' + rad("hp_gW", "#ffffff", 0.32, 0) + '<linearGradient id="hp_gD" gradientUnits="userSpaceOnUse" x1="-382" y1="0" x2="382" y2="0"><stop offset="0" stop-color="#3fae72"/><stop offset="0.45" stop-color="#ffd34d"/><stop offset="1" stop-color="#e2332a"/></linearGradient><clipPath id="hp_hc">' + hShapes() + '</clipPath><clipPath id="hp_hfr"><circle id="hp_hfc" cx="470" cy="800" r="0"/></clipPath></defs>' + s);
     P("hp_Hh", 540, 1400); P("hp_Hi", 512, 690); P("hp_Hb", 0, 0); P("hp_Hmb", -382, 55, { sx: 0 }); P("hp_Hm", 540, 196); P("hp_Ht", 540, 208); P("hp_Hl", 560, 214); P("hp_Hr0b", 0, 0); P("hp_Hr0f", 0, 0); P("hp_Hr1b", 0, 0); P("hp_Hr1f", 0, 0);
@@ -340,11 +342,11 @@
   T3.secs = function (t) {   // "not twenty seconds": sekundova rucicka prejde 20 s, ruka ujde prilis skoro
     var a = PF.at("b6", "not"), b = PF.at("b6", "seconds"), k, n = 5; S("#hp_Wlm", { opacity: 0 }, a - 0.05); S("#hp_Wls", { opacity: 1 }, a - 0.05); X("hp_Wls", { s: 1.3 }, a - 0.06, 0); X("hp_Wls", { s: 1 }, a - 0.05, 0.2, "back.out(2)"); X("hp_Wmh", { r: 0 }, a - 0.1, 0.1);
     for (k = 1; k <= n; k++) X("hp_Wsh", { r: 120 * k / n }, a + (b - a - 0.1) * (k - 1) / n, 0.07, "back.out(2)"); ft("#hp_Wr", { attr: { "stroke-dashoffset": WC / 3 } }, { attr: { "stroke-dashoffset": 0 } }, a, b - a - 0.1, "none");
-    X("hp_Wa", { tx: 330, ty: 40, r: 7 }, b - 0.22, 0.28, "power2.in"); S("#hp_Wfhap", { opacity: 0 }, b - 0.2); S("#hp_Wfow", { opacity: 1 }, b - 0.2); O("#hp_Wg", 0.5, 1, b - 0.2, 0.25); X("hp_Wsp", { ty: 268 }, b - 0.12, 0.16, "power2.in"); S("#hp_Wfl", { opacity: 0 }, b - 0.1);
+    X("hp_Wa", { tx: 330, ty: 40, r: 7 }, b - 0.22, 0.28, "power2.in"); S("#hp_Wfhap", { opacity: 0 }, b - 0.2); S("#hp_Wfow", { opacity: 1 }, b - 0.2); O("#hp_Wg", 0.5, 1, b - 0.2, 0.25); X("hp_Wsp", { ty: 268 }, b - 0.12, 0.16, "power2.in"); S("#hp_Wfl", { opacity: 0 }, b - 0.1); S("#hp_Wdr", { opacity: 0 }, b - 0.2);
   };
   T3.xsec = function (t) { S("#hp_Wx", { opacity: 1 }, t + 0.02); ft("#hp_Wxi", { scale: 2.4, rotation: -25, svgOrigin: "0 0" }, { scale: 1, rotation: 0, svgOrigin: "0 0" }, t + 0.02, 0.15, "power3.in"); PF.punch(t + 0.16, 1.04); shake(t + 0.16, 0.26, 11); };
   T3.sweep = function (t) {  // "twenty whole minutes": minutova rucicka naozaj prejde od 12 po 4 (20 minut)
-    t = PF.at("b6", "twenty", 1); var e = PF.at("b6", "minutes") + 0.2, d = e - t, a = t - 0.06; S("#hp_Wx", { opacity: 0 }, a - 0.12); ft("#hp_Wr", { attr: { "stroke-dashoffset": 0 } }, { attr: { "stroke-dashoffset": WC / 3 } }, a - 0.12, 0.12, "none"); X("hp_Wa", { tx: 0, ty: 0, r: 0 }, a - 0.2, 0.3, "back.out(1.3)"); S("#hp_Wfow", { opacity: 0 }, a + 0.12); S("#hp_Wfhap", { opacity: 1 }, a + 0.12); O("#hp_Wg", 1, 0.1, a + 0.1, d); X("hp_Wsp", { ty: 0 }, a - 0.08, 0.14, "power2.out"); S("#hp_Wfl", { opacity: 1 }, a + 0.2);
+    t = PF.at("b6", "twenty", 1); var e = PF.at("b6", "minutes") + 0.2, d = e - t, a = t - 0.06; S("#hp_Wx", { opacity: 0 }, a - 0.12); ft("#hp_Wr", { attr: { "stroke-dashoffset": 0 } }, { attr: { "stroke-dashoffset": WC / 3 } }, a - 0.12, 0.12, "none"); X("hp_Wa", { tx: 0, ty: 0, r: 0 }, a - 0.2, 0.3, "back.out(1.3)"); S("#hp_Wfow", { opacity: 0 }, a + 0.12); S("#hp_Wfhap", { opacity: 1 }, a + 0.12); O("#hp_Wg", 1, 0.1, a + 0.1, d); X("hp_Wsp", { ty: 0 }, a - 0.08, 0.14, "power2.out"); S("#hp_Wfl", { opacity: 1 }, a + 0.2); S("#hp_Wdr", { opacity: 1 }, a + 0.14);
     S("#hp_Wls", { opacity: 0 }, a - 0.02); S("#hp_Wlm", { opacity: 1 }, a - 0.02); X("hp_Wlm", { s: 1.5 }, a - 0.03, 0); X("hp_Wlm", { s: 1.1 }, a - 0.02, 0.22, "back.out(2)"); X("hp_Wsh", { r: 120 + 360 * 4 }, a, d + 0.06, "none"); X("hp_Wmh", { r: 120 }, a, d + 0.06, "none"); ft("#hp_Ww", { attr: { "stroke-dashoffset": WC / 3 } }, { attr: { "stroke-dashoffset": 0 } }, a, d + 0.06, "none");
     [5, 10, 15, 20].forEach(function (n) { var u = a + (d + 0.06) * n / 20, an = n * Math.PI / 30, og = f1(262 * Math.sin(an)) + " " + f1(-262 * Math.cos(an)); S("#hp_Wn" + n, { opacity: 1 }, u - 0.05); ft("#hp_Wn" + n, { scale: 1.9, svgOrigin: og }, { scale: 1, svgOrigin: og }, u - 0.05, 0.18, "back.out(1.6)"); }); X("hp_Wz", { s: 1.025 }, a, d, "sine.inOut"); PF.punch(e - 0.02, 1.04);
   };
@@ -399,8 +401,8 @@
     // "druhy pokus" + voda na ruku v kuchyni
     document.querySelector("#hp_P svg").insertAdjacentHTML("beforeend", g("hp_Pt", at(540, 330, sh(rr(-356, -122, 712, 244, 38), 18, 0.38) + pa(rr(-356, -122, 712, 244, 38), CREAM, INK, 14) + pa("M-356 -56 V-84 Q-356 -122 -318 -122 H318 Q356 -122 356 -84 V-56 Z", INK) + pa("M-316 -118 h70 l-40 58 h-70 Z M-176 -118 h70 l-40 58 h-70 Z M-36 -118 h70 l-40 58 h-70 Z M104 -118 h70 l-40 58 h-70 Z M244 -118 h70 l-40 58 h-70 Z", CREAM) + tx(0, 86, 146, RED, "TAKE 2"), -3), 0)); P("hp_Pt", 540, 330);
     document.getElementById("hp_Kfr").innerHTML = g("hp_Ksp", [[262, 872, 40], [312, 850, 50], [362, 874, 40], [230, 900, 26], [396, 902, 26]].map(function (q) { return ci(q[0], q[1], q[2] + 7, WATD); }).join("") + [[262, 872, 40], [312, 850, 50], [362, 874, 40], [230, 900, 26], [396, 902, 26]].map(function (q) { return ci(q[0], q[1], q[2], WATL); }).join(""), 0) +
-      g("hp_Kdr", [[206, 830], [420, 836], [180, 880], [440, 890]].map(function (q, k) { return at(q[0], q[1], g("hp_Kdr" + k, pa("M0 -24 q-22 32 0 46 q22 -14 0 -46 Z", WAT, "#ffffff", 6))); }).join(""), 0) + g("hp_K20", at(806, 330, sh(rr(-236, -100, 472, 200, 34), 16, 0.38) + pa(rr(-236, -100, 472, 200, 34), "#3568c9", CREAM, 14) + tx(0, 46, 126, "#ffffff", "20 MIN"), 3), 0) + g("hp_Ksm", cloud(250, 640, 0.42, "#ffffff", "#cfe6ee") + cloud(390, 600, 0.5, "#ffffff", "#cfe6ee"), 0);
-    P("hp_Ksp", 312, 870); P("hp_K20", 806, 330); [0, 1, 2, 3].forEach(function (k) { loopTo("#hp_Kdr" + k, { x: 0, y: 0, scale: 1.1, svgOrigin: "0 0" }, { x: [-70, 60, -90, 70][k], y: [-40, -50, 30, 20][k], scale: 0.15, svgOrigin: "0 0", ease: "power1.out" }, [0.4, 0.46, 0.5, 0.42][k]); }); yoyo("#hp_Ksm", { y: 24 }, { y: -30 }, 0.9);
+      g("hp_Kdr", [[206, 830], [420, 836], [180, 880], [440, 890]].map(function (q, k) { return at(q[0], q[1], g("hp_Kdr" + k, pa("M0 -24 q-22 32 0 46 q22 -14 0 -46 Z", WAT, "#ffffff", 6))); }).join(""), 0) + g("hp_K20", at(778, 330, sh(rr(-236, -100, 472, 200, 34), 16, 0.38) + pa(rr(-236, -100, 472, 200, 34), "#3568c9", CREAM, 14) + tx(0, 46, 126, "#ffffff", "20 MIN"), 3), 0) + g("hp_Ksm", cloud(250, 640, 0.42, "#ffffff", "#cfe6ee") + cloud(390, 600, 0.5, "#ffffff", "#cfe6ee"), 0);
+    P("hp_Ksp", 312, 870); P("hp_K20", 778, 330); [0, 1, 2, 3].forEach(function (k) { loopTo("#hp_Kdr" + k, { x: 0, y: 0, scale: 1.1, svgOrigin: "0 0" }, { x: [-70, 60, -90, 70][k], y: [-40, -50, 30, 20][k], scale: 0.15, svgOrigin: "0 0", ease: "power1.out" }, [0.4, 0.46, 0.5, 0.42][k]); }); yoyo("#hp_Ksm", { y: 24 }, { y: -30 }, 0.9);
   }
   A.rew = function (t) {   // "so, rewind": obraz sa zmensi na policko filmu a pas prebehne az k panvici
     var w = PF.at("end", "rewind"), y = PF.at("end", "you"), a = t - 0.04, b = w - 0.1, c = y - 0.2, D = c - b;
@@ -423,7 +425,7 @@
   A.water = function (t) {   // voda na ruku, ulava; potom kruh spat na prvy obraz
     var e = TOT - 0.36; X("hp_Kth", { r: -34 }, t - 0.02, 0.12, "back.out(2)"); S("#hp_Kst", { opacity: 1 }, t + 0.06); X("hp_Ksp", { s: 0.01 }, t + 0.05, 0); S("#hp_Ksp,#hp_Kdr", { opacity: 1 }, t + 0.09); X("hp_Ksp", { s: 1 }, t + 0.09, 0.2, "back.out(2)"); PF.punch(t + 0.1, 1.04);
     face(B.k, t + 0.14, "eyesHap", "mBig", 0, 0, 0, -8, 0.1); X("hpk_head", { r: -5 }, t + 0.14, 0.2, "back.out(2)"); X("hpk_armR", { r: -146 }, t + 0.24, 0.2, "back.out(1.8)"); ft("#hpk_bg", { scale: 1, svgOrigin: "428 1164" }, { scale: 0.2, svgOrigin: "428 1164" }, t + 0.2, 0.45, "power1.in"); O("#hp_Ksm", 0, 0.95, t + 0.18, 0.12);
-    S("#hp_K20", { opacity: 1 }, t + 0.3); X("hp_K20", { s: 1.4, r: 10 }, t + 0.29, 0); X("hp_K20", { s: 1, r: 0 }, t + 0.3, 0.15, "power3.in"); shake(t + 0.44, 0.18, 7);
+    S("#hp_K20", { opacity: 1 }, t + 0.3); X("hp_K20", { s: 0.45, r: -10 }, t + 0.29, 0); X("hp_K20", { s: 1, r: 0 }, t + 0.3, 0.22, "back.out(1.7)"); shake(t + 0.44, 0.18, 7);
     pReset(e - 0.1, true); S("#hp_Pt", { opacity: 0 }, e - 0.1); go(e, "P", "iris", 540, 860);
     tl.fromTo("#hook", { clipPath: "circle(0px at 480px 740px)" }, { clipPath: "circle(1500px at 480px 740px)", duration: 0.26, ease: "power2.in", immediateRender: false }, e); S("#hook", { clipPath: "none" }, e + 0.28);
   };

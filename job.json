@@ -2,7 +2,7 @@
  "slug": "paper-003-you-grabbed-a-hot-pan",
  "spec": "specs/ep03.json",
  "txt": "caption.txt",
- "cover": 0,
+ "cover": 0.0,
  "gate": [
   "--kind",
   "wakeup",

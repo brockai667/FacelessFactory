@@ -25,11 +25,11 @@ def run(*c, **k):
 
 shutil.copy(J["txt"], os.path.join(OUT, SLUG + ".txt"))
 S = json.load(open(J["spec"], encoding="utf-8"))
-for attempt in range(3):
+for attempt in range(4):
     r = run(sys.executable, "-X", "utf8", "engine/compose.py", os.path.join(H, J["spec"]), "--render", cwd=P)
     for l in (r.stdout + r.stderr).strip().splitlines():
         say(l)
-    if "edge-tts nevratil" not in r.stdout + r.stderr or attempt == 2:
+    if "edge-tts nevratil" not in r.stdout + r.stderr or attempt == 3:
         break
     say("the voice service gave nothing, again in 90 s (lines already spoken are kept)")      # seen 28.12.: 6x NoAudioReceived for one line
     time.sleep(90)
