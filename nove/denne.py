@@ -15,6 +15,7 @@ Poradie krokov je umyselne: najprv telefon (ten Buffer nepotrebuje), potom Buffe
 zastavi len YouTube a Instagram a beh je cerveny. Prazdna zasoba = nevyjde nic (stary format sa nikdy neprimiesa).
 YouTube: Buffer ma pre vsetkych spolocny denny strop, vynuluje sa o 9:00 (polnoc v Kalifornii). Preto vychadza hned po
 9:00, spusta sa viac behov denne a co strop odmietne, dalsi beh doplni sam (28. 12. 2026 stal cely YouTube).
+Ked ma repozitar tajomstva YOUTUBE_*, ide YouTube priamo (nove/youtube.py) a Buffer ostava len ako zaloha.
 Videa sa nikde nemazu. Token sa nikdy nevypisuje."""
 import argparse
 import datetime as dt
@@ -30,6 +31,8 @@ from pathlib import Path
 import requests
 
 TU = Path(__file__).resolve().parent
+sys.path.insert(0, str(TU))
+import youtube
 KOREN = TU.parent
 STAV = TU / "stav.json"
 API = "https://api.buffer.com"
@@ -222,6 +225,13 @@ def naplanuj(sluzba, url, titulok, popis, due):
     return res["post"]["id"]
 
 
+def priamo_na_youtube(z, due):
+    """Nahra video zo zasoby rovno na YouTube (bez Buffera) a vrati jeho ID."""
+    with tempfile.TemporaryDirectory() as tmp:
+        mp4 = stiahni_zo_zasoby(z["slug"], tmp)[0]
+        return youtube.nahraj(mp4, z["titulok"], z["popis"], due, KANAL.get("yt_id"), KANAL.get("yt_kategoria", "24"), KANAL.get("oznacit_ai"))
+
+
 def chyba_siete(z):
     return [s for s in KANAL["kanaly"] if s not in z["sluzby"]]
 
@@ -230,7 +240,26 @@ def do_buffera(z, due):
     """Naplanuje chybajuce siete videa z (zaznam vo vydane). Vrati False len pri skutocnej chybe, nie pri dennom strope."""
     ok = True
     for s in chyba_siete(z):
-        if z["pokusy"].get(s, 0) >= 3:
+        if s == "youtube" and youtube.zapnute():
+            try:
+                z["sluzby"][s] = "yt:" + priamo_na_youtube(z, due)
+                z.get("chyby", {}).pop(s, None)
+                print(f"  [youtube] nahrate priamo, vyjde {due:%d. %m. %H:%M}")
+                continue
+            except youtube.Odmietnute as e:
+                if z.get("yt_nejasne"):      # skorsi pokus mohol video nahrat a teraz sa to neda overit: Buffer by ho zdvojil
+                    z.setdefault("chyby", {})[s] = str(e)[:200]
+                    varuj(f"{KANAL['meno']}: YouTube nevie overit nedobehnute nahratie ({str(e)[:160]}), skusi dalsi beh")
+                    ok = False
+                    continue
+                varuj(f"{KANAL['meno']}: YouTube priame nahratie odmietol ({str(e)[:160]}), skusam Buffer")
+            except Exception as e:           # vysledok je nejasny: Buffer by mohol video zdvojit, dalsi beh zisti podla titulku, ci tam je
+                z["yt_nejasne"] = True
+                z.setdefault("chyby", {})[s] = str(e)[:200]
+                varuj(f"{KANAL['meno']}: YouTube priame nahratie nedobehlo ({str(e)[:160]}), skusi dalsi beh")
+                ok = False
+                continue
+        if z["pokusy"].get(s, 0) >= 3:       # pocitadlo plati len pre Buffer, priame nahratie sa skusa vzdy
             continue
         try:
             z["sluzby"][s] = naplanuj(s, z["video"], z["titulok"], z["popis"], due)
@@ -240,6 +269,10 @@ def do_buffera(z, due):
             z.setdefault("chyby", {})[s] = str(e)[:200]
             if STROP in str(e):
                 varuj(f"{KANAL['meno']}: {s} ma denny strop Buffera, {z['slug']} doplni dalsi beh")
+                continue
+            if "BUFFER_TOKEN chyba" in str(e) or "Buffer odmietol token" in str(e):   # token plati pre vsetky videa: nie je to pokus
+                varuj(f"{KANAL['meno']}: {s} caka na novy BUFFER_TOKEN, {z['slug']} doplni beh po jeho obnove")
+                ok = False
                 continue
             z["pokusy"][s] = z["pokusy"].get(s, 0) + 1
             ok = False
@@ -349,6 +382,7 @@ def kontrola(st):
         if chyba:
             ok = False
             print(f"   CHYBA v zasobe: {slug} nema {', '.join(chyba)}")
+    ok &= youtube.kontrola(KANAL.get("yt_id"))
     try:
         gql("query{account{id}}")
         print("== Buffer token OK")

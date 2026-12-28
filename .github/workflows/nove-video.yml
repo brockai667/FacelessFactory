@@ -44,6 +44,9 @@ jobs:
       - name: Video zo zasoby
         env:
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}   # plati 90 dni, obnovuje Damian
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}          # nepovinne: ked su vsetky tri, YouTube ide priamo, bez Buffera
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           GH_TOKEN: ${{ github.token }}
           REZIM: ${{ github.event.inputs.rezim || 'video' }}
           HODINA: ${{ github.event.inputs.hodina }}
