@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """MindBlown in the cloud, the part that runs on GitHub (paper-render.yml). Everything about this one episode is in job.json, written by posli.py.
 compose + build + render with the format's own engine -> final encode -> gate on the final file -> cover + contact sheet.  Exit 1 = gate failed."""
-import glob, json, os, re, shlex, shutil, subprocess, sys
+import glob, json, os, re, shlex, shutil, subprocess, sys, time
 
 H = os.path.dirname(os.path.abspath(__file__)); os.chdir(H)
 J = json.load(open("job.json", encoding="utf-8")); SLUG = J["slug"]
@@ -25,9 +25,14 @@ def run(*c, **k):
 
 shutil.copy(J["txt"], os.path.join(OUT, SLUG + ".txt"))
 S = json.load(open(J["spec"], encoding="utf-8"))
-r = run(sys.executable, "-X", "utf8", "engine/compose.py", os.path.join(H, J["spec"]), "--render", cwd=P)
-for l in (r.stdout + r.stderr).strip().splitlines():
-    say(l)
+for attempt in range(3):
+    r = run(sys.executable, "-X", "utf8", "engine/compose.py", os.path.join(H, J["spec"]), "--render", cwd=P)
+    for l in (r.stdout + r.stderr).strip().splitlines():
+        say(l)
+    if "edge-tts nevratil" not in r.stdout + r.stderr or attempt == 2:
+        break
+    say("the voice service gave nothing, again in 90 s (lines already spoken are kept)")      # seen 28.12.: 6x NoAudioReceived for one line
+    time.sleep(90)
 ep = os.path.join(P, "episodes", S["slug"]); B = os.path.join(ep, "build")
 renders = sorted(glob.glob(os.path.join(B, "renders", "*.mp4")), key=os.path.getmtime)
 mix = os.path.join(B, "assets", "audio", "mix.wav")
