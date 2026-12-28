@@ -25,11 +25,11 @@ def run(*c, **k):
 
 shutil.copy(J["txt"], os.path.join(OUT, SLUG + ".txt"))
 S = json.load(open(J["spec"], encoding="utf-8"))
-for attempt in range(3):
+for attempt in range(4):
     r = run(sys.executable, "-X", "utf8", "engine/compose.py", os.path.join(H, J["spec"]), "--render", cwd=P)
     for l in (r.stdout + r.stderr).strip().splitlines():
         say(l)
-    if "edge-tts nevratil" not in r.stdout + r.stderr or attempt == 2:
+    if "edge-tts nevratil" not in r.stdout + r.stderr or attempt == 3:
         break
     say("the voice service gave nothing, again in 90 s (lines already spoken are kept)")      # seen 28.12.: 6x NoAudioReceived for one line
     time.sleep(90)
@@ -51,7 +51,9 @@ m = run("ffmpeg", "-nostdin", "-hide_banner", "-i", mix, "-af", pan + ln + ":pri
 m = json.loads(m[m.rindex("{"):m.rindex("}") + 1])
 ln += f":measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true"
 dur = float(run("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", os.path.join(P, "out", S["slug"] + ".mp4")).stdout)
-r = run("ffmpeg", "-nostdin", "-v", "error", "-y", "-i", renders[-1], "-i", mix, "-map", "0:v", "-map", "1:a", "-t", f"{dur:.3f}",
+# the renderer on ubuntu-24.04 makes YUV with the BT.601 matrix but tags the file bt709 (reds came out orange, teal darker than on the PC): convert for real
+matrix = "scale=in_color_matrix=bt601:out_color_matrix=bt709"
+r = run("ffmpeg", "-nostdin", "-v", "error", "-y", "-i", renders[-1], "-i", mix, "-map", "0:v", "-map", "1:a", "-t", f"{dur:.3f}", "-vf", matrix, "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
         "-r", "30", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-profile:v", "high", "-level", "4.2", "-maxrate", "18M", "-bufsize", "24M",
         "-g", "30", "-pix_fmt", "yuv420p", "-af", pan + ln + ",aresample=48000", "-ac", "2", "-ar", "48000", "-c:a", "aac", "-b:a", "192k",
         "-movflags", "+faststart", final)
@@ -66,7 +68,7 @@ W, Hh, N, COLS = 360, 640, 24, 6
 sheet = Image.new("RGB", (COLS * W + (COLS - 1) * 6, 4 * Hh + 3 * 6), "black")
 font = ImageFont.truetype(os.path.join(P, "assets", "fonts", "Poppins-SemiBold.ttf"), 26)
 for i in range(N):
-    t = (dur - 1 / 30) * i / (N - 1)
+    t = (dur - 0.08) * i / (N - 1)
     f = os.path.join(H, "frame.png")
     run("ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{t:.3f}", "-i", final, "-frames:v", "1", "-vf", f"scale={W}:{Hh}", f)
     if not os.path.exists(f):
