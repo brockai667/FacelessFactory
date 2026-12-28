@@ -3,7 +3,9 @@
 Ten isty subor je vo vsetkych fabrikach; lisi sa len nove/kanal.json. Bezi v GitHub Actions (nove-video.yml), bez PC.
 
   zasoba  = GitHub Release 'zasoba': <slug>.mp4, <slug>.txt (1. riadok = titulok, zvysok = popis), <slug>.jpg (obal)
-  poradie = nove/stav.json {"fronta": [slug...], "vydane": [{slug, den, due, sluzby{}, chyby{}, pokusy}]}
+  poradie = nove/stav.json {"fronta": [slug...], "vydane": [{slug, den, due, sluzby{}, chyby{}, pokusy}], "vyradene": [slug...]}
+            Do fronty sa same zaradia vsetky uplne videa zo zasoby, podla abecedy (cislo v slugu). Netreba nic zapisovat:
+            staci nahrat tri subory. Video, ktore vyjst nema, zapis do "vyradene".
 
     python nove/denne.py video [--hodina 18]   # dnesny beh: video na ZAJTRA (po 4:00) alebo na dnes (pred 4:00)
     python nove/denne.py kontrola              # nic nepublikuje: token, kanaly, fronta Buffera, zasoba
@@ -91,6 +93,32 @@ def stiahni_zo_zasoby(slug, kam):
     if not titulok or not popis:          # bez popisu by appka pridala staru priponu s cudzou hudbou
         raise RuntimeError(f"{slug}.txt nema titulok alebo popis")
     return mp4, txt, (jpg if jpg.exists() else None), titulok, popis
+
+
+def zo_zasoby():
+    """Slugy, ktore maju v Release 'zasoba' mp4, txt aj jpg. None = zasobu sa nepodarilo precitat (fronta ostane, aka bola)."""
+    r = gh("release", "view", "zasoba", "--json", "assets", tichy=True)
+    try:
+        mena = {a["name"] for a in json.loads(r.stdout)["assets"]}
+    except (ValueError, KeyError, TypeError):
+        return None
+    return sorted(m[:-4] for m in mena if m.endswith(".mp4") and {m[:-4] + ".txt", m[:-4] + ".jpg"} <= mena)
+
+
+def zorad_frontu(st):
+    """Nove hotove videa zo zasoby na koniec fronty; vydane a vyradene sa nevracaju. Vrati, ci sa fronta zmenila."""
+    mam = zo_zasoby()
+    if mam is None:
+        varuj(f"{KANAL['meno']}: zasobu sa nepodarilo precitat, idem podla stareho poradia")
+        return False
+    vyradene = set(st.get("vyradene", []))
+    pozna = set(st["fronta"]) | {v["slug"] for v in st["vydane"]} | vyradene
+    nove = [s for s in mam if s not in pozna]
+    fronta = [s for s in st["fronta"] if s not in vyradene] + nove
+    if nove:
+        print(f"nove v zasobe: {', '.join(nove)}")
+    zmena, st["fronta"] = fronta != st["fronta"], fronta
+    return zmena
 
 
 # ------------------------------------------------------------------ telefon (TikTok cez appku Nahravac)
@@ -345,6 +373,8 @@ def main():
     ap.add_argument("--hodina", type=int, default=None, help="hodina zverejnenia YouTube a Instagram (Bratislava)")
     a = ap.parse_args()
     st = nacitaj(STAV)
+    if zorad_frontu(st) and a.rezim != "kontrola":
+        uloz(STAV, st)
     if a.rezim == "kontrola":
         ok = kontrola(st)
     elif a.rezim == "doplnit":
