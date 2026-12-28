@@ -1,0 +1,46 @@
+# Vyrenderuje jednu epizodu MindBlown bez PC. Spusta ho len push vetvy mb-* (posle ju posli.py). Nic nevydava, releasov ani main sa netyka.
+name: Paper render (mb)
+
+on:
+  push:
+    branches: ["mb-*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: paper-render-${{ github.ref_name }}
+  cancel-in-progress: true          # nova verzia tej istej epizody zrusi staru
+
+env:
+  PYTHONIOENCODING: utf-8
+  HF_CLI: npx -y hyperframes@0.8.78
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: FFmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Python zavislosti
+        run: pip install -q -r paper/requirements.txt
+      - name: HyperFrames (cache npx)
+        run: npx -y hyperframes@0.8.78 --version
+      - name: Render a kontrola
+        run: python -u -X utf8 kroky.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vysledok
+          path: hotove
+          retention-days: 14
+          compression-level: 0
+          if-no-files-found: warn

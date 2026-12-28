@@ -1,0 +1,9 @@
+{"moments": {
+ "std": {"dur": 0.5, "noblink": true, "sfx": {"": [], "open": [["air_low.wav", 0, 0.4]], "rise": [["whoosh.wav", -0.1, 0.4]], "tunnel": [["wobble.wav", 0, 0.3], ["ms_down.wav", 0.1, 0.5]], "dark": [["sub_hit.wav", 0.14, 0.75], ["thud.wav", 0.16, 0.4]],
+  "body": [["whoosh.wav", -0.1, 0.35]], "flap": [["paper.wav", -0.05, 0.75], ["pop.wav", 0.15, 0.4]], "bottle": [["pop.wav", -0.08, 0.6], ["fill.wav", 0.05, 0.35]], "pool": [["pour.wav", 0, 0.6], ["ms_down.wav", 0.2, 0.4]],
+  "heart": [["heartbeat.wav", 0.1, 0.8], ["heartbeat.wav", 0.9, 0.6]], "gauge": [["pop.wav", -0.28, 0.6]], "fall": [["thud.wav", 0.05, 0.6], ["ms_down.wav", 0, 0.5]], "brain": [["paper.wav", 0.05, 0.6]], "dim": [["ms_switch.wav", 0, 0.8], ["wobble.wav", 0.1, 0.35]],
+  "push": [["fill.wav", 0.2, 0.55], ["swell.wav", 0, 0.4]], "light": [["sparkle.wav", 0, 0.5], ["ms_switch.wav", 0, 0.7]], "again": [["whoosh.wav", -0.1, 0.35], ["wobble.wav", 0.5, 0.25]], "sit": [["thud.wav", 0.12, 0.5]], "lie": [["whoosh.wav", 0, 0.35], ["thud.wav", 0.38, 0.35]],
+  "chest": [["heartbeat.wav", 0.15, 0.9], ["heartbeat.wav", 0.75, 0.8], ["heartbeat.wav", 1.35, 0.7]], "help": [["whoosh.wav", -0.25, 0.45], ["beep.wav", 0.1, 0.2], ["beep.wav", 0.5, 0.2]], "back": [["whoosh.wav", -0.12, 0.35]], "stand": [["air_low.wav", 0, 0.4]], "slow": [["sparkle.wav", 0.1, 0.35]]}},
+ "stdme": {"dur": 0.5, "noblink": true, "sfx": {"": [], "legs": [["whoosh.wav", -0.1, 0.4]], "cross": [["whoosh.wav", 0, 0.45], ["thud.wav", 0.25, 0.4]], "squeeze": [["wobble.wav", 0, 0.4], ["sub_hit.wav", 0, 0.4]], "meter": [["pop.wav", 0, 0.6], ["tick.wav", 0.4, 0.5]],
+  "all": [["thud.wav", 0, 0.45]], "belly": [["wobble.wav", 0, 0.35]], "lock": [["thud.wav", 0.14, 0.6], ["ms_switch.wav", 0.42, 0.9]], "pulse": [["sub_hit.wav", 0, 0.5], ["wobble.wav", 0.1, 0.3]], "badge": [["whoosh.wav", -0.05, 0.4], ["wobble.wav", 0.3, 0.3]], "off": [["pop.wav", 0.12, 0.8], ["sparkle.wav", 0.15, 0.5]]}}
+}}

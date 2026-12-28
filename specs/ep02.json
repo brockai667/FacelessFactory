@@ -1,0 +1,359 @@
+{
+ "v": 2,
+ "topic": "You stand up and the room goes dark. Hold the squeeze that doctors teach for it.",
+ "slug": "ep02",
+ "title": "Everything Goes Black",
+ "idea": "When you stand up, up to a liter of blood sinks away from your heart; squeezing your leg and belly muscles helps bring your blood pressure back up.",
+ "test": {
+  "hook": "B",
+  "engage": "do_with_me",
+  "open": "yourbody"
+ },
+ "hook": "You stand up too fast, and everything goes black.",
+ "banner": [
+  "EVERYTHING",
+  "GOES BLACK"
+ ],
+ "env": "room",
+ "scene": "couch",
+ "mood_music": "tense",
+ "face0": "smile",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "brown",
+  "outfit": "hoodie",
+  "hairStyle": "bun",
+  "hair": "#20140f",
+  "suit": "#2f8f8a",
+  "suitDark": "#226a66"
+ },
+ "cta": false,
+ "hook_mode": "B",
+ "hook_do": [
+  {
+   "r": "std",
+   "arg": "open",
+   "at": "@0.0"
+  },
+  {
+   "r": "std",
+   "arg": "rise",
+   "at": "stand"
+  },
+  {
+   "r": "std",
+   "arg": "tunnel",
+   "at": "everything"
+  },
+  {
+   "r": "std",
+   "arg": "dark",
+   "at": "black"
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Stay in your chair, cross your legs, and squeeze them hard.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "stdme",
+       "arg": "legs",
+       "at": "@0.0"
+      },
+      {
+       "r": "stdme",
+       "arg": "cross",
+       "at": "cross"
+      },
+      {
+       "r": "stdme",
+       "arg": "squeeze",
+       "at": "squeeze"
+      },
+      {
+       "r": "stdme",
+       "arg": "meter",
+       "at": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Butt and belly too. Don't let go until I say so.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "stdme",
+       "arg": "all",
+       "at": "Butt"
+      },
+      {
+       "r": "stdme",
+       "arg": "belly",
+       "at": "belly"
+      },
+      {
+       "r": "stdme",
+       "arg": "lock",
+       "at": "let"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "When you stood up, up to a liter of blood sank into your legs and belly.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "std",
+       "arg": "body",
+       "at": "@0.0"
+      },
+      {
+       "r": "std",
+       "arg": "flap",
+       "at": "stood"
+      },
+      {
+       "r": "std",
+       "arg": "bottle",
+       "at": "liter"
+      },
+      {
+       "r": "std",
+       "arg": "pool",
+       "at": "sank"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Less came back to your heart, so your blood pressure dropped.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "std",
+       "arg": "heart",
+       "at": "@0.0"
+      },
+      {
+       "r": "std",
+       "arg": "gauge",
+       "at": "pressure"
+      },
+      {
+       "r": "std",
+       "arg": "fall",
+       "at": "dropped"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "And your brain ran short of blood.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "std",
+       "arg": "brain",
+       "at": "@0.0"
+      },
+      {
+       "r": "std",
+       "arg": "dim",
+       "at": "short"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Still squeezing? Your muscles are pushing that blood back up right now.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "stdme",
+       "arg": "pulse",
+       "at": "@0.0"
+      },
+      {
+       "r": "std",
+       "arg": "push",
+       "at": "muscles"
+      },
+      {
+       "r": "std",
+       "arg": "light",
+       "at": "back"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "So if it ever goes dark for real, sit or lie down first. Then squeeze.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "std",
+       "arg": "again",
+       "at": "@0.0"
+      },
+      {
+       "r": "std",
+       "arg": "sit",
+       "at": "sit"
+      },
+      {
+       "r": "std",
+       "arg": "lie",
+       "at": "lie"
+      },
+      {
+       "r": "stdme",
+       "arg": "badge",
+       "at": "Then"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Okay, let go.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "stdme",
+       "arg": "off",
+       "at": "let"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "With chest pain, or if it keeps happening, get medical help.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "std",
+       "arg": "chest",
+       "at": "@0.0"
+      },
+      {
+       "r": "std",
+       "arg": "help",
+       "at": "get"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Now you can stand up. Slowly this time.",
+  "do": [
+   {
+    "r": "std",
+    "arg": "back",
+    "at": "Now"
+   },
+   {
+    "r": "std",
+    "arg": "stand",
+    "at": "stand"
+   },
+   {
+    "r": "std",
+    "arg": "slow",
+    "at": "Slowly"
+   }
+  ]
+ },
+ "description": "You stand up too fast and the room goes dark. Try the squeeze with me and see what it does inside your body.",
+ "tags": [
+  "#humanbody",
+  "#dizzy",
+  "#health",
+  "#didyouknow",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Suddenly standing causes 1/2 to 1 L of blood to pool in the veins of the legs and trunk; venous return, cardiac output and blood pressure fall. People should rise slowly.",
+   "source": "Merck Manual Professional https://www.merckmanuals.com/en-ca/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension"
+  },
+  {
+   "claim": "When compensation fails, hypoperfusion symptoms appear: dizziness, lightheadedness or syncope.",
+   "source": "StatPearls NBK448192 https://www.ncbi.nlm.nih.gov/books/NBK448192/"
+  },
+  {
+   "claim": "Cross one leg over the other and squeeze the muscles in your legs, abdomen and buttocks; hold until symptoms ease.",
+   "source": "Cleveland Clinic handout https://my.clevelandclinic.org/-/scassets/files/org/heart/disease-conditions/syncope/counter-pressure-techniques-1014"
+  },
+  {
+   "claim": "Physical counterpressure maneuvers are recommended for acute presyncope; the person should lie or sit first when possible (evidence low to very low certainty).",
+   "source": "ILCOR https://costr.ilcor.org/document/first-aid-interventions-for-presyncope"
+  },
+  {
+   "claim": "In 88 patients leg crossing raised mean arterial pressure by 3.3 %, muscle tensing by a further 7.8 %.",
+   "source": "Hemodynamic effects of leg crossing and skeletal muscle tensing https://experts.umn.edu/en/publications/hemodynamic-effects-of-leg-crossing-and-skeletal-muscle-tensing-d/"
+  },
+  {
+   "claim": "Counterpressure is not suggested when presyncope comes with symptoms of a heart attack or stroke.",
+   "source": "2019 AHA/Red Cross focused update https://pubmed.ncbi.nlm.nih.gov/31722559/"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_i": 1,
+ "factcheck": {
+  "date": "2026-12-27",
+  "ok": true,
+  "by": "claude",
+  "note": "On screen while the viewer squeezes: SEATED. STOP IF IT HURTS. No percentage and no promise that it prevents fainting in the voice."
+ },
+ "music_dips": [
+  [
+   "b5",
+   0.4
+  ]
+ ]
+}
