@@ -15,8 +15,9 @@ on:
       slot:
         description: "Hodina zverejnenia (Bratislava), napr. 22 = dnes o 22:00"
         default: "11"
-  schedule:                          # DEŇ DOPREDU (user 27. 12.): 10:41 UTC = až po dnešnom slote 11:00 SK -> diel na zajtra; aj pri meškaní cronu (do 6 h) je v appke dávno pred nočným nahrávaním o 4:00
-    - cron: "41 10 * * *"
+  # VYPNUTE 28. 12. 2026 (user: od 29. 12. idu nove 9:16 formaty, stary format konci) - denne video robi nove-video.yml; rucne spustenie ostava
+  # schedule:
+  #   - cron: "41 10 * * *"
 
 permissions:
   contents: write                    # stav fabriky (fronta -> done, history.json), pushed.json, release s videom
