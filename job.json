@@ -2,7 +2,7 @@
  "slug": "paper-004-you-wake-up-and-cant-move",
  "spec": "specs/ep04.json",
  "txt": "caption.txt",
- "cover": 0,
+ "cover": 1.5,
  "gate": [
   "--kind",
   "wakeup",

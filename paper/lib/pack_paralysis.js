@@ -100,6 +100,7 @@
     s += cut(rr(-6, 388, 262, 420, 16), CREAM, CRD, 8) + '<clipPath id="pz_wi"><path d="' + rr(18, 412, 214, 372, 6) + '"/></clipPath><g clip-path="url(#pz_wi)">' + re(10, 400, 240, 400, "#2b3a86") + pa("M10 640 Q80 590 140 630 T260 610 V800 H10 Z", "#3b4f9c") + ci(150, 512, 92, "#fff6cf").replace("/>", ' opacity="0.16"/>') + ci(150, 512, 62, "#fff6cf", "#ffe08a", 6) + ci(132, 496, 11, "#f1dfa4") + ci(168, 532, 15, "#f1dfa4") + ci(172, 488, 7, "#f1dfa4") +
       star(50, 460, 0.5, "#ffe9a6") + star(210, 600, 0.42, "#ffe9a6") + star(66, 580, 0.36, "#ffe9a6") + pa("M10 720 Q60 670 120 706 T250 690 V800 H10 Z", "#1b2559") + ln("M40 800 Q54 700 40 640 M44 700 Q90 668 104 620 M46 730 Q10 690 14 650 M78 676 Q104 672 122 656", "#141b44", 13) + "</g>" + ln("M125 412 V784 M18 604 H232", CREAM, 14) + cut(rr(-28, 794, 306, 30, 8), CREAM, CRD, 6);
     s += ln("M-160 364 H292", WODD, 15) + ci(296, 364, 15, WOOD, WODD, 6) + cut("M-150 370 H20 Q24 560 -40 850 H-150 Z", PINE, PIND, 7) + ln("M-100 384 Q-96 600 -120 840 M-50 384 Q-42 600 -80 844", PIND, 7) + cut("M232 370 H290 Q306 600 290 838 H240 Q214 600 232 370 Z", PINE, PIND, 7) + ln("M262 384 Q256 600 264 828", PIND, 6);
+    s += pa("M352 1066 H728 L900 1230 H180 Z", "#ffe28a", null, 0, 'opacity="0.55"');
     // nocny stolik + budik + pohar
     s += cut(rr(-40, 986, 306, 330, 14), WOOD, WODD, 8) + pa(rr(-62, 972, 350, 34, 12), "#eda463", WODD, 7) + pa(rr(-10, 1032, 246, 96, 12), "#c97a3c", WODD, 6) + ci(113, 1080, 14, YEL, WODD, 5);
     s += '<g transform="translate(222 964)">' + pa("M-28 -78 H28 L22 4 H-22 Z", "#dff3f7", "#9cc5cf", 6) + pa("M-25 -44 H25 L21 0 H-21 Z", "#8fd3ee") + ln("M-14 -66 L-12 -12", "#ffffff", 6) + "</g>";
@@ -110,7 +111,6 @@
     // dvere: ram, svetla chodba, kridlo
     s += cut(rr(312, 386, 456, 690, 14), CREAM, CRD, 9) + '<clipPath id="pz_do"><path d="M352 426 H728 V1066 H352 Z"/></clipPath><g clip-path="url(#pz_do)">' + re(340, 410, 400, 670, "#ffcf52") + pa("M340 410 H740 L640 520 H440 Z", "#ffe08a") + pa("M340 1080 H740 L640 960 H440 Z", "#e3a43a") + pa("M740 410 V1080 L640 960 V520 Z", "#f5bf45") + re(440, 520, 200, 440, "#ffeaa8") + '<circle cx="540" cy="620" r="330" fill="url(#pz_gl)"/>' + ln("M540 410 V470", INK, 6) + pa("M500 500 Q540 450 580 500 Z", RD, RDD, 6) + el(540, 504, 30, 12, "#fffdf0") + "</g>";
     s += '<defs><radialGradient id="pz_gl"><stop offset="0" stop-color="#fffbe0" stop-opacity=".95"/><stop offset="1" stop-color="#fffbe0" stop-opacity="0"/></radialGradient><pattern id="pz_slp" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(8)"><rect width="56" height="56" fill="' + BLU + '"/><rect width="22" height="56" fill="#dcebfb"/></pattern></defs>';
-    s += pa("M352 1066 H728 L900 1230 H180 Z", "#ffe28a", null, 0, 'opacity="0.55"');
     s += cut("M352 426 L262 392 V1106 L352 1066 Z", "#2a938b", PIND, 9) + ln("M286 440 L330 456 V700 L286 702 Z M286 760 L330 756 V1010 L286 1034 Z", PIND, 7) + ci(332, 734, 12, YEL, "#c98f1f", 5);
     // zrkadlo: vidno v nom dvere - ale prazdne
     s += ln("M846 960 L814 1076 M1020 1000 L1056 1122", "#c5831a", 21) + sh(MO, 14, 0.3, 8) + '<g transform="translate(-15 5)">' + pa(MO, "#c5831a", "#a5690f", 10) + "</g>" + pa(MO, "#f2b134", "#c5831a", 10) + '<clipPath id="pz_mi"><path d="' + MI + '"/></clipPath><g clip-path="url(#pz_mi)">' + re(840, 440, 200, 600, "#9be3cf"); for (i = 0; i < 4; i++) s += re(846 + i * 48, 440, 24, 520, "#a9ecd9"); s += re(840, 964, 200, 100, "#3b8388") + re(840, 940, 200, 26, "#e9faf2");
@@ -233,7 +233,7 @@
     s += re(-900, 1300, 2900, 1400, "#d99a6a") + re(-900, 1270, 2900, 44, CREAM);
     // okno so slnkom
     var wn = cut(rr(40, 560, 330, 470, 18), CREAM, CRD, 9) + '<clipPath id="pz_mw1"><path d="' + rr(66, 586, 278, 418, 8) + '"/></clipPath><g clip-path="url(#pz_mw1)">' + re(60, 580, 290, 430, "#ffe9a6") + '<g id="pz_day">' + ci(205, 730, 120, "#fff6cf").replace("/>", ' opacity="0.5"/>') + ci(205, 730, 78, "#ffd23f", "#ffb52e", 8) + pa("M60 900 Q140 830 230 880 T360 850 V1010 H60 Z", "#5bb57d") + pa("M60 950 Q160 900 360 950 V1010 H60 Z", "#3d8f64") + "</g>" + g("pz_ngt", re(60, 580, 290, 430, "#2b3a86") + ci(205, 730, 74, "#fff6cf", "#ffe08a", 7) + star(110, 650, 0.6, "#ffe9a6") + star(310, 830, 0.5, "#ffe9a6") + pa("M60 900 Q140 830 230 880 T360 850 V1010 H60 Z", "#1b2559"), 0) + "</g>" + ln("M205 586 V1004 M66 796 H344", CREAM, 16) + cut("M14 540 H60 Q90 780 34 1050 H-40 V540 Z", RD, RDD, 7) + cut("M352 540 H410 Q420 780 440 1050 H372 Q320 780 352 540 Z", RD, RDD, 7);
-    wn += g("pz_sun", pa("M66 586 H344 L980 1500 H380 Z", "#fff6cf", null, 0, 'opacity="0.35"')); s += '<g transform="translate(-1052 372)">' + poster() + "</g>" + mir(wn);
+    wn = g("pz_sun", pa("M66 586 H344 L1397 2100 H586 Z", "#fff6cf", null, 0, 'opacity="0.35"')) + wn; s += '<g transform="translate(-1052 372)">' + poster() + "</g>" + mir(wn);
     // postel spredu
     s += '<g transform="translate(124 126) scale(.9)">' + cut(rr(150, 830, 780, 700, 90), WOOD, WODD, 12, 16) + ln(rr(196, 876, 688, 600, 60), "#eda463", 10) + cut("M250 960 Q540 910 830 960 Q880 968 872 1020 Q850 1120 872 1220 L208 1220 Q230 1120 208 1020 Q200 968 250 960 Z", CREAM, CRD, 10) + '<g id="pz_Mh"></g>';
     var bc = "M84 1336 Q200 1270 340 1292 Q446 1196 540 1264 Q634 1196 740 1292 Q880 1270 996 1336", bd = bc + " L1040 2300 H40 Z", bl = '<clipPath id="pz_mbc"><path d="' + bd + '"/></clipPath>' + sh(bd, 0, 0.3, 16) + pa(bd, RD) + '<g clip-path="url(#pz_mbc)">'; [[90, 40], [220, 56], [380, 74], [580, 92]].forEach(function (q) { bl += '<g transform="translate(0 ' + q[0] + ')">' + ln("M-200 1400 L" + bc.slice(1) + " L1300 1400", CREAM, q[1]) + "</g>"; });
@@ -297,7 +297,7 @@
       X("pz_m", { r: -3.5 }, t + 0.1, 0.45, "sine.inOut"); X("pz_m_h", { r: 11 }, t + 0.1, 0.45, "sine.inOut"); X("pz_m", { r: 2 }, t + 0.56, 0.45, "sine.inOut"); X("pz_m_h", { r: -9 }, t + 0.56, 0.45, "sine.inOut");
     },
     scary: function (t) {
-      var u = PF.at("b7", "usually") - 0.14, k, z; X("pz_m", { r: 0, ty: -22 }, t - 0.08, 0.14, "power2.out"); X("pz_m", { ty: 0 }, t + 0.08, 0.16, "power2.in"); arms("pz_m", 146, 146, t - 0.08, 0.4, "back.out(1.7)"); cam(t - 0.08, 0.26, 540, 740, 1.46, 540, 962, "back.out(1.6)"); shake(t + 0.02, 0.2, 7);
+      var u = PF.at("b7", "usually") - 0.14, k, z; X("pz_m", { r: 0, ty: -22 }, t - 0.08, 0.14, "power2.out"); X("pz_m", { ty: 0 }, t + 0.08, 0.16, "power2.in"); arms("pz_m", 146, 146, t - 0.08, 0.4, "back.out(1.7)"); cam(t - 0.08, 0.26, 540, 740, 1.44, 540, 988, "back.out(1.6)"); shake(t + 0.02, 0.2, 7);
       for (k = t + 0.1, z = 0; k < u - 0.1; k += 0.3, z++) X("pz_m_h", { r: z % 2 ? 9 : -9 }, k, Math.min(0.28, u - k), "sine.inOut");
     },
     flat: function (t) {

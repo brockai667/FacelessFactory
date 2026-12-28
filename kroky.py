@@ -62,7 +62,7 @@ if r.returncode:
 
 # --- cover, contact sheet (also when the gate fails)
 cover = float(J.get("cover", 0))
-run("ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{cover:.3f}", "-i", final, "-frames:v", "1", "-q:v", "2", os.path.join(OUT, SLUG + ".jpg"))
+run("ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{cover:.3f}", "-i", final, "-frames:v", "1", "-vf", "scale=out_color_matrix=bt601:out_range=pc", "-q:v", "2", os.path.join(OUT, SLUG + ".jpg"))
 from PIL import Image, ImageDraw, ImageFont
 W, Hh, N, COLS = 360, 640, 24, 6
 sheet = Image.new("RGB", (COLS * W + (COLS - 1) * 6, 4 * Hh + 3 * 6), "black")
