@@ -1,0 +1,380 @@
+{
+ "v": 2,
+ "topic": "You just drove onto black ice and your foot is already moving. Gas or brake? The right answer is neither.",
+ "slug": "ep06",
+ "title": "You Just Drove Onto Black Ice",
+ "idea": "On black ice the pedals are the trap: stay off the gas and off the brake, hold the wheel steady and let the car roll. You could not see the ice because it is clear, and it takes bridges first.",
+ "test": {
+  "hook": "B",
+  "engage": "choice_ab",
+  "open": "wrongmove"
+ },
+ "hook": "You just drove onto black ice, and your foot is already moving.",
+ "banner": [
+  "YOU JUST DROVE",
+  "ONTO BLACK ICE"
+ ],
+ "env": "room",
+ "scene": "couch",
+ "mood_music": "wonder",
+ "music_i": 1,
+ "face0": "smile",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "tan",
+  "outfit": "hoodie",
+  "hairStyle": "long",
+  "hair": "#5a2f1c",
+  "suit": "#e8402f",
+  "suitDark": "#a3241a"
+ },
+ "cta": false,
+ "hook_mode": "B",
+ "hook_do": [
+  {
+   "r": "bip",
+   "arg": "open",
+   "at": "@0.0"
+  },
+  {
+   "r": "bip",
+   "arg": "ice",
+   "at": "ice"
+  },
+  {
+   "r": "bip",
+   "arg": "foot",
+   "at": "foot"
+  },
+  {
+   "r": "bip",
+   "arg": "moving",
+   "at": "already"
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Gas, or brake? Pick one. Quick.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "bip",
+       "arg": "gas",
+       "at": "Gas"
+      },
+      {
+       "r": "bip",
+       "arg": "brake",
+       "at": "brake"
+      },
+      {
+       "r": "bip",
+       "arg": "pick",
+       "at": "Pick"
+      },
+      {
+       "r": "bip",
+       "arg": "quick",
+       "at": "Quick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Hear that? Your tires just went quiet. That's the ice.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "bit",
+       "arg": "tire",
+       "at": "@0.0"
+      },
+      {
+       "r": "bit",
+       "arg": "hear",
+       "at": "that"
+      },
+      {
+       "r": "bit",
+       "arg": "quiet",
+       "at": "quiet"
+      },
+      {
+       "r": "bit",
+       "arg": "ice",
+       "at": "ice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Neither. Not the gas. Not the brake. Lift your foot.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "bip",
+       "arg": "neither",
+       "at": "Neither"
+      },
+      {
+       "r": "bip",
+       "arg": "nogas",
+       "at": "gas"
+      },
+      {
+       "r": "bip",
+       "arg": "nobrake",
+       "at": "brake"
+      },
+      {
+       "r": "bip",
+       "arg": "lift",
+       "at": "Lift"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Stomp the brake, and you can skid. Yank the wheel, and you can spin.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "bip",
+       "arg": "stomp",
+       "at": "@0.0"
+      },
+      {
+       "r": "bis",
+       "arg": "skid",
+       "at": "and"
+      },
+      {
+       "r": "bip",
+       "arg": "yank",
+       "at": "Yank"
+      },
+      {
+       "r": "bis",
+       "arg": "spin",
+       "at": "spin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "You didn't see it, because black ice isn't black. It's clear. You looked right through it.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "bic",
+       "arg": "see",
+       "at": "@0.3"
+      },
+      {
+       "r": "bic",
+       "arg": "black",
+       "at": "black"
+      },
+      {
+       "r": "bic",
+       "arg": "strike",
+       "at": "isn't"
+      },
+      {
+       "r": "bic",
+       "arg": "clear",
+       "at": "clear"
+      },
+      {
+       "r": "bic",
+       "arg": "through",
+       "at": "looked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "It gets bridges first. Cold air hits them from above, and from below.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "bib",
+       "arg": "bridge",
+       "at": "@0.0"
+      },
+      {
+       "r": "bib",
+       "arg": "first",
+       "at": "first"
+      },
+      {
+       "r": "bib",
+       "arg": "cold",
+       "at": "Cold"
+      },
+      {
+       "r": "bib",
+       "arg": "above",
+       "at": "above"
+      },
+      {
+       "r": "bib",
+       "arg": "below",
+       "at": "below"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "So hold the wheel steady, look where you want to go, and let the car roll.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "bip",
+       "arg": "hold",
+       "at": "@0.0"
+      },
+      {
+       "r": "bip",
+       "arg": "steady",
+       "at": "steady"
+      },
+      {
+       "r": "bip",
+       "arg": "look",
+       "at": "look"
+      },
+      {
+       "r": "bis",
+       "arg": "roll",
+       "at": "let"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "Next time the road goes quiet, your foot goes one way. Up.",
+  "do": [
+   {
+    "r": "bip",
+    "arg": "next",
+    "at": "Next"
+   },
+   {
+    "r": "bip",
+    "arg": "hush",
+    "at": "quiet"
+   },
+   {
+    "r": "bip",
+    "arg": "one",
+    "at": "foot"
+   },
+   {
+    "r": "bip",
+    "arg": "up",
+    "at": "Up"
+   }
+  ]
+ },
+ "description": "Gas or brake? On black ice the answer is neither. Lift your foot, hold the wheel steady, look where you want to go and let the car roll. Slow down before bridges when it is near freezing: they ice over first. Only if you really must stop: with ABS, press the brake firmly and hold it; without ABS, pump it gently.",
+ "tags": [
+  "#blackice",
+  "#winterdriving",
+  "#roadsafety",
+  "#didyouknow",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Black ice is a thin layer of clear ice. You see the dark road through it, so it looks like a wet road.",
+   "source": "US National Weather Service https://www.weather.gov/safety/winter-ice-frost ; Oregon DOT https://www.oregon.gov/odot/Pages/Winter-Be-Ready-Ice.aspx ; Minnesota DOT https://www.dot.state.mn.us/winter/blackice.html"
+  },
+  {
+   "claim": "Stay off both pedals (gas and brake) until you have control again, and look and steer where you want the car to go.",
+   "source": "Ohio Department of Public Safety, sheet HSY 7756 (names NHTSA as its source) https://dam.assets.ohio.gov/image/upload/publicsafety.ohio.gov/HSY7756.pdf ; AAA Club Alliance https://cluballiance.aaa.com/the-extra-mile/advice/car/tips-for-driving-on-ice-and-snow"
+  },
+  {
+   "claim": "Braking on ice makes a skid worse and can spin the car.",
+   "source": "National Weather Service Amarillo https://www.weather.gov/ama/winterprep-driving ; Minnesota DOT and Oregon DOT (links above)"
+  },
+  {
+   "claim": "Keep the wheel straight, do as little as possible and let the car pass over the ice; turning the wheel raises the chance of sliding, sudden moves can cost you control.",
+   "source": "Safety+Health magazine with advice of the US Forest Service https://www.safetyandhealthmagazine.com/articles/24844-drive-safely-on-black-ice ; UK Highway Code, rules 230 and 231 https://www.gov.uk/guidance/the-highway-code/driving-in-adverse-weather-conditions-226-to-237"
+  },
+  {
+   "claim": "When you drive on ice, tires make virtually no noise.",
+   "source": "UK Highway Code, rule 231 (official) https://www.gov.uk/guidance/the-highway-code/driving-in-adverse-weather-conditions-226-to-237"
+  },
+  {
+   "claim": "Bridges freeze before the road next to them, because cold air reaches them from above and from below.",
+   "source": "US National Weather Service https://www.weather.gov/wrn/winter-driving-sm ; Oregon DOT (link above) ; The Weather Channel https://weather.com/science/weather-explainers/news/black-ice-winter-weather-explainer"
+  },
+  {
+   "claim": "The yellow road sign BRIDGE ICES BEFORE ROAD (code W8-13) is a real US warning sign: a diamond with three lines of text.",
+   "source": "US Federal Highway Administration, MUTCD 2009, figure 2C-6 (official) https://mutcd.fhwa.dot.gov/HTM/2009/part2/fig2c_06_longdesc.htm"
+  },
+  {
+   "claim": "Only if you must stop: with ABS press the brake firmly and hold it, without ABS pump it gently (in the caption, not in the voice).",
+   "source": "Ohio sheet HSY 7756, Safety+Health and AAA Club Alliance (links above)"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "music_dips": [
+  [
+   "b2",
+   0.2
+  ]
+ ],
+ "gap": {
+  "hook": 0.14,
+  "b1": 0.16,
+  "b2": 0.3,
+  "b3": 0.14,
+  "b4": 0.14,
+  "b5": 0.14,
+  "b6": 0.14,
+  "b7": 0.16
+ },
+ "factcheck": {
+  "date": "2026-12-29",
+  "ok": true,
+  "by": "claude",
+  "note": "NHTSA's own winter page, two AAA magazine pages and three US Air Force base pages refused our reader (403), so NHTSA is quoted only through the Ohio sheet that names it as its source. We do not say that most people brake: no study was found. 'Can skid' and 'can spin' because it does not happen every time. The sign 'wet-looking road but no spray' had only one source we could open, so it is not in the voice."
+ }
+}
