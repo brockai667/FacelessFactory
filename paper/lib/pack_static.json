@@ -19,7 +19,7 @@
  "stb": {"dur": 0.5, "noblink": true, "sfx": {"": [],
   "outlet": [["whoosh.wav", -0.12, 0.35], ["paper.wav", 0.05, 0.7]],
   "v120": [["st_roll2.wav", 0, 0.35], ["pop.wav", 0, 0.45]],
-  "nothing": [["whoosh.wav", -0.12, 0.35], ["st_roll2.wav", 0.1, 0.5]],
+  "feel": [["whoosh.wav", -0.12, 0.35], ["st_roll2.wav", 0.1, 0.5]],
   "v3000": [["pop.wav", 0, 0.55], ["st_crackle.wav", 0.05, 0.6]],
   "stop": [["st_seat.wav", -0.05, 0.6], ["thud.wav", 0.15, 0.85]],
   "dry": [["paper.wav", -0.06, 0.7], ["hp_water.wav", 0.12, 0.4]],

@@ -95,7 +95,7 @@
   },
   {
    "label": "",
-   "line": "A wall outlet has a hundred twenty. You feel nothing until about three thousand.",
+   "line": "A wall outlet has a hundred twenty. A spark you can feel takes about three thousand.",
    "shots": [
     {
      "type": "world",
@@ -112,8 +112,8 @@
       },
       {
        "r": "stb",
-       "arg": "nothing",
-       "at": "nothing"
+       "arg": "feel",
+       "at": "spark"
       },
       {
        "r": "stb",
@@ -385,8 +385,8 @@
    "source": "University of Alaska Fairbanks, Geophysical Institute https://www.gi.alaska.edu/alaska-science-forum/wintertime-static-jump-start ; Northeastern University College of Engineering https://coe.northeastern.edu/?p=49036"
   },
   {
-   "claim": "A US wall outlet has 120 volts (in Europe 230). The point is only the size of the number: an outlet is far more dangerous than a static spark, because its current does not stop. The picture says US style outlet, 120 V.",
-   "source": "US nominal voltage, general knowledge; not opened as a separate page"
+   "claim": "A US wall outlet has 120 volts (in Europe 230). Only the size of the number is compared: an outlet is far more dangerous than a static spark, because its current keeps flowing. The caption says so, and the script says 'a spark you can feel takes about three thousand', so nobody hears that an outlet cannot be felt.",
+   "source": "HyperPhysics, R. Nave, Georgia State University https://hyperphysics.gsu.edu/hbase/electric/hsehld.html (US receptacle about 120 volts) ; Construction Safety Council, Electrical Hazards in Construction, workbook made under an OSHA grant https://www.osha.gov/sites/default/files/2022-01/Electrical%20Hazards%20in%20Construction%20Student%20Workbook.pdf (110/120 V at the household receptacle; harm depends on amount, path and duration of the current; at 50 to 150 mA death is possible)"
   }
  ],
  "source": "claude",
@@ -407,6 +407,6 @@
   "date": "2026-12-29",
   "ok": true,
   "by": "claude",
-  "note": "Pages opened and read on 28 and 29 December 2026, except: loc.gov, mde.maryland.gov, infrastructure.gov.au, eku.edu and snopes.com refused or were missing and are not used. The PEI report counts reports, not proven causes, so the wording is 'were blamed on'. 35,000 V is the typical value from the ESD Association table for very dry air, not a value for every viewer."
+  "note": "Pages opened and read on 28 and 29 December 2026, except: loc.gov, mde.maryland.gov, infrastructure.gov.au, eku.edu, snopes.com and michigan.gov refused or were missing, as were one page each at trade.gov and energy.gov; none of these is used. The PEI report counts reports, not proven causes, so the wording is 'were blamed on'. 35,000 V is the typical value from the ESD Association table for very dry air, not a value for every viewer."
  }
 }
