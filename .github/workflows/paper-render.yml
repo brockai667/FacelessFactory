@@ -28,12 +28,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: FFmpeg
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - name: Python zavislosti
-        run: pip install -q -r paper/requirements.txt
-      - name: HyperFrames (cache npx)
-        run: npx -y hyperframes@0.8.78 --version
+      - name: Nastroje                 # server s balikmi niekedy neodpoveda (29. 12. stali dva behy): kazdy krok ma limit a dalsi pokus ide z hlavneho servera Ubuntu
+        timeout-minutes: 20
+        run: |
+          skus() {
+            for i in 1 2 3; do
+              "$@" && return 0
+              echo "::warning::pokus $i nevysiel: $*"
+              echo "http://archive.ubuntu.com/ubuntu/" | sudo tee /etc/apt/apt-mirrors.txt > /dev/null
+              sudo dpkg --configure -a || true
+              sleep 5
+            done
+            return 1
+          }
+          echo 'Acquire::Retries "2"; Acquire::http::Timeout "15"; Acquire::https::Timeout "15";' | sudo tee /etc/apt/apt.conf.d/99zz-limit > /dev/null
+          command -v ffmpeg || skus sudo timeout -k 10 120 bash -c 'apt-get update -qq && apt-get install -y -qq ffmpeg'
+          skus timeout -k 10 150 pip install -q -r paper/requirements.txt
+          skus timeout -k 10 180 npx -y hyperframes@0.8.78 --version
       - name: Render a kontrola
         run: python -u -X utf8 kroky.py
       - uses: actions/upload-artifact@v4
