@@ -95,7 +95,7 @@
   },
   {
    "label": "",
-   "line": "A wall outlet has a hundred twenty. A spark you can feel takes about three thousand.",
+   "line": "A wall outlet has a hundred twenty. A spark you can feel takes two to three thousand.",
    "shots": [
     {
      "type": "world",
@@ -118,7 +118,7 @@
       {
        "r": "stb",
        "arg": "v3000",
-       "at": "three"
+       "at": "two"
       }
      ]
     }
@@ -349,8 +349,8 @@
    "source": "ESD Association, Fundamentals of ESD Part 1, table of typical voltages https://www.esda.org/esd-fundamentals/part-1-an-introduction-to-esd/ ; S. Deffner, physicist, UMBC https://theconversation.com/static-electricitys-tiny-sparks-70637 and https://umbc.edu/stories/shocking-news-physicists-deffner-and-ibrahim-explain-winters-extra-helping-of-static-electricity/"
   },
   {
-   "claim": "A person feels a discharge only from about 3,000 volts (another part of the same source says above 2,000), so the script says 'about'.",
-   "source": "ESD Association handbook ESD TR20.20 as quoted by Desco Industries (maker of static control equipment) https://desco.blog/2012/07/30/electrostatic-discharge-esd-person-can-feel"
+   "claim": "Most people start to feel a discharge somewhere between about 2,000 and 3,000 volts. The industry handbook gives 3,000 as typical and says most people feel nothing below 2,000; a 2025 study of 11 volunteers found that most felt it at 2,000 and says industry figures are often too high; another maker puts 1,000 as barely noticeable and 3,000 as starting to hurt. So the script says 'two to three thousand'.",
+   "source": "ESD Association handbook ESD TR20.20 as quoted by Desco Industries (maker of static control equipment) https://desco.blog/2012/07/30/electrostatic-discharge-esd-person-can-feel ; T. Viheriäkoski, P. Tamminen, J. Smallwood, P. Holdstock, Electrostatics 2025, Bologna, abstract https://aidic.it/electrostatics2025/programma/Viheriaekoski%201st.pdf ; Keyence, static discharge to people https://www.keyence.co.uk/ss/products/static/static-electricity/trouble/discharge.jsp"
   },
   {
    "claim": "It only stings although the voltage is huge: the amount of charge is tiny, the current in the spark is insignificant.",
@@ -385,7 +385,7 @@
    "source": "University of Alaska Fairbanks, Geophysical Institute https://www.gi.alaska.edu/alaska-science-forum/wintertime-static-jump-start ; Northeastern University College of Engineering https://coe.northeastern.edu/?p=49036"
   },
   {
-   "claim": "A US wall outlet has 120 volts (in Europe 230). Only the size of the number is compared: an outlet is far more dangerous than a static spark, because its current keeps flowing. The caption says so, and the script says 'a spark you can feel takes about three thousand', so nobody hears that an outlet cannot be felt.",
+   "claim": "A US wall outlet has 120 volts (in Europe 230). Only the size of the number is compared: an outlet is far more dangerous than a static spark, because its current keeps flowing. The caption says so, and the script says 'a spark you can feel takes two to three thousand', so nobody hears that an outlet cannot be felt.",
    "source": "HyperPhysics, R. Nave, Georgia State University https://hyperphysics.gsu.edu/hbase/electric/hsehld.html (US receptacle about 120 volts) ; Construction Safety Council, Electrical Hazards in Construction, workbook made under an OSHA grant https://www.osha.gov/sites/default/files/2022-01/Electrical%20Hazards%20in%20Construction%20Student%20Workbook.pdf (110/120 V at the household receptacle; harm depends on amount, path and duration of the current; at 50 to 150 mA death is possible)"
   }
  ],
