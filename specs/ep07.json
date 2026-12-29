@@ -1,0 +1,412 @@
+{
+ "v": 2,
+ "topic": "You walked over a carpet in dry winter air and your hand is at the door handle. Guess how many volts you carry, while you shuffle your feet.",
+ "slug": "ep07",
+ "title": "You May Be Carrying Thousands of Volts Right Now",
+ "idea": "Walking on a carpet in dry winter air can charge your body to 35,000 volts. At the door it only stings, but at a gas pump the same tiny spark has started fires.",
+ "test": {
+  "hook": "B",
+  "engage": "guess_number",
+  "open": "yourbody"
+ },
+ "hook": "Don't touch that handle. You may be carrying thousands of volts.",
+ "banner": [
+  "DON'T TOUCH",
+  "THAT HANDLE"
+ ],
+ "env": "room",
+ "scene": "couch",
+ "mood_music": "playful",
+ "face0": "smile",
+ "kit": {
+  "chrome": "stamp",
+  "trans": "circle",
+  "pres": "full",
+  "cam": "dynamic"
+ },
+ "hero": {
+  "skin": "tan",
+  "outfit": "hoodie",
+  "hairStyle": "long",
+  "hair": "#2a1730",
+  "suit": "#d2304a",
+  "suitDark": "#8a1530"
+ },
+ "cta": false,
+ "hook_mode": "B",
+ "hook_do": [
+  {
+   "r": "sth",
+   "arg": "open",
+   "at": "@0.0"
+  },
+  {
+   "r": "sth",
+   "arg": "touch",
+   "at": "touch"
+  },
+  {
+   "r": "sth",
+   "arg": "no",
+   "at": "handle"
+  },
+  {
+   "r": "sth",
+   "arg": "carry",
+   "at": "carrying"
+  },
+  {
+   "r": "sth",
+   "arg": "many",
+   "at": "thousands"
+  },
+  {
+   "r": "sth",
+   "arg": "zap",
+   "at": "volts"
+  }
+ ],
+ "beats": [
+  {
+   "label": "",
+   "line": "Guess how many. Now shuffle your feet. Keep going.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "stc",
+       "arg": "guess",
+       "at": "@0.0"
+      },
+      {
+       "r": "stc",
+       "arg": "shuffle",
+       "at": "shuffle"
+      },
+      {
+       "r": "stc",
+       "arg": "keep",
+       "at": "Keep"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "A wall outlet has a hundred twenty. You feel nothing until about three thousand.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "stb",
+       "arg": "outlet",
+       "at": "wall"
+      },
+      {
+       "r": "stb",
+       "arg": "v120",
+       "at": "hundred"
+      },
+      {
+       "r": "stb",
+       "arg": "nothing",
+       "at": "nothing"
+      },
+      {
+       "r": "stb",
+       "arg": "v3000",
+       "at": "three"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Stop. In dry winter air, it can hit thirty five thousand.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "stb",
+       "arg": "stop",
+       "at": "stop"
+      },
+      {
+       "r": "stb",
+       "arg": "dry",
+       "at": "dry"
+      },
+      {
+       "r": "stb",
+       "arg": "v35",
+       "at": "thirty"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "It only stings. The charge is tiny, gone in an instant.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "sth",
+       "arg": "sting",
+       "at": "@0.0"
+      },
+      {
+       "r": "sth",
+       "arg": "ouch",
+       "at": "stings"
+      },
+      {
+       "r": "stz",
+       "arg": "show",
+       "at": "charge"
+      },
+      {
+       "r": "stz",
+       "arg": "tiny",
+       "at": "tiny"
+      },
+      {
+       "r": "stz",
+       "arg": "gone",
+       "at": "instant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "But at a gas pump, that tiny spark can start a fire.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "stp",
+       "arg": "pump",
+       "at": "gas"
+      },
+      {
+       "r": "stp",
+       "arg": "spark",
+       "at": "spark"
+      },
+      {
+       "r": "stp",
+       "arg": "fire",
+       "at": "fire"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "You start the pump, sit back in the car, slide out charged, and grab the nozzle.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "stp",
+       "arg": "start",
+       "at": "start"
+      },
+      {
+       "r": "stp",
+       "arg": "sit",
+       "at": "sit"
+      },
+      {
+       "r": "stp",
+       "arg": "slide",
+       "at": "slide"
+      },
+      {
+       "r": "stp",
+       "arg": "again",
+       "at": "charged"
+      },
+      {
+       "r": "stp",
+       "arg": "grab",
+       "at": "grab"
+      },
+      {
+       "r": "stp",
+       "arg": "zapn",
+       "at": "nozzle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "Eighty seven fires were blamed on exactly that.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "stf",
+       "arg": "n87",
+       "at": "@0.0"
+      },
+      {
+       "r": "stf",
+       "arg": "that",
+       "at": "exactly"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "",
+   "line": "So stay outside. Or touch metal first, away from the nozzle.",
+   "shots": [
+    {
+     "type": "world",
+     "do": [
+      {
+       "r": "stp",
+       "arg": "out",
+       "at": "stay"
+      },
+      {
+       "r": "stp",
+       "arg": "metal",
+       "at": "touch"
+      },
+      {
+       "r": "stp",
+       "arg": "drain",
+       "at": "metal"
+      },
+      {
+       "r": "stp",
+       "arg": "away",
+       "at": "away"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "line": "And that handle? Touch it with a key first.",
+  "do": [
+   {
+    "r": "sth",
+    "arg": "back",
+    "at": "that"
+   },
+   {
+    "r": "sth",
+    "arg": "bring",
+    "at": "Touch"
+   },
+   {
+    "r": "sth",
+    "arg": "key",
+    "at": "key"
+   },
+   {
+    "r": "sth",
+    "arg": "loop",
+    "at": "first"
+   }
+  ]
+ },
+ "description": "Dry winter air lets charge pile up on you until metal gives it a way out. At the door it only stings. At a gas pump, stay out of the car while the tank fills.",
+ "tags": [
+  "#staticelectricity",
+  "#winter",
+  "#science",
+  "#gasstation",
+  "#mindblown"
+ ],
+ "facts": [
+  {
+   "claim": "Walking across a carpet can charge a person to about 35,000 volts at 10 to 25 percent relative humidity, and to about 1,500 volts at 65 to 90 percent. (On screen: DRY AIR, 10-25% HUMIDITY, counter 35,000. Spoken: 'in dry winter air, it CAN hit thirty five thousand'.)",
+   "source": "ESD Association, Fundamentals of ESD Part 1, table of typical voltages https://www.esda.org/esd-fundamentals/part-1-an-introduction-to-esd/"
+  },
+  {
+   "claim": "'You may be carrying thousands of volts': even everyday things (a chair with foam padding, a vinyl floor) give thousands of volts in dry air, but in humid air much less, so the script says 'may', never 'you are'.",
+   "source": "ESD Association, Fundamentals of ESD Part 1, table of typical voltages https://www.esda.org/esd-fundamentals/part-1-an-introduction-to-esd/ ; S. Deffner, physicist, UMBC https://theconversation.com/static-electricitys-tiny-sparks-70637 and https://umbc.edu/stories/shocking-news-physicists-deffner-and-ibrahim-explain-winters-extra-helping-of-static-electricity/"
+  },
+  {
+   "claim": "A person feels a discharge only from about 3,000 volts (another part of the same source says above 2,000), so the script says 'about'.",
+   "source": "ESD Association handbook ESD TR20.20 as quoted by Desco Industries (maker of static control equipment) https://desco.blog/2012/07/30/electrostatic-discharge-esd-person-can-feel"
+  },
+  {
+   "claim": "It only stings although the voltage is huge: the amount of charge is tiny, the current in the spark is insignificant.",
+   "source": "S. Deffner, physicist, UMBC https://theconversation.com/static-electricitys-tiny-sparks-70637 and https://umbc.edu/stories/shocking-news-physicists-deffner-and-ibrahim-explain-winters-extra-helping-of-static-electricity/ ; University of Alaska Fairbanks, Geophysical Institute https://www.gi.alaska.edu/alaska-science-forum/wintertime-static-jump-start"
+  },
+  {
+   "claim": "'Gone in an instant': the standard Human Body Model (100 picofarads through 1,500 ohms, a discharge from the fingertip of a standing person) decays in roughly 150 to 200 billionths of a second. The number is not used in the video.",
+   "source": "ESD Association, Fundamentals of ESD Part 5 https://www.esda.org/esd-fundamentals/part-5-device-sensitivity-and-testing/"
+  },
+  {
+   "claim": "Winter is worse because dry air holds too little water to carry the charge away; the shock comes when you touch something that conducts, such as a metal door handle.",
+   "source": "S. Deffner, physicist, UMBC https://theconversation.com/static-electricitys-tiny-sparks-70637 and https://umbc.edu/stories/shocking-news-physicists-deffner-and-ibrahim-explain-winters-extra-helping-of-static-electricity/ ; Northeastern University College of Engineering https://coe.northeastern.edu/?p=49036"
+  },
+  {
+   "claim": "A static spark from a person can ignite petrol vapour at the pump. 176 US reports from 1992 to 2010 were collected of fires that appear to be static related; in 87 of them the person had gone back into the vehicle during refuelling and then touched the nozzle. The script says 'were blamed on', the screen gives the years and the source.",
+   "source": "Petroleum Equipment Institute, Fires at Refueling Sites That Appear To Be Static Related, summary through March 2010 https://testing.pei.org/sites/default/files/PDF/refueling_fire_incidents.pdf ; such fires are very rare: University of Washington Vehicle Fire research https://depts.washington.edu/vehfire/ignition/electrical/static.html"
+  },
+  {
+   "claim": "Sliding out of the car seat charges you again (friction between clothes and the seat).",
+   "source": "Petroleum Equipment Institute, Fires at Refueling Sites That Appear To Be Static Related, summary through March 2010 https://testing.pei.org/sites/default/files/PDF/refueling_fire_incidents.pdf ; ESD Association, Fundamentals of ESD Part 1, table of typical voltages https://www.esda.org/esd-fundamentals/part-1-an-introduction-to-esd/"
+  },
+  {
+   "claim": "Do not get back into the car while refuelling. If you must, touch a metal part of the vehicle away from the filler opening before you go back to the nozzle.",
+   "source": "American Petroleum Institute safety guidelines, reported by Work Truck https://www.worktruckonline.com/news/api-issues-refueling-safety-guidelines ; Petroleum Equipment Institute, Stop Static Campaign https://pei.org/?p=5605"
+  },
+  {
+   "claim": "(Caption) If a fire starts, leave the nozzle in the car and step back.",
+   "source": "American Petroleum Institute safety guidelines, reported by Work Truck https://www.worktruckonline.com/news/api-issues-refueling-safety-guidelines"
+  },
+  {
+   "claim": "Touching the handle with a key or a coin first lets the spark jump to the metal and not to your skin.",
+   "source": "University of Alaska Fairbanks, Geophysical Institute https://www.gi.alaska.edu/alaska-science-forum/wintertime-static-jump-start ; Northeastern University College of Engineering https://coe.northeastern.edu/?p=49036"
+  },
+  {
+   "claim": "A US wall outlet has 120 volts (in Europe 230). The point is only the size of the number: an outlet is far more dangerous than a static spark, because its current does not stop. The picture says US style outlet, 120 V.",
+   "source": "US nominal voltage, general knowledge; not opened as a separate page"
+  }
+ ],
+ "source": "claude",
+ "tail": 0.85,
+ "gap": {
+  "hook": 0.16,
+  "b1": 0.22,
+  "b2": 0.14,
+  "b3": 0.2,
+  "b4": 0.16,
+  "b5": 0.12,
+  "b6": 0.16,
+  "b7": 0.2,
+  "b8": 0.16
+ },
+ "music_i": 2,
+ "factcheck": {
+  "date": "2026-12-29",
+  "ok": true,
+  "by": "claude",
+  "note": "Pages opened and read on 28 and 29 December 2026, except: loc.gov, mde.maryland.gov, infrastructure.gov.au, eku.edu and snopes.com refused or were missing and are not used. The PEI report counts reports, not proven causes, so the wording is 'were blamed on'. 35,000 V is the typical value from the ESD Association table for very dry air, not a value for every viewer."
+ }
+}
