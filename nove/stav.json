@@ -1,6 +1,10 @@
 {
  "fronta": [
-  "paper-everything-goes-black"
+  "paper-003-you-grabbed-a-hot-pan",
+  "paper-004-you-wake-up-and-cant-move",
+  "paper-005-your-leg-is-falling-asleep",
+  "paper-006-black-ice",
+  "paper-007-thousands-of-volts"
  ],
  "vydane": [
   {
@@ -11,12 +15,25 @@
    "popis": "Four seconds asleep at highway speed. Guess how far your car goes without you.\nNot medical advice.\nMusic: \"Cut and Run\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n#driving #sleep #roadsafety",
    "video": "https://github.com/brockai667/FacelessFactory/releases/download/media/paper-you-just-fell-asleep.mp4",
    "sluzby": {
-    "instagram": "6b32d0b6fc98c371425482d7"
+    "instagram": "6b32d0b6fc98c371425482d7",
+    "youtube": "6b336a5c2e0f5d2fa06611e0"
    },
    "pokusy": {},
-   "chyby": {
-    "youtube": "You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."
-   }
+   "chyby": {}
+  },
+  {
+   "slug": "paper-everything-goes-black",
+   "den": "2026-12-30",
+   "due": "2026-12-30T09:16:00+01:00",
+   "titulok": "Everything Goes Black",
+   "popis": "You stand up too fast and the room goes dark.\nTry the squeeze with me and see what it does inside your body.\nNot medical advice.\nMusic: \"Lightless Dawn\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n#humanbody #dizzy #health",
+   "video": "https://github.com/brockai667/FacelessFactory/releases/download/media/paper-everything-goes-black.mp4",
+   "sluzby": {
+    "youtube": "6b336a62f01cea63a0e5675e",
+    "instagram": "6b336a63f01cea63a0e56762"
+   },
+   "chyby": {},
+   "pokusy": {}
   }
  ]
 }
