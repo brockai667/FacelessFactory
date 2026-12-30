@@ -1,6 +1,5 @@
 {
  "fronta": [
-  "paper-003-you-grabbed-a-hot-pan",
   "paper-004-you-wake-up-and-cant-move",
   "paper-005-your-leg-is-falling-asleep",
   "paper-006-black-ice",
@@ -31,6 +30,20 @@
    "sluzby": {
     "youtube": "6b336a62f01cea63a0e5675e",
     "instagram": "6b336a63f01cea63a0e56762"
+   },
+   "chyby": {},
+   "pokusy": {}
+  },
+  {
+   "slug": "paper-003-you-grabbed-a-hot-pan",
+   "den": "2026-12-31",
+   "due": "2026-12-31T09:13:00+01:00",
+   "titulok": "You Grabbed A Hot Pan",
+   "popis": "You burned your hand on a hot pan. Ice, butter or the tap? One helps, two are on the don't list.\nNot medical advice.\nMusic: \"Hyperfun\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n#firstaid #kitchen #burn #didyouknow #mindblown",
+   "video": "https://github.com/brockai667/FacelessFactory/releases/download/media/paper-003-you-grabbed-a-hot-pan.mp4",
+   "sluzby": {
+    "youtube": "yt:w0VnCstUdXE",
+    "instagram": "6b34b79083506ddadd2682ff"
    },
    "chyby": {},
    "pokusy": {}
