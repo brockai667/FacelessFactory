@@ -1,6 +1,5 @@
 {
  "fronta": [
-  "paper-004-you-wake-up-and-cant-move",
   "paper-005-your-leg-is-falling-asleep",
   "paper-006-black-ice",
   "paper-007-thousands-of-volts"
@@ -44,6 +43,20 @@
    "sluzby": {
     "youtube": "yt:w0VnCstUdXE",
     "instagram": "6b34b79083506ddadd2682ff"
+   },
+   "chyby": {},
+   "pokusy": {}
+  },
+  {
+   "slug": "paper-004-you-wake-up-and-cant-move",
+   "den": "2027-01-01",
+   "due": "2027-01-01T09:33:00+01:00",
+   "titulok": "You Wake Up And Can't Move",
+   "popis": "Someone is standing at your door and only your eyes work. One thing in this room isn't real: find it before the answer.\nThis is sleep paralysis. As many as three in ten people have had it at least once. If it happens a lot, talk to a doctor.\nNot medical advice.\nMusic: \"Echoes of Time\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n#sleepparalysis #sleep #dreams #brain",
+   "video": "https://github.com/brockai667/FacelessFactory/releases/download/media/paper-004-you-wake-up-and-cant-move.mp4",
+   "sluzby": {
+    "youtube": "yt:ddfnCOJ6_gA",
+    "instagram": "6b3609e70ddb17bb3e4ce33c"
    },
    "chyby": {},
    "pokusy": {}
