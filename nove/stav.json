@@ -1,6 +1,5 @@
 {
  "fronta": [
-  "paper-006-black-ice",
   "paper-007-thousands-of-volts"
  ],
  "vydane": [
@@ -70,6 +69,20 @@
    "sluzby": {
     "youtube": "yt:KKKN9mt8qVw",
     "instagram": "6b375de34ded4d9c91d47d71"
+   },
+   "chyby": {},
+   "pokusy": {}
+  },
+  {
+   "slug": "paper-006-black-ice",
+   "den": "2027-01-03",
+   "due": "2027-01-03T09:31:00+01:00",
+   "titulok": "You Just Drove Onto Black Ice",
+   "popis": "Your foot is already moving. Gas, or brake? Pick one.\nBlack ice is clear, so you see the road right through it. Slow down before bridges when it is near freezing: they ice over first.\nOnly if you really must stop: with ABS, press the brake firmly and hold it; without ABS, pump it gently.\nMusic: \"Arcadia\" - Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n#blackice #winterdriving #roadsafety #didyouknow #mindblown",
+   "video": "https://github.com/brockai667/FacelessFactory/releases/download/media/paper-006-black-ice.mp4",
+   "sluzby": {
+    "youtube": "yt:8MVHsJs-g0I",
+    "instagram": "6b38a9e45871fb99d5dc5d7b"
    },
    "chyby": {},
    "pokusy": {}
